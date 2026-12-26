@@ -41,14 +41,18 @@
     <section class="route" aria-labelledby="route-heading">
       <div class="section-head">
         <div><h2 id="route-heading">信号链</h2><span id="chainCount" class="muted"></span></div>
-        <span class="hint">拖动模块调整顺序</span>
+        <span class="hint" id="routeHint">拖动模块调整顺序</span>
       </div>
       <div class="route-scroll">
         <div class="signal">
-          <span class="terminal"><i></i>IN</span>
-          <div class="rack" id="rack"></div>
-          <span class="terminal"><i></i>OUT</span>
+          <span class="terminal"><i aria-hidden="true"></i><span>IN</span></span>
+          <div class="rack" id="rack" aria-label="正在使用的效果模块"></div>
+          <span class="terminal"><i aria-hidden="true"></i><span>OUT</span></span>
         </div>
+      </div>
+      <div class="bypass" id="bypass" hidden>
+        <h3>已旁通</h3>
+        <div class="bypass-list" id="bypassList" aria-label="已旁通的效果模块"></div>
       </div>
     </section>
 

@@ -227,6 +227,10 @@ function currentOrder() {
   return ids?.length === 9 && new Set(ids).size === 9 && ids.every(id => blockById.has(id)) ? ids : null;
 }
 
+function enabledOrder(order) {
+  return order.filter(id => effectData(blockById.get(id))?.enabled === 1);
+}
+
 function displayModel(block, data) {
   if (!data) return '无回读';
   return catalog.get(block.key)?.[data.module - 1]?.name || '型号 #' + data.module;
@@ -262,19 +266,29 @@ function renderPresets() {
 
 function renderRack() {
   const order = currentOrder();
-  const rack = $('rack');
-  $('chainCount').textContent = order ? blocks.filter(block => effectData(block)?.enabled === 1).length + ' / 9 启用' : '链序未识别';
-  rack.innerHTML = (order || defaultChain).map(id => {
+  const ids = order || defaultChain;
+  const active = enabledOrder(ids);
+  const bypassed = ids.filter(id => !active.includes(id));
+  $('chainCount').textContent = order ? active.length + ' / ' + ids.length + ' 启用' : '链序未识别';
+  $('routeHint').hidden = !order || stale || active.length < 2;
+  $('rack').parentElement.style.setProperty('--used', active.length);
+  $('rack').innerHTML = active.map(id => tileHTML(id, true, Boolean(order && !stale))).join('')
+    || '<span class="direct">直通</span>';
+  $('bypass').hidden = !bypassed.length;
+  $('bypassList').innerHTML = bypassed.map(id => tileHTML(id, false, false)).join('');
+
+  function tileHTML(id, enabled, draggable) {
     const block = blockById.get(id);
     const data = effectData(block);
-    const enabled = data?.enabled === 1;
     const name = displayModel(block, data);
+    const status = enabled ? '启用' : data ? '旁通' : '状态未读取';
+    const glyph = '<span class="tile-glyph" aria-hidden="true">' + block.glyph + '</span>';
     return '<button type="button" class="tile ' + (enabled ? '' : 'off ') + (id === selected ? 'sel' : '')
-      + '" data-id="' + id + '" draggable="' + Boolean(order && !stale) + '" aria-pressed="' + (id === selected)
-      + '" title="' + escapeHTML(block.label + ' · ' + name + ' · ' + (enabled ? '启用' : '旁通')) + '" style="--mc:' + block.color + '">'
-      + '<span class="tile-top"><span class="tile-glyph" aria-hidden="true">' + block.glyph + '</span><i class="led" aria-hidden="true"></i></span>'
+      + '" data-id="' + id + '" draggable="' + draggable + '" aria-pressed="' + (id === selected)
+      + '" title="' + escapeHTML(block.label + ' · ' + name + ' · ' + status) + '"' + (enabled ? ' style="--mc:' + block.color + '"' : '') + '>'
+      + (enabled ? '<span class="tile-top">' + glyph + '<i class="led" aria-hidden="true"></i></span>' : glyph)
       + '<span class="tmod">' + block.key + '</span><span class="teff">' + escapeHTML(name) + '</span></button>';
-  }).join('');
+  }
 }
 
 function selectBlock(id) {
@@ -287,13 +301,16 @@ function selectBlock(id) {
 }
 
 async function moveBlock(from, to) {
-  const order = currentOrder();
-  if (!order || stale || from === to) return;
-  const a = order.indexOf(from);
-  const b = order.indexOf(to);
+  const current = currentOrder();
+  if (!current || stale || from === to) return;
+  const active = enabledOrder(current);
+  const activeIds = new Set(active);
+  const a = active.indexOf(from);
+  const b = active.indexOf(to);
   if (a < 0 || b < 0) return;
-  order.splice(a, 1);
-  order.splice(b, 0, from);
+  active.splice(a, 1);
+  active.splice(b, 0, from);
+  const order = current.map(id => activeIds.has(id) ? active.shift() : id);
   await run(async () => {
     if (live) await writeJob('startChain', { order });
     state.current.chain = [...order, ...state.current.chain.slice(9)];
@@ -317,7 +334,8 @@ function renderInspector() {
   const block = blockById.get(selected);
   const data = effectData(block);
   const order = currentOrder();
-  const pos = order?.indexOf(selected);
+  const active = order ? enabledOrder(order) : [];
+  const pos = active.indexOf(selected);
   const inspector = $('inspector');
   inspector.style.setProperty('--mc', block.color);
   const model = displayModel(block, data);
@@ -332,8 +350,8 @@ function renderInspector() {
     + (controls ? '<div class="knobs">' + controls + '</div>' : '<p class="empty">设备未返回参数</p>') + '</div>'
     + '<div class="ifoot"><span>拖动旋钮或输入数值' + (data && (!block.names || data.values.length > block.names.length) ? ' · P 为原始参数' : '')
     + '</span><div class="chain-actions"><button type="button" class="step" data-offset="-1" aria-label="向左移动模块"'
-    + (!order || stale || pos <= 0 ? ' disabled' : '') + '>←</button><button type="button" class="step" data-offset="1" aria-label="向右移动模块"'
-    + (!order || stale || pos >= order.length - 1 ? ' disabled' : '') + '>→</button></div></div>';
+    + (stale || pos <= 0 ? ' disabled' : '') + '>←</button><button type="button" class="step" data-offset="1" aria-label="向右移动模块"'
+    + (stale || pos < 0 || pos >= active.length - 1 ? ' disabled' : '') + '>→</button></div></div>';
   if (!data) return;
   $('chkOn').onchange = event => editSlot(block, { enabled: Number(event.target.checked) });
   inspector.querySelectorAll('.dial').forEach(dial => bindDial(dial, block, data));
@@ -455,7 +473,9 @@ async function editSlot(block, patch) {
         throw error;
       }
     } else Object.assign(data, update);
-    report(changingModel ? '已切换为 ' + displayModel(block, effectData(block)) : '参数已更新');
+    if (changingModel) report('已切换为 ' + displayModel(block, effectData(block)));
+    else if (Object.hasOwn(patch, 'enabled')) report(block.key + (patch.enabled ? ' 已启用' : ' 已旁通'));
+    else report('参数已更新');
   }, live && changingModel ? '正在切换型号并回读参数' : '');
   renderRack();
   renderInspector();
@@ -516,11 +536,12 @@ $('plist').onclick = event => {
   const row = event.target.closest('[data-slot]');
   if (row) loadPreset(+row.dataset.slot);
 };
-$('rack').onclick = event => {
-  const row = event.target.closest('[data-id]');
+const route = $('rack').closest('.route');
+route.onclick = event => {
+  const row = event.target.closest('.tile');
   if (row) {
     selectBlock(+row.dataset.id);
-    $('rack').querySelector('[aria-pressed="true"]')?.focus({ preventScroll: true });
+    route.querySelector('.tile[aria-pressed="true"]')?.focus({ preventScroll: true });
   }
 };
 $('rack').ondragstart = event => {
@@ -554,7 +575,8 @@ $('inspector').onclick = event => {
   const step = event.target.closest('[data-offset]');
   if (!step) return;
   const order = currentOrder();
-  moveBlock(selected, order?.[order.indexOf(selected) + +step.dataset.offset]);
+  const active = order ? enabledOrder(order) : [];
+  moveBlock(selected, active[active.indexOf(selected) + +step.dataset.offset]);
 };
 $('modelList').onclick = event => {
   const row = event.target.closest('[data-model]');
@@ -578,13 +600,13 @@ document.addEventListener('keydown', event => {
     event.preventDefault();
     $('search').focus();
   }
-  if (event.target.closest('#rack') && ['ArrowLeft', 'ArrowRight'].includes(event.key)) {
-    const order = currentOrder() || defaultChain;
-    const id = order[order.indexOf(selected) + (event.key === 'ArrowLeft' ? -1 : 1)];
+  const row = event.target.closest('.route .tile');
+  if (row && ['ArrowLeft', 'ArrowRight'].includes(event.key)) {
+    const next = event.key === 'ArrowLeft' ? row.previousElementSibling : row.nextElementSibling;
     event.preventDefault();
-    if (id) {
-      selectBlock(id);
-      $('rack').querySelector('[aria-pressed="true"]')?.focus();
+    if (next?.dataset.id) {
+      selectBlock(+next.dataset.id);
+      route.querySelector('.tile[aria-pressed="true"]')?.focus();
     }
   }
 });
