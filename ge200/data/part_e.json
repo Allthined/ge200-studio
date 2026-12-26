@@ -1,0 +1,416 @@
+{
+ "module": "AMP 23-45",
+ "items": [
+  {
+   "name": "ROCK VRB DS",
+   "origin": "Orange Rockerverb 50 MKIII（Dirty 通道）",
+   "tagline": "橙皮厚墙式中高增益",
+   "character": "4×ECC83 加 2×ECC81 前级，2×EL34 后级 50W，可切 25W。失真通道增益级多，中频厚实前凸，低频松而有体积，高频圆钝不刺；从经典摇滚到现代金属都有余量，手感发黏、延音长，拨弦力度仍能分辨。",
+   "bestFor": "石人摇滚、现代金属、Queens of the Stone Age 式厚音墙",
+   "tips": "GAIN 10–11 点已足，BASS 不超 11 点防糊，MID 12–1 点，TREBLE 11 点；配 CITRUS 412。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "CITRUS 30",
+   "origin": "Orange AD30（单通道前级）",
+   "tagline": "EL84 奶油英式失真",
+   "character": "30W、4×EL84 后级配 GZ34 胆整流，前级两级增益、不靠堆叠。清音圆润带鼻音，中频靠前，低频不紧但有弹性，高频柔和带绒感；音量推大后进入饱满过载，压缩自然，靠手上力度控制脏度。",
+   "bestFor": "英式摇滚、蓝调摇滚、Oasis 式刷弦",
+   "tips": "GAIN 过 12 点才脏，BASS 10–11 点、MID 1 点、TREBLE 11–12 点；配 CITRUS 212，前加 TS。",
+   "videos": [
+    {
+     "title": "【Tubes&Tone】复古英国声 Orange AD30",
+     "url": "https://www.bilibili.com/video/BV1UP4y187za/"
+    }
+   ],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "CITRUS 50",
+   "origin": "Orange OR50（单通道前级）",
+   "tagline": "粗粝复古英式咆哮",
+   "character": "50W、2×EL34、晶体整流，单通道、增益结构简单直接。中低频厚而毛糙，高频带颗粒感的咬，清音头不算大但冲击强；轻推到浓密失真过渡自然，手感硬朗，音量与拨弦力度反馈明显。",
+   "bestFor": "复古硬摇滚、石人摇滚、Led Zeppelin 式粗节奏",
+   "tips": "GAIN 12 点最像原箱，BASS 11 点、MID 1 点、TREBLE 12 点、PRES 略降；配 CITRUS 412。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "SLOW 100 CR",
+   "origin": "Soldano SLO-100（Crunch 通道）",
+   "tagline": "改装 Plexi 式脆响",
+   "character": "100W、4×6L6 后级，前级多级 12AX7 级联，音调网络置于增益级之后以保住高频。Crunch 增益适中，中频集中、低频紧实、高频开阔带亮泽；手感直接，拨弦细节清楚，像被改装过的 Plexi 节奏声。",
+   "bestFor": "80 年代硬摇滚、Van Halen 式节奏与独奏",
+   "tips": "GAIN 10–12 点做节奏，BASS 12 点、MID 1 点、TREBLE 12 点；配 SLOW 412，前加清推可提紧度。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "SLOW 100 DS",
+   "origin": "Soldano SLO-100（Overdrive 通道）",
+   "tagline": "丝滑高增益的传奇",
+   "character": "同样 4×6L6、100W，Overdrive 通道比 Crunch 多两级增益，饱和高却保住音符分离。中频饱满前凸，低频紧而有弹性，高频顺滑不刺；手感会唱、延音长，失真结构细密，是九十年代高增益的参照。",
+   "bestFor": "高增益独奏、硬摇滚与融合、Steve Vai 式延音",
+   "tips": "GAIN 11–1 点，BASS 11 点防浑、MID 12–1 点、TREBLE 11 点、PRES 12 点；配 SLOW 412。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "DR.ZEE 18 JR",
+   "origin": "Dr. Z Maz 18 Jr（MAZ 18 NR 单通道前级）",
+   "tagline": "EL84 灵动咬字",
+   "character": "18W、2×EL84 阴极偏压、5AR4 胆整流。前级增益不高，清音透亮有弹性，中频略凹、低频紧凑不肥，高频带 EL84 的甜亮；推大后进入带咬的过载，动态范围宽，靠拨弦与音量控制脏度。",
+   "bestFor": "乡村、蓝调、独立摇滚、Brad Paisley 式清亮",
+   "tips": "GAIN 12 点内清音，过 2 点才失真；BASS 11 点、MID 12 点、TREBLE 11–12 点；配 DR.ZEE 112。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "DR.ZEE RECK",
+   "origin": "Dr. Z Z-Wreck（单通道前级）",
+   "tagline": "Wreck 式爆裂感应",
+   "character": "30W 级、4×EL84 后级、5AR4 整流，3×12AX7 前级。清音通透有空气感，中频饱满、低频结实，高频亮而不刺；增益上升极快，12 点后迅速进入浓烈过载，对拨弦力度与琴上音量极其敏感。",
+   "bestFor": "蓝调摇滚、独立摇滚、Trainwreck 爱好者",
+   "tips": "GAIN 从 10 点试起，变化极敏感；BASS 11 点、MID 12 点、TREBLE 11 点；配 DR.ZEE 212，慎加推子。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "JET 100H CL",
+   "origin": "Jet City JCA100H（Clean 通道）",
+   "tagline": "Soldano 血统平价清音",
+   "character": "100W、4×6L6 后级，Soldano 设计的双通道电路。清音 headroom 大，低频干净紧实，中频平直略暖，高频明亮不刺；高音量下仍不易破音，适合当单块平台，手感偏硬朗、反应快。",
+   "bestFor": "单块平台、摇滚清音、预算有限的现场",
+   "tips": "GAIN 9–11 点保干净，BASS 12 点、MID 12 点、TREBLE 12 点；配 1960 412，前接失真块很合适。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "JET 100H OD",
+   "origin": "Jet City JCA100H（Overdrive 通道）",
+   "tagline": "平价 SLO 式高增益",
+   "character": "与清音共用 4×6L6 后级和音调网络，过载通道多一级增益。中频突出、低频紧实，高频带细颗粒，失真密度接近 SLO 但更直接、少些丝滑；GAIN 覆盖经典摇滚到 Thrash 的范围。",
+   "bestFor": "金属、硬摇滚、预算型高增益录音室",
+   "tips": "GAIN 11–1 点，BASS 11 点、MID 1 点、TREBLE 12 点；配 SLOW 412 或 1960 412，降噪必开。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "JAZZ 120",
+   "origin": "Roland JC-120 Jazz Chorus（前级）",
+   "tagline": "晶体管水晶冷清音",
+   "character": "120W 全晶体管、原箱 2×12，没有胆机压缩。前级极干净，低频紧、下潜一般，中频平直略前，高频冷亮带玻璃感；几乎不自然过载，失真交给踏板，手感瞬时、忠实反映演奏。",
+   "bestFor": "爵士、后摇、New Wave、Andy Summers 式合唱清音",
+   "tips": "GAIN 压低，BASS 12 点、MID 12 点、TREBLE 11–12 点防刺；配 JAZZ 212，后接 CHORUS。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "UK30 CL",
+   "origin": "Vox AC30（Top Boost 清音设置）",
+   "tagline": "英式钟声 EL84 清音",
+   "character": "30W、4×EL84、GZ34 胆整流，Top Boost 通道带独立高、低频。清音通透带钟声泛音，中频略凹、低频不肥，高频亮而有咬；音量过半后自然压缩，进入甜美的边缘过载，手感弹性十足。",
+   "bestFor": "英伦入侵、The Beatles 与 Queen 式清音刷弦",
+   "tips": "GAIN 10–11 点，BASS 11 点、MID 12 点、TREBLE 11 点（过高会刺）；配 UK 212。",
+   "videos": [
+    {
+     "title": "AC10C1 / AC15C1 / AC30C2 过载推前级对比（4K）",
+     "url": "https://www.bilibili.com/video/BV1o6421f7UN/"
+    }
+   ],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "UK30 OD",
+   "origin": "Vox AC30（过载设置）",
+   "tagline": "钟声过载的英伦咬",
+   "character": "同为 4×EL84 后级，前级推得更深。过载时中频转饱满、低频略松，高频仍保 chime 但带刺；压缩感强，音符彼此交融，适合和弦刷奏；GAIN 过高会糊，要靠 TREBLE 与音量拉开层次。",
+   "bestFor": "英伦摇滚、Britpop、R.E.M. 式 jangle 过载",
+   "tips": "GAIN 1–2 点，BASS 10–11 点、MID 1 点、TREBLE 11 点；配 UK 212，前面可加清推。",
+   "videos": [
+    {
+     "title": "AC30C2 前级开满 + 过载推子对比（4K）",
+     "url": "https://www.bilibili.com/video/BV1o6421f7UN/"
+    }
+   ],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "HWT 103",
+   "origin": "Hiwatt DR-103 Custom 100（前级）",
+   "tagline": "铁塔般的干净冲击",
+   "character": "100W、4×EL34、晶体整流配 Partridge 变压器，双通道 Normal/Brilliant。清音 headroom 极大，低频紧实有力，中频平直，高频清晰不刺；几乎不压缩，冲击感强，是 The Who 式巨响的根基。",
+   "bestFor": "经典摇滚、The Who 与 Pink Floyd 式大动态清音",
+   "tips": "GAIN 压低，BASS 12 点、MID 12 点、TREBLE 12 点；配 HWT 412，靠音量与推子做脏度。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "PV 5050 CL",
+   "origin": "Peavey 5150（Rhythm 通道清音设置）",
+   "tagline": "硬朗直接的美式清音",
+   "character": "120W、4×6L6 后级、晶体整流，前级多级 12AX7 级联。清音 headroom 大但声音偏硬，低频紧、中频平，高频清晰偏亮；不像 Fender 那样柔，颗粒分明，推大后带轻微粗糙。",
+   "bestFor": "现代摇滚清音、金属清音段、单块平台",
+   "tips": "GAIN 9–10 点保干净，BASS 11 点、MID 12 点、TREBLE 11 点；配 PV 5050 412，可加压缩。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "PV 5050 DS",
+   "origin": "Peavey 5150（Lead 通道）",
+   "tagline": "Brown Sound 标尺",
+   "character": "同为 120W、4×6L6 后级，Lead 通道五级增益级联，带 resonance 与 presence。低频紧而猛，中频凹出金属勺形，高频锐利；增益极大仍保音符边界，手感快速、压迫感强，是现代金属的参照。",
+   "bestFor": "金属核、Thrash、Machine Head 式现代金属节奏",
+   "tips": "GAIN 11–1 点已够，BASS 11 点、MID 10 点、TREBLE 12 点、PRES 12 点；配 PV 5050 412。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "REGAL TONE CL",
+   "origin": "Tone King Falcon（Rhythm 通道，12W 1×10）",
+   "tagline": "黑面式温润小清音",
+   "character": "12W、6V6 后级、1×10 箱体，内置衰减。Rhythm 为黑面风格：清音温暖圆润，低频略松、中频自然，高频柔顺不刺；headroom 小，音量一大就进入边缘破音，手感软而有弹性。",
+   "bestFor": "复古流行、乡村、小音量录音室清音",
+   "tips": "GAIN 10 点内最干净，BASS 12 点、MID 12 点、TREBLE 11 点；配 REGAL TONE 110，借衰减开大。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "REGAL TONE Od1",
+   "origin": "Tone King Falcon（Tweed 通道）",
+   "tagline": "Tweed 中频的粗布脏",
+   "character": "同一 12W、6V6 后级，Tweed 档改变前级音调与增益结构。中频明显凸起，低频收紧，高频带纸盆般的粗糙；增益中等，破音颗粒大而松，像老 Fender 被推爆，手感直接、少有压缩。",
+   "bestFor": "芝加哥蓝调、复古摇滚、Neil Young 式粗粒",
+   "tips": "GAIN 12–2 点，BASS 11 点、MID 1 点、TREBLE 11 点；配 REGAL TONE 110，少加推子留原味。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "REGAL TONE Od2",
+   "origin": "Tone King Falcon（Lead 通道）",
+   "tagline": "小箱体的大增益歌唱",
+   "character": "Lead 档在 Tweed 基础上再提增益与中高频。失真饱满绵密，中频靠前、低频紧，高频亮而不刺；虽只有 12W，压缩与延音却足，手感会唱，适合把独奏推到最前。",
+   "bestFor": "蓝调摇滚独奏、经典摇滚主音音色与连奏",
+   "tips": "GAIN 1–3 点，BASS 11 点、MID 12 点、TREBLE 11 点；配 REGAL TONE 110，后接少量延时。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "CAROL CL",
+   "origin": "Two-Rock Coral（清音通道，50W 版）",
+   "tagline": "贵族级黑面清音",
+   "character": "50W、2×6L6，双通道共享 EQ、级联增益结构，另有 100W 版。清音通透细腻，低频饱满带回弹，中频平顺，高频华丽有空气感；headroom 大，手感灵敏，音量与拨弦层次分明。",
+   "bestFor": "融合爵士、蓝调、John Mayer 式清音",
+   "tips": "GAIN 10 点内，BASS 12 点、MID 12 点、TREBLE 11–12 点；配 TWO STONES 212，后接板式混响。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "CAROL OD",
+   "origin": "Two-Rock Coral（过载通道）",
+   "tagline": "由清音延伸的绵密过载",
+   "character": "过载是清音通道的级联延伸，而非独立 Lead 通道。中频厚而不挤，低频保持紧实，高频圆润；增益中等偏多，失真细密、动态保留好，收小琴上音量即可回到清音，两通道衔接自然。",
+   "bestFor": "蓝调摇滚、融合独奏、Dumble 式歌唱音色",
+   "tips": "GAIN 12–2 点，BASS 11 点、MID 12 点、TREBLE 11 点；配 TWO STONES 212，可叠清推。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "CARDEFF",
+   "origin": "Two-Rock Cardiff（15W 单通道前级）",
+   "tagline": "英式 chime 厚中频",
+   "character": "15W、2×EL84 后级、2×12AX7 前级，单通道，原机只有 Low/Hi EQ、Volume 与 Contour。兼具英式 chime 与 Two-Rock 的厚中频、结实低频；从清音到中等过载，压缩比一般 EL84 箱少，手感干净利落。",
+   "bestFor": "英式流行、独立摇滚、小音量录音室",
+   "tips": "GAIN 11–1 点，BASS 11–12 点、TREBLE 11–12 点、PRES 居中；配 CARDEFF 112，高频宜收。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "EV 5050 CL",
+   "origin": "EVH 5150III（Clean 通道）",
+   "tagline": "高 headroom 清音",
+   "character": "50W 或 100W、6L6 后级，三通道 Clean/Crunch/Lead。清音通道干净通透，低频紧、中频平直略前、高频明亮；headroom 很大，几乎不自然过载，是金属乐队少见的好清音平台。",
+   "bestFor": "现代摇滚清音、金属乐队清音段、单块平台",
+   "tips": "GAIN 9–11 点，BASS 12 点、MID 12 点、TREBLE 11 点；配 EV 5050 412，可加压缩与合唱。",
+   "videos": [
+    {
+     "title": "Fender Super Reverb vs EVH 5150III 清音对比",
+     "url": "https://www.bilibili.com/video/BV1B9XcYgERS/"
+    }
+   ],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  },
+  {
+   "name": "EV 5050 DS",
+   "origin": "EVH 5150III（Lead 通道）",
+   "tagline": "现代高增益的精准利刃",
+   "character": "6L6 后级给出紧实低频，Lead 通道增益极高却保音符分离。中频可调范围大，高频锐利带嘶，低频快速受控；手感极快、压缩明显，适合高速闷音与复杂和弦，也扛得住独奏。",
+   "bestFor": "现代金属、Djent、Van Halen 后期音色",
+   "tips": "GAIN 11–1 点，BASS 11 点、MID 10–11 点、TREBLE 12 点、PRES 12 点；配 EV 5050 412。",
+   "videos": [],
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3486 @@
+{
+ "modules": [
+  {
+   "id": "FX",
+   "name": "FX/COMP",
+   "sub": "哇音 / 压缩",
+   "count": 8,
+   "color": "#f5a524"
+  },
+  {
+   "id": "DS",
+   "name": "DS/OD",
+   "sub": "过载 / 失真 / 法兹",
+   "count": 20,
+   "color": "#ef4b4b"
+  },
+  {
+   "id": "AMP",
+   "name": "AMP",
+   "sub": "箱头前级模拟",
+   "count": 55,
+   "color": "#ff7a45"
+  },
+  {
+   "id": "CAB",
+   "name": "CAB",
+   "sub": "箱体 / IR 模拟",
+   "count": 26,
+   "color": "#d4b483"
+  },
+  {
+   "id": "NS",
+   "name": "NS",
+   "sub": "降噪",
+   "count": 3,
+   "color": "#5bd1d7"
+  },
+  {
+   "id": "EQ",
+   "name": "EQ",
+   "sub": "均衡",
+   "count": 4,
+   "color": "#8bc34a"
+  },
+  {
+   "id": "MOD",
+   "name": "MOD",
+   "sub": "调制 / 滤波 / 移调",
+   "count": 20,
+   "color": "#a06cff"
+  },
+  {
+   "id": "DLY",
+   "name": "DELAY",
+   "sub": "延时",
+   "count": 9,
+   "color": "#37c2ff"
+  },
+  {
+   "id": "RV",
+   "name": "REVERB",
+   "sub": "混响",
+   "count": 7,
+   "color": "#ff6fb5"
+  }
+ ],
+ "effects": [
+  {
+   "module": "FX",
+   "name": "CRY WAH",
+   "zh": "基于 DUNLOP GCB95 的哇音效果",
+   "knobs": [],
+   "origin": "Dunlop Cry Baby GCB95",
+   "tagline": "哇音界最通用的标准音",
+   "character": "纯模拟电感式哇音，靠 Fasel 电感做 LC 谐振，踏板扫过时一段中高频被窄带抬起、低频略削，音色明亮带鼻音、冲击感强。Q 值固定不可调，扫频约从 450Hz 到 2kHz 以上。只有一个脚踏开关，没有旋钮，全凭脚下行程控制，做大幅“哇—哇”切分时颗粒直白、个性最强。",
+   "bestFor": "摇滚、放克、蓝调里需要经典 Cry Baby 音色的乐手",
+   "tips": "放效果链最前，接失真之前哇音更干净；用 GE200 表情踏板控 Position，扫频练到跟节拍同步，踩到底留一点高频防发闷。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=vKzXJt0dY34",
+     "title": "Dunlop GCB95 Crybaby Wah Pedal Review by Sweetwater"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xXwY7AcfdV4",
+     "title": "Dunlop CryBaby GCB-95 Wah Pedal Review, Tutorial + Demo"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Wgz8OOwrsuA",
+     "title": "Dunlop Cry Baby GCB-95 | Reverb Demo Video"
+    }
+   ]
+  },
+  {
+   "module": "FX",
+   "name": "535 WAH",
+   "zh": "基于 DUNLOP Crybaby 535Q 的哇音效果",
+   "knobs": [
+    "VOLUME",
+    "Q",
+    "BOOST",
+    "RANGE"
+   ],
+   "origin": "Dunlop Cry Baby 535Q Multi-Wah",
+   "tagline": "六档扫频可调 Q 的哇音",
+   "character": "在 Cry Baby 电感电路上加了六档 RANGE 选择器、可变 Q 和 BOOST 增益。低 Q 时扫频宽而柔，高 Q 时尖峰突出、鼻音重、放克味浓；BOOST 能在哇音响的同时推高电平做独奏。比 GCB95 适应面宽得多，但也更容易把 Q 和增益调过头，变成刺耳的“鸭叫”。",
+   "bestFor": "要在同一块哇音上兼顾放克、独奏与低音域的吉他手",
+   "tips": "RANGE 放中低档配合失真做节奏，Q 取 12 点偏左更自然；表情踏板行程设满，用踩到底的 BOOST 做乐句收尾。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=KaubhWqp8iM",
+     "title": "Everything You Need to Know about the Dunlop Cry Baby 535Q Multi Wah"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=bGFYSYIUMBQ",
+     "title": "Dunlop 535Q Cry Baby Demo and Review"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Lq4knEBt3X0",
+     "title": "Dunlop 535Q Cry Baby: The Most Versatile Wah Pedal?"
+    }
+   ]
+  },
+  {
+   "module": "FX",
+   "name": "AUTO WAH",
+   "zh": "基于 MOOER @WAH 的自动哇音效果",
+   "knobs": [
+    "MODE",
+    "RANGE",
+    "SPEED/GAIN"
+   ],
+   "origin": "MOOER @Wah Digital Auto Wah",
+   "tagline": "一块顶四块的数字自动哇音",
+   "character": "数字多模式滤波：LP、BP、HP、SP、TALK 五种滤波形态，AUTO 模式按 SPEED 周期自动扫，TOUCH 模式随拨弦力度开合。RANGE 决定中心频点高低，MODE 同时改变混合比与起音。听感现代、边缘略硬，颗粒整齐划一，适合铺节奏而不抢旋律，TALK 档还能做出廉价说话盒的味道。",
+   "bestFor": "放克、迪斯科、Neo-soul 里需要稳定自动哇音的节奏吉他",
+   "tips": "放压缩之后、失真之前触发更均匀；AUTO 档用 SPEED 跟 BPM，TOUCH 档把 RANGE 压低一档避免高频啸叫。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=CH1BFZPjdoY",
+     "title": "Mooer @Wah Digital Auto Wah (official)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=yjBMbQ8whPE",
+     "title": "Mooer @Wah - Review (Musiker TV)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=zDj4y1CJJ2Y",
+     "title": "Mooer @wah Demo - IPNaea"
+    }
+   ]
+  },
+  {
+   "module": "FX",
+   "name": "TALK WAH AH",
+   "zh": "基于 MOOER RedKid Talk wah 模拟人声 'AH' 哇音效果",
+   "knobs": [],
+   "origin": "MOOER RedKid Talk Wah",
+   "tagline": "踩出人声“啊”的说话哇音",
+   "character": "RedKid 不是普通哇音，而是用两组共振峰滤波器模拟人声元音，踏板压力改变的是元音过渡而非简单带通。AH 开口大、喉音厚，像对着麦克风唱“啊”，中频共鸣峰明显。纯直通、压力感应开关，底噪低；但必须脚踩住才保持音色，松脚即旁通，手感更像表情控制而非开关。",
+   "bestFor": "做说话盒式独奏、前奏点缀与电子嘻哈风味乐句",
+   "tips": "接失真之后、延迟混响之前更有人声感；用 GE200 表情踏板控元音位置，短句点踩比长踩自然。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=C3sMI4nx0ww",
+     "title": "MOOER REDKID Talk Wah (official)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=fvO0a8inTmo",
+     "title": "MOOER RED KID TALKING WAH PEDAL DEMONSTRATION"
+    }
+   ]
+  },
+  {
+   "module": "FX",
+   "name": "TALK WAH OH",
+   "zh": "基于 MOOER RedKid Talk wah 模拟人声 'OH' 哇音效果",
+   "knobs": [],
+   "origin": "MOOER RedKid Talk Wah",
+   "tagline": "圆润“哦”音的人声哇音",
+   "character": "同一 RedKid 平台的第二组元音：OH 的共振峰靠下、更圆，嘴唇收拢感强，比 AH 暗一档、尾音更“呜”。滤波 Q 比普通哇音高，扫过时元音形状变化明显，长音滑音特别像人声。同样是压力踏板式，脚离开立即旁通，两种音色靠上电时切换。",
+   "bestFor": "氛围、后摇与电子流行里需要人声化铺底的乐手",
+   "tips": "配长延迟或板式混响做铺底，输出别推太高；叠八度或和声时先降增益，免得共振峰被放大刺耳。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=r77gMjx16Gw",
+     "title": "[世界最小のワウ?] MOOER REDKID Review"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6vTCa4vv2Gk",
+     "title": "Test Wah MOOER REDKID TALKING PEDAL"
+    }
+   ]
+  },
+  {
+   "module": "FX",
+   "name": "TOUCH WAH",
+   "zh": "基于 MOOER Envelope 自动哇音效果器",
+   "knobs": [
+    "SENSITIVITY",
+    "Q",
+    "DECAY",
+    "TONE"
+   ],
+   "origin": "MOOER Envelope Analog Auto Wah",
+   "tagline": "力度驱动的模拟包络哇音",
+   "character": "100% 模拟包络滤波，没有 LFO，靠拨弦瞬态打开滤波器、再按 DECAY 回落。SENSITIVITY 决定触发难易，Q 决定峰窄峰宽，TONE 整体搬移频段。响应快、带弹性：轻拨几乎不打开，重拨“哇”得很夸张。SENSITIVITY 归零时 TONE 变成固定频点静态滤波，可当半个 EQ 用。",
+   "bestFor": "放克扫弦、贝斯 slap 与需要力度表情的演奏",
+   "tips": "放失真前动态最灵敏；单线圈比双线圈好触发，先把 SENSITIVITY 调到刚好不误触，再用 DECAY 控制哇音尾巴。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=_qKFBeDZCwI",
+     "title": "Mooer Envelope // Analogue Auto Wah Pedal — DEMO"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=oz-1K6SryY0",
+     "title": "Mooer Envelope - Bass Demo"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=88o13DJ8zno",
+     "title": "MOOER Envelope Filter Dynamic Auto Wah Featuring Fabio Moreira"
+    }
+   ]
+  },
+  {
+   "module": "FX",
+   "name": "YELLOW COMP",
+   "zh": "基于 MOOER YELLOW COMP 压缩效果器",
+   "knobs": [
+    "VOLUME",
+    "EQ",
+    "COMP"
+   ],
+   "origin": "MOOER Yellow Comp",
+   "tagline": "光电式温和压缩，几乎无染色",
+   "character": "光耦压缩加分立场效应管线路，起音软、释放自然，几乎不改原始瞬态，属于“听得出手感、听不出压缩”的类型。COMP 从轻微润色到乡村式紧实颗粒；EQ 是倾斜式，左旋加厚低频、右旋提亮高频。压缩量大时也不明显吃高频，推 VOLUME 可兼作清音推子。",
+   "bestFor": "清音、分解和弦、乡村与放克里要延音又不想丢动态",
+   "tips": "放效果链最前、紧接吉他；压缩量 10–11 点做常开的底色，再推 VOLUME 当清音推子用。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=3RfhLJoWYFg",
+     "title": "Mooer - Yellow Comp - IN DEPTH Demo"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=F9ZUNNHrQPo",
+     "title": "Mooer Yellow Comp | Reverb Demo Video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=3Qt5nmOwB9g",
+     "title": "Great or Garbage? | MOOER Yellow Comp"
+    }
+   ]
+  },
+  {
+   "module": "FX",
+   "name": "BLUE COMP",
+   "zh": "基于 MOOER BLUE COMP 压缩效果器",
+   "knobs": [
+    "COMP",
+    "ATTACK",
+    "LEVEL"
+   ],
+   "origin": "MOOER Blue Comp",
+   "tagline": "紧实颗粒的模拟压缩",
+   "character": "模拟光电压缩，路线接近 Boss CS 系列，带 Normal／Treble 两模式与 ATTACK 控制：Normal 底噪低、延音长，Treble 强调高频延音，专治分解和弦被埋。相比 Yellow Comp 更“抓紧”，起音更有棱角，压缩感一听就知，能把失真连复段压成一排整齐的颗粒。",
+   "bestFor": "需要颗粒整齐的放克扫弦、乡村 Tele 与失真节奏",
+   "tips": "放失真前收紧低频、放失真后压平峰值都行；做金属节奏时 ATTACK 稍快、压缩中等，别把拨片冲击全吃掉。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=dnFUOttStoI",
+     "title": "Mooer Blue Comp Compressor Micro Pedal (official)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=x8AAJDnrCPQ",
+     "title": "Mooer Blue Comp"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "TUBE DR",
+   "zh": "基于 B.K. Butler Tubedrive 电子管过载效果器",
+   "knobs": [
+    "DRIVE",
+    "HI",
+    "LO",
+    "VOLUME"
+   ],
+   "origin": "B.K. Butler Tube Driver",
+   "tagline": "星压电子管，醇厚歌唱",
+   "character": "真管设计：12AX7 以低屏压星压方式工作在 9V 供电下，前级由运放推动，后接无源高/低音网络，属软削波而非硬切。增益跨度不大，从中频厚实的轻推到长音绵密的过载。低频偏松不紧，中频饱满温暖，高频顺滑不刺；压缩感明显，拨弦力道被吸住，适合拉长音。",
+   "bestFor": "布鲁斯与经典摇滚主音；Eric Johnson、Gilmour 式长音与推子用法",
+   "tips": "放在 AMP 模块之前当推子，DRIVE 拧到 9 至 11 点，靠 VOLUME 抬电平；别堆高增益，否则低频发闷。"
+  },
+  {
+   "module": "DS",
+   "name": "808",
+   "zh": "基于 IBANEZ TS808 过载效果器",
+   "knobs": [
+    "DRIVE",
+    "TONE",
+    "LEVEL"
+   ],
+   "origin": "Ibanez TS808 Tube Screamer",
+   "tagline": "中频凸起的绿色过载",
+   "character": "经典运放过载：JRC4558 双运放做增益级，二极管在反馈回路里对称软削波，削波前先砍掉低频，故低频紧而不糊。TONE 只衰减高频，整体呈 700Hz 附近的中频凸起，增益上限不高，最大也只是密实的节奏失真。动态跟随手感好，是推子而非失真源。",
+   "bestFor": "布鲁斯、流行摇滚、Neo-soul；推电子管箱或当轻过载",
+   "tips": "DRIVE 常驻 0 至 3 当推子，LEVEL 抬 3 至 6dB 顶 AMP 前级；别用高增益档，会丢低频变薄。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1gfsZ6LEUg/",
+     "title": "给我弹爽了！为什么它是地球上最经典的过载之一？闲聊TS808"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=1PW3Ts3r_Rs",
+     "title": "Ibanez Tube Screamer Overdrive Pro TS808 - How it REALLY Sounds"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "PURE BOOST",
+   "zh": "基于 MOOER PURE BOOST 效果器",
+   "knobs": [
+    "VOLUME",
+    "BASS",
+    "TREBLE"
+   ],
+   "origin": "MOOER Pure Boost",
+   "tagline": "干净透明的 20dB 推子",
+   "character": "线性放大，没有削波级：低噪声运放做 20dB 以内的纯净增益，再串高/低两段搁架式均衡，各正负 15dB。它不改变波形，只把信号顶得更狠，音色性格取决于后级，推电子管前级会变厚变压缩。低频干净不浑，高频透明，触感与力度完全保留。",
+   "bestFor": "给已失真音色加厚度与延音；独奏提音量、清音加空气感",
+   "tips": "放链首或 AMP 前，VOLUME 只抬 3 至 6dB 最自然；推高增益音色先把 BASS 收 1 至 2 格防糊。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=Em7qZIBU7pQ",
+     "title": "Mooer Pure Boost Micro Pedal (Official)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wCtDGhN_CRI",
+     "title": "MOOER Pure Boost Pedal Demo"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "FLEX BOOST",
+   "zh": "基于 MOOER FLEX BOOST 效果器",
+   "knobs": [
+    "VOLUME",
+    "GAIN",
+    "TREBLE",
+    "BASS"
+   ],
+   "origin": "MOOER Flex Boost",
+   "tagline": "从推子到中增益过载",
+   "character": "仿 Xotic AC Booster 结构：运放增益级串联软削波，四钮含独立高低音，增益范围比 Pure Boost 宽得多，可当清推也可当独立过载。声音温暖圆润，中频略前但不夸张，高频带丝滑压缩，低频比 TS 类饱满。手感偏放大器式，回拨琴上音量能自然变干净。",
+   "bestFor": "摇滚与 fusion 的万能过载；单块板只带一块失真时",
+   "tips": "GAIN 10 点内当推子、2 点后当主失真；配英式中频 AMP 时 TREBLE 收到 11 点以下。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=U-TBnQZAupM",
+     "title": "Mooer Flex Boost pedal review"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=EX4maD09zXU",
+     "title": "MOOER Flex Boost (clone Xotic AC Booster)"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "DDRIVE",
+   "zh": "基于 BARBER Direct Drive 过载效果器",
+   "knobs": [
+    "VOLUME",
+    "TONE",
+    "GAIN"
+   ],
+   "origin": "Barber Electronics Direct Drive",
+   "tagline": "放大器手感的透明过载",
+   "character": "Barber 招牌电路：运放多级增益串联二极管软削波，靠局部反馈与滤波把削波修得圆滑，听感不像二极管味。增益从轻微开毛到中高失真，低频结实收紧，中频平顺不尖叫，高频柔和不扎耳。触感极灵敏，拨弦力度与音量钮都能真实反映，属第二通道型过载。",
+   "bestFor": "布鲁斯、乡村、经典摇滚；要像音箱的过载而不是音墙",
+   "tips": "放链中段、AMP 之前，GAIN 11 点至 1 点最像音箱；用 VOLUME 配平音量，别用 GAIN 补响度。"
+  },
+  {
+   "module": "DS",
+   "name": "BLACKRAT",
+   "zh": "基于 ProCo Rat 失真效果器",
+   "knobs": [
+    "DISTORTION",
+    "FILTER",
+    "VOLUME"
+   ],
+   "origin": "ProCo RAT 2",
+   "tagline": "一颗老鼠，从过载到法兹",
+   "character": "LM308 运放配硅二极管对地硬削波，输出端再串可变低通 FILTER。硬削波带来方波般粗粝泛音，增益极大，从轻过载一路到近乎法兹的糊状饱和；低频被耦合电容收掉一部分，中频突出带鼻音。FILTER 顺时针是关高频，高增益时靠它压刺耳。动态偏硬，需靠琴上音量钮变干净。",
+   "bestFor": "垃圾摇滚、独立、后朋与 80 年代硬摇滚；Nirvana 式失真",
+   "tips": "DISTORTION 过 3 点会糊，建议 10 至 2 点；FILTER 至少 11 点，接 AMP 清音通道最像原机。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=_wt5L82jrnI",
+     "title": "ProCo Rat 2 Distortion Pedal"
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1jx4y1k72s/",
+     "title": "美产90年代Proco Rat2 失真单块效果器"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "GREY FAZE",
+   "zh": "基于 Dunlop Fuzz Face 法兹效果器",
+   "knobs": [
+    "FUZZ",
+    "VOLUME"
+   ],
+   "origin": "Dunlop Fuzz Face",
+   "tagline": "锗管法兹，回拨即清音",
+   "character": "两颗锗晶体管两级直接耦合，无运放无二极管：靠管子自身饱和与偏置漂移产生削波，输入阻抗很低，会与吉他拾音器互动。FUZZ 越大越毛糙、低频越肥厚，音符之间会打嗝；高频带颗粒但不刺。最迷人处是回拨吉他音量钮即变清音，触感随温度变化。",
+   "bestFor": "60 年代迷幻、Jimi Hendrix、复古布鲁斯摇滚",
+   "tips": "必须放链首紧接吉他，前面别加缓冲；FUZZ 拧满、用琴上音量控动态，配清音 AMP 最正。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1dgYte1ENy/",
+     "title": "FNC Fuzz Face Silicon BC108 硅管法兹测试"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "MUFFY",
+   "zh": "基于 EH Big Muff 法兹效果器",
+   "knobs": [
+    "VOLUME",
+    "TONE",
+    "SUSTAIN"
+   ],
+   "origin": "Electro-Harmonix Big Muff Pi",
+   "tagline": "绵密长音的法兹音墙",
+   "character": "四只晶体管级联放大，中间两级各有一对二极管在反馈回路削波，形成极长延音；末级是无源音调网络，在低通与高通之间做挖中频的混合，故中频凹陷、两头翘。增益巨大，失真细密如绒，音符互相黏连，压缩感极强，颗粒整齐而不脏。",
+   "bestFor": "Shoegaze、Stoner 与 90 年代另类摇滚的音墙",
+   "tips": "放链首或失真后皆可，TONE 放 12 点最平衡；配清音 AMP，别叠加其它失真防糊成一团。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1S7411K7bK/",
+     "title": "重兽测评-EHX Ram's Head Big Muff Pi 法兹效果器"
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1AfLEzSEzH/",
+     "title": "介绍这块元年大马夫Big Muff fuzz"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "MTL ZONE",
+   "zh": "基于 BOSS METAL ZONE 效果器",
+   "knobs": [
+    "LEVEL",
+    "DIST",
+    "LOW",
+    "MID",
+    "MID FREQ",
+    "HIGH"
+   ],
+   "origin": "BOSS MT-2 Metal Zone",
+   "tagline": "带参量中频的金属失真",
+   "character": "两级增益加二极管削波，增益量极大；最特别的是三段均衡里 MIDDLE 为半参量，MID FREQ 可在 200Hz 至 5kHz 扫频，能把中频挖坑或顶出来。声音紧、颗粒硬，低频收得干净，靠中频扫频做出挖心或鼻音两种极端。高频偏刺，动态被强压缩，属音墙型失真。",
+   "bestFor": "90 年代死亡金属、金属核节奏；需要中频雕刻的现代金属",
+   "tips": "MID FREQ 扫到 500Hz 附近挖坑最金属；进 AMP 的 FX Return 或清音通道，DIST 别超 2 点。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=ihMARdquhqc",
+     "title": "BOSS MT-2 Metal Zone Distortion | Reverb Demo Video"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=nxRe99Tjlwg",
+     "title": "BOSS METALZONE - WORST DISTORTION PEDAL EVER?"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "MTL MASTER",
+   "zh": "基于 Digitech METAL MASTER 效果器",
+   "knobs": [
+    "LEVEL",
+    "LOW",
+    "HIGH",
+    "GAIN",
+    "MORPH"
+   ],
+   "origin": "DigiTech Metal Master",
+   "tagline": "十种数字金属音色一旋钮",
+   "character": "纯数字建模失真（DigiTech Audio DNA），不是模拟电路：MORPH 旋钮在十种预设失真之间连续切换，从紧缩的现代金属到松散的复古高增益都有，后接 LOW/HIGH 两段搁架均衡。声音干净、噪声低、延音均匀，但触感比模拟块更平，缺少管子被推开的呼吸感。",
+   "bestFor": "居家录音与金属节奏；要多种高增益音色又不想带多块",
+   "tips": "在 GE200 里当成品失真用，MORPH 停在 3 至 5 档最实用；后接降噪，HIGH 别过 1 点防刺。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=W4WiEN3FhdE",
+     "title": "Digitech Metal Master - Demo (No Talking)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=iRgCXFSd7MQ",
+     "title": "Digitech X-Series Metal Master guitar distortion effects pedal demo"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "OBSESSIVE DIST",
+   "zh": "基于 Fulltone OCD 失真效果器",
+   "knobs": [
+    "VOLUME",
+    "DRIVE",
+    "TONE",
+    "HP/LP"
+   ],
+   "origin": "Fulltone OCD Obsessive Compulsive Drive",
+   "tagline": "MOSFET 削波的音箱味",
+   "character": "以 MOSFET 作为削波元件的过载，配高输入阻抗与运放增益级，整体像把音箱前级推到临界。Drive 从轻推到饱满失真都在可用范围，HP/LP 拨档改变低频厚度与增益量。触感是它的招牌：拨弦力度直接决定失真度，收吉他音量能回到近乎清音。",
+   "bestFor": "经典摇滚、流行朋克、后摇；需要一块万能「音箱感」过载的乐手",
+   "tips": "放 AMP 前当推子：Gain 9~11 点、Volume 到 unity；配 J800 最像，LP 档低频多，412 箱体要收 Bass。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=9P2aqSAUmWk",
+     "title": "Fulltone OCD V2 Overdrive Pedal Demo（Pro Guitar Studio）"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=lYX8MJt4ulc",
+     "title": "Fulltone OCD V1.7、V2 与 OCD GE 对比试听（That Pedal Show）"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "JIMMY OD",
+   "zh": "基于 Paul Cochrane Timmy OD 过载效果器",
+   "knobs": [
+    "VOLUME",
+    "GAIN",
+    "BASS",
+    "TREBLE"
+   ],
+   "origin": "Paul Cochrane Timmy Overdrive",
+   "tagline": "透明到几乎听不出染色",
+   "character": "运放加二极管削波的透明过载，Bass 与 Treble 都是「只减不加」的被动衰减式音调，所以怎么拧都不会糊或刺。Gain 范围不大，胜在把音箱本身的性格放大：轻推给颗粒感，重推给绵密。动态极佳，拨弦力度与音量钮的变化全都写在音色里。",
+   "bestFor": "布鲁斯、乡村、独立摇滚；已有好音箱、只想加一层增益的乐手",
+   "tips": "当 booster 最合适，Gain 别过 12 点；先用 Treble 削数字味高频再补 Bass；配 AC30 类清音平台最见效。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1BX4y1V7XH/",
+     "title": "【Tubes&Tone】21世纪透明过载鼻祖 - Paul C. Timmy（B 站）"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "FULL DRV",
+   "zh": "基于 Fulltone Fulldrive 2 过载效果器",
+   "knobs": [
+    "VOLUME",
+    "OVERDRIVE",
+    "TONE",
+    "BOOST"
+   ],
+   "origin": "Fulltone Full-Drive2 MOSFET",
+   "tagline": "过载加独立 Boost",
+   "character": "Tube Screamer 路线的双踩钉设计：主通道是带中频推举的过载，另一颗踩钉是独立可调的 Clean Boost，可单用也可叠加把前级推爆。Vintage/Flat/MOSFET 拨档改变削波方式与频响，Comp-Cut 打开后压缩感消失、动态更松。中频饱满，solo 时非常出得来。",
+   "bestFor": "布鲁斯摇滚、经典摇滚主音；想用一块踩钉直接抬音量的现场乐手",
+   "tips": "Boost 侧设 +3~6dB 做 solo 提升；主通道 Gain 压到 10 点内配 J800 最像；Comp-Cut 打开后低频变多。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=51PP1-j5n0o",
+     "title": "Fulltone Full Drive 2 v2 实机试听（Regent Sounds）"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=UzIv4aRMJX8",
+     "title": "Full-Drive 2 V2 官方演示（Michael Fuller / Fulltone）"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "SHRED",
+   "zh": "基于 Marshall Shredmaster 失真效果器",
+   "knobs": [
+    "VOLUME",
+    "GAIN",
+    "BASS",
+    "CONTOUR",
+    "TREBLE"
+   ],
+   "origin": "Marshall Shredmaster",
+   "tagline": "英式高增益，中频可扫",
+   "character": "Marshall 九十年代「Master」系列的高增益型号，运放加二极管硬削波，Gain 要到后半段才真正进入失真区。最大特色是 Contour 旋钮，能在中频塌陷与中频凸起之间横扫，一个旋钮就从老派摇滚切到现代金属。低频厚、颗粒粗，压缩感明显，触感偏硬朗。",
+   "bestFor": "英式摇滚、垃圾摇滚、九十年代另类；Radiohead 式音墙制造者",
+   "tips": "Contour 别拧到底，10~11 点配 UK 箱头最像；Gain 过 2 点会糊，前面加 TIGHT 或 EQ 收低频。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV19N4y1p7uy/",
+     "title": "Marshall Shredmaster 与其复刻、Oxford Drive 音色对比测评（Joe Edelmann，B 站）"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "BeeBee PRE",
+   "zh": "基于 Xotic BB Preamp 过载激励效果器",
+   "knobs": [
+    "VOLUME",
+    "GAIN",
+    "BASS",
+    "TREBLE"
+   ],
+   "origin": "Xotic BB Preamp",
+   "tagline": "两级主动 EQ 的暖过载",
+   "character": "运放架构的「前级式」过载，Gain 从几乎纯净的推子一路到饱和失真，靠多级增益与柔软削波衔接。Bass、Treble 是主动式提升/衰减，能大幅改形状而不至于变刺。音色偏厚、带轻微压缩的黏性，中频略前，很适合把清音通道推成过载通道。",
+   "bestFor": "流行、fusion、教会乐手；清音平台想要一块万能过载的人",
+   "tips": "18V 供电更通透；放 AMP 前当推子，Gain 9 点、Volume 到 unity；Bass 别超 1 点，配高增益箱头会浑。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=pfQMy9xHYKE",
+     "title": "Xotic BB Preamp V1.5 过载/助推演示（ChrisPedalDemos）"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=p0vIRhM_xo4",
+     "title": "BB Preamp v1.5 配 Vox AC15 试听（TL Toneworks）"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "BeeBee +",
+   "zh": "基于 Xotic BB Plus 过载失真效果器",
+   "knobs": [
+    "VOLUME",
+    "GAIN",
+    "BASS",
+    "TREBLE"
+   ],
+   "origin": "Xotic BB Plus",
+   "tagline": "两块 BB 装一箱，可切可串",
+   "character": "把两套独立的 BB Preamp 电路塞进一个外壳：A、B 通道各有 Volume、Gain、Bass、Treble，可单独踩出，也能让 A 串进 B 做两级堆叠。单通道是厚实温暖的过载，串起来接近高增益失真的密度，同时保留主动 EQ 的塑形余地。动态介于压缩与开放之间。",
+   "bestFor": "现场需要一块顶两块、从节奏到主音全覆盖的乐手",
+   "tips": "A 通道做节奏、B 通道加 Gain 当主音；串接时压低 A 的 Volume，避免二次过载糊成一团。"
+  },
+  {
+   "module": "DS",
+   "name": "RIET",
+   "zh": "基于 Suhr Riot 失真效果器",
+   "knobs": [
+    "DIST",
+    "LEVEL",
+    "TONE",
+    "VOICING"
+   ],
+   "origin": "Suhr Riot Distortion",
+   "tagline": "小体积高增益，箱体感强",
+   "character": "为清音平台设计的高增益失真，内部多级运放增益加削波，声音像箱头已经被推到饱和。Tone 只做高频收放，核心在 Voicing 三段拨档：不同档改中频结构与增益量，从饱满摇滚节奏到紧凑主音。压缩感强但不糊，低音弦有力度，触感偏整齐。",
+   "bestFor": "硬摇滚、现代金属节奏与主音；清音 combo 想直接变高增益的人",
+   "tips": "只进清音通道或 IR 前，别叠在已有失真上；Voicing 中档最通用；Tone 过 1 点会刺。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=2TnTj1kvnyo",
+     "title": "Suhr Riot Distortion! Amp-like distortion as it should be（Sasha Ivantic）"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=BcPB4LUXp4A",
+     "title": "Suhr Riot - INSANE Amounts of Gain in a Tiny Pedal（John Nathan Cordy）"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=a7BmTPlTqjM",
+     "title": "Guthrie Govan 试 Suhr Riot Distortion（The Music Zoo）"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "TIGHT DS",
+   "zh": "基于 Amptweaker TightRock 失真效果器",
+   "knobs": [
+    "GAIN",
+    "TONE",
+    "VOLUME",
+    "TIGHT"
+   ],
+   "origin": "Amptweaker TightRock",
+   "tagline": "带 Tight 低切的高增益",
+   "character": "Amptweaker 的摇滚型高增益失真，Gain 结构偏「紧」：前置的 Tight 把进入削波级的低频切掉，让低音弦快速、颗粒清晰不糊。三段 EQ 与 Fat/Tight 拨档进一步改低频量与松紧，另带可调噪声门。音色现代干净，压缩感强，适合密集节奏。",
+   "bestFor": "现代摇滚、金属节奏、djent 前身；要紧凑低频的录音与现场",
+   "tips": "Tight 开大配降弦吉他最见效；Gain 别拧满，用前级 EQ 补；噪声门先关小，否则尾音被切断。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=yjtPn58h1no",
+     "title": "Amptweaker Tight Rock 评测（Guitar Player Magazine）"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=BMKxbufNHXU",
+     "title": "Amptweaker Tight Rock Jr（Mike Hermans）"
+    }
+   ]
+  },
+  {
+   "module": "DS",
+   "name": "FULL DS",
+   "zh": "基于 Fulltone GT-500 失真效果器",
+   "knobs": [
+    "VOLUME",
+    "DISTORTION",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "OVERDRIVE"
+   ],
+   "origin": "Fulltone GT-500",
+   "tagline": "纯 FET 两级失真加助推",
+   "character": "整块不用运放、不用削波二极管，全靠 9 颗 FET 与 2 颗 MOSFET 逐级放大到失真，动态与音箱感很强。失真侧带电感式中频（内部真有一颗 wah 电感）加 Bass/Treble，能大幅改中频形状；助推侧是独立过载通道。中间 Series 拨档可切换两者先后。",
+   "bestFor": "经典摇滚、硬摇滚；喜欢把两块单块串起来折腾的乐手",
+   "tips": "先决定 Series 方向：Boost 在前更脏、在后更响；收吉他音量能明显变清音，练动态很好用。"
+  },
+  {
+   "module": "DS",
+   "name": "GOLD CLON",
+   "zh": "基于 Klon Centaur gold 过载效果器",
+   "knobs": [
+    "GAIN",
+    "TREBLE",
+    "OUTPUT"
+   ],
+   "origin": "Klon Centaur Professional Overdrive",
+   "tagline": "电荷泵升压的人马过载",
+   "character": "最著名的透明过载：内部电荷泵把 9V 抬到约 18V 提高 headroom，双联电位器在加 Gain 时同步混入更多清音，所以低频与拨弦手感始终保留；1N34A 锗二极管做软削波，中频在 800Hz 附近隆起，高频带一点玻璃质感。Gain 极小，靠把音箱推过临界点。",
+   "bestFor": "布鲁斯、摇滚、session 乐手；把它当 always-on 推子的人",
+   "tips": "Gain 几乎不开才是正确用法；放失真后做润色、放最前当 buffer；Treble 收一点压高频。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV12SNq6wEZ8/",
+     "title": "60 元做一台 Klon Centaur 人马过载：Klon 二极管之谜（B 站）"
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "65 US DX",
+   "zh": "基于 Fender 65 Deluxe Reverb 音箱前级部分",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Fender '65 Deluxe Reverb（Blackface，单通道）",
+   "tagline": "22瓦黑脸甜清音",
+   "character": "黑脸 Deluxe Reverb：22W，两只 6V6 配 GZ34 胆整流，单通道两级 12AX7，只有音量与高低音。胆整流带来压缩感，头顶空间大却不死板，低频松而不肥，中频略靠后，高频丝绒般亮。音量过四开始自然破音，颗粒粗朴带回弹，手感偏软。",
+   "bestFor": "布鲁斯、乡村、复古摇滚；Bon Jovi、John Mayer 式甜失真",
+   "tips": "GAIN 3-4 清音、5-6 微破；BASS 收防轰，TREBLE 4-5，PRES 不过 5。配 1x12 黑脸 CAB。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1Js411F7PD/",
+     "title": "Fender '68 Custom Deluxe Reverb vs '65 Deluxe Reverb reissue"
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "65 US TW",
+   "zh": "基于 Fender 65 Twin Reverb 音箱前级部分",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Fender '65 Twin Reverb（Blackface，单通道）",
+   "tagline": "85瓦的清音地板",
+   "character": "黑脸 Twin Reverb：85W，四只 6L6GC 推 2×12，晶体管整流，故低频极紧、瞬态快、几乎不压缩。单通道仅两级 12AX7，靠 Bright 开关调明暗。清音头顶空间巨大，中频平直略薄，高频通透如玻璃；要它破音得把音量拧满，实为著名干净平台，手感硬朗。",
+   "bestFor": "乡村、爵士、放克与需要巨大清音平台的场合",
+   "tips": "GAIN 2-3 当地基，BASS 3、MID 5、TREBLE 5-6，PRES 到 6。CAB 选 2x12，不必加推子。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1gZ4y1A7K1/",
+     "title": "【手机直录】听听 Fender 65 Twin Reverb 的清音"
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "59 US BASS",
+   "zh": "基于 Fender 59 Bassman 音箱前级部分",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Fender '59 Bassman（5F6-A，Normal/Bright 双通道）",
+   "tagline": "四只十寸的鼻祖",
+   "character": "59 年 5F6-A Bassman：45W，两只 5881 配 GZ34 胆整流，推 4×10 开背箱，Normal 与 Bright 两通道共四级 12AX7，无主音量。低频弹、下潜不深却有弹簧感，中频厚实带鼻音，高频顺滑。音量过五就自然过载，颗粒粗、咬字清楚，是 Marshall 的原型。",
+   "bestFor": "布鲁斯、摇滚根源、六十年代英伦入侵；Buddy Guy 音色",
+   "tips": "GAIN 4-6 走布鲁斯破音，BASS 4、MID 6 补厚，TREBLE 4，PRES 3-4。CAB 配 4x10 风格。"
+  },
+  {
+   "module": "AMP",
+   "name": "US SONIC",
+   "zh": "基于 Fender Super Sonic 音箱前级部分",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Fender Super-Sonic 60（Vintage/Burn 双通道）",
+   "tagline": "Fender 也会咬人",
+   "character": "Super-Sonic 60：60W，两只 6L6GC 推 1×12，晶体管整流，双通道。Vintage 走黑脸清音，甜美开阔；Burn 再叠两级增益带独立 EQ，中频前推、低频收紧，饱和后仍留弦轮廓。清音软、失真紧，是套着 Fender 外壳的现代箱。",
+   "bestFor": "流行摇滚、现代布鲁斯、单机走清音到失真",
+   "tips": "Vintage GAIN 3-4 当清音，Burn GAIN 6 起。BASS 4-5、MID 5、TREBLE 5。CAB 用 1x12。"
+  },
+  {
+   "module": "AMP",
+   "name": "US BLUES CL",
+   "zh": "基于 Fender Blues Deluxe 音箱前级部分的清音通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Fender Blues Deluxe（Clean 清音通道）",
+   "tagline": "40瓦的美式甜清音",
+   "character": "Blues Deluxe：40W，两只 6L6 推 1×12 开背箱，晶体管整流，Clean 与 Drive 共用高低音。Clean 为两级 12AX7，清音比黑脸更厚暖：低频有肉、中频饱满靠前、高频收一点，属圆润美式。余量大，音量到五才轻微破，适合当平台。",
+   "bestFor": "布鲁斯、灵魂乐、流行摇滚的清音底座；SRV 式平台",
+   "tips": "GAIN 2-4 保清音，BASS 4、MID 5 补暖，TREBLE 4-5，PRES 4。配 1x12 开背 CAB 加 OD。"
+  },
+  {
+   "module": "AMP",
+   "name": "US BLUES OD",
+   "zh": "基于 Fender Blues Deluxe 音箱前级部分的过载通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Fender Blues Deluxe（Drive 过载通道）",
+   "tagline": "一脚踩进布鲁斯过载",
+   "character": "Blues Deluxe 的 Drive 通道：Clean 前级后再串一级 12AX7，共用 EQ 与主音量。过载偏膏状，中低频厚、颗粒圆滑不刺，高频柔化、低频略松。增益从轻度过载到中高失真，再上去会糊、压缩大，属老派布鲁斯过载；手感宽容。",
+   "bestFor": "布鲁斯过载、复古摇滚节奏、七十年代硬摇滚",
+   "tips": "GAIN 4-6 最像原箱，过 7 会糊；BASS 3-4，MID 6 提咬字，TREBLE 4。配 1x12 CAB。"
+  },
+  {
+   "module": "AMP",
+   "name": "J800",
+   "zh": "基于 Marshall JCM800 音箱前级部分",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Marshall JCM800 2203（单通道，带主音量）",
+   "tagline": "80年代摇滚标准答案",
+   "character": "JCM800 2203：100W，四只 EL34 推 4×12，晶体管整流，单通道带主音量，前级三级 12AX7 直接削波，靠 GAIN 与 MASTER 配比。低频紧实有弹性，中频略凹而咬字锋利，高频带砂纸颗粒。增益从 AC/DC 式 crunch 到八十年代重金属，手感直接。",
+   "bestFor": "硬摇滚与八十年代重金属；Slash、Zakk Wylde 式 riff",
+   "tips": "GAIN 5-7 走 crunch，8 以上配 OD 做金属；BASS 4、MID 6、TREBLE 5-6，PRES 5。配 4x12。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1zZ4y157cH/",
+     "title": "【天线吉他实验室】我的必备箱头 JCM800 2203 使用经验分享"
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1vw411c72N/",
+     "title": "4 台 Marshall 电子管箱头盲听大比拼（JMP1959/JCM800/JCM2000/JVM410）"
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "J900",
+   "zh": "基于 Marshall JCM900 音箱前级部分",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Marshall JCM900 4100 Dual Reverb（双通道）",
+   "tagline": "更凶更干的900",
+   "character": "JCM900 4100 Dual Reverb：100W，四只 EL34，晶体管整流，Clean 与 Overdrive 双通道加弹簧混响，前级靠二极管削波辅助增益。比 800 更现代：低频紧硬、中频平、高频亮利，增益更大更均匀。手感偏硬、压缩强，细腻度不如纯管削波。",
+   "bestFor": "九十年代硬摇滚、流行金属、朋克；需稳定高增益现场",
+   "tips": "GAIN 6-7 就足，别硬推；BASS 4、MID 5、TREBLE 5，PRES 4-5 压高频。配 4x12 V30。"
+  },
+  {
+   "module": "AMP",
+   "name": "PLX 100",
+   "zh": "基于 Marshall Plexi 100 音箱前级部分",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Marshall 1959 Super Lead 100（Plexi，无主音量）",
+   "tagline": "没有主音量的野兽",
+   "character": "1959 Super Lead Plexi：100W，四只 EL34，早期 GZ34 胆整流，Bright 与 Normal 两通道共四级 12AX7，无主音量，只能拧大音量破音。清音中频饱满带木头味、低频宽松；过六进入经典 plexi 过载，颗粒大、高频带金属光泽，手感极有弹性。",
+   "bestFor": "六十至七十年代硬摇滚；Hendrix、Page、早期 AC/DC",
+   "tips": "GAIN 6-8 才出味，BASS 3-4 防糊、MID 7、TREBLE 5，PRES 5-6。CAB 选 4x12 绿背。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1vw411c72N/",
+     "title": "4 台 Marshall 电子管箱头盲听大比拼（JMP1959/JCM800/JCM2000/JVM410）"
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "E650 CL",
+   "zh": "基于 Engl E650 音箱前级部分的清音通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "ENGL E650 Ritchie Blackmore Signature 100（Clean 通道）",
+   "tagline": "德式干净，冷而宽",
+   "character": "ENGL E650：100W，四只 6L6GC 配四只 ECC83，源自 Savage 架构，分 Clean/Crunch/Soft Lead/Heavy Lead，带 Bright 与 Contour。6L6 让清音更宽：低频紧深、中频平冷、高频透亮无 Fender 的甜。",
+   "bestFor": "硬摇滚与金属清音段落、极干净的分解和弦",
+   "tips": "GAIN 2-3 保干净，BASS 5、MID 5、TREBLE 5-6，PRES 5。配 2x12 或 4x12 现代 CAB，别配绿背。"
+  },
+  {
+   "module": "AMP",
+   "name": "E650 DS",
+   "zh": "基于 Engl E650 音箱前级部分的失真通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "ENGL E650 Ritchie Blackmore Signature 100（Lead 通道）",
+   "tagline": "德式高增益的锋利",
+   "character": "E650 的 Lead 侧：四只 ECC83 叠出多级增益，配 Lo/Hi Gain、Contour 塑形与 Lead Presence。6L6 让低频紧实、下潜快，中频被 Contour 推到咬人位置，高频锐利带金属砂。增益从经典摇滚覆盖到现代金属，音符分离度高，手感偏硬精准。",
+   "bestFor": "新古典金属、硬摇滚 solo；Blackmore 式快速乐句",
+   "tips": "GAIN 5-7，Contour 别全推；BASS 4、MID 6、TREBLE 5，PRES 4-5。配 V30 4x12 加 TS。"
+  },
+  {
+   "module": "AMP",
+   "name": "POWERBELL CL",
+   "zh": "基于 Engl E645 音箱前级部分的清音通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "ENGL Powerball E645（Clean 通道）",
+   "tagline": "为金属准备的干净底",
+   "character": "ENGL Powerball E645：100W，四只 6L6GC 加四只 ECC83，四段（Clean/Crunch/Lead1/Lead2），带 Bright、Bottom 与 Depth Punch。Clean 异常干净有弹性，低频深而不松、中频略凹、高频清楚。",
+   "bestFor": "现代金属清音、氛围分解和弦、djent 与 progressive",
+   "tips": "GAIN 2-3，BASS 5-6 加深度、MID 4-5、TREBLE 5，PRES 5。配 4x12 V30，低频别推太满。"
+  },
+  {
+   "module": "AMP",
+   "name": "POWERBELL DS",
+   "zh": "基于 Engl E645 音箱前级部分的失真通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "ENGL Powerball E645（Lead 1 / Lead 2 通道）",
+   "tagline": "低频怪兽，金属标配",
+   "character": "Powerball 的 Lead 1/2：增益级数更多更密，配 Middle Voiced 与 Depth Punch 塑形。低频极大且结实、下潜极深，中频刻意留凹槽让降弦 riff 有空隙，高频锐、attack 极快。覆盖现代硬摇滚到极端金属，饱和极高仍保分离；手感硬。",
+   "bestFor": "现代金属、金属核、djent、降弦 riff 与极端金属",
+   "tips": "GAIN 6-7 已饱和，MID 4 留凹槽、BASS 5、TREBLE 5-6，PRES 4。配 V30 4x12，加 TS808 收紧。"
+  },
+  {
+   "module": "AMP",
+   "name": "BLACKNIGHT CL",
+   "zh": "基于 Engl E650 Blackmore 签名款音箱前级清音通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "ENGL Blackmore（E650 平台，Blacknight 清音通道）",
+   "tagline": "黑马签名款的亮清音",
+   "character": "Blacknight 取样自 ENGL Blackmore 签名款，即 E650 平台：6L6 声底配四只 ECC83，取 Clean 侧并带 Bright。与 E650 CL 同源，但取样更靠前级轻推：清音更亮、拨片攻击更强，低频略收、中频更靠前。头顶空间大、压缩少，适合当干净画布。",
+   "bestFor": "硬摇滚清音、八十年代金属分解、需明亮 attack 的 funk",
+   "tips": "GAIN 3 起，TREBLE 5-6 提 attack，BASS 4、MID 5，PRES 5。配 4x12 或 2x12，前面加压缩。"
+  },
+  {
+   "module": "AMP",
+   "name": "BLACKNIGHT DS",
+   "zh": "基于 Engl E650 Blackmore 签名款音箱前级失真通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "ENGL Blackmore（E650 平台，Blacknight 失真通道）",
+   "tagline": "紫金时期的锋利",
+   "character": "Blacknight 失真侧：在 Blackmore 平台 Lead 结构上再推增益，取样偏向 Heavy Lead 加 Bright 开启。低频紧、中频带明显鼻腔推挤、高频锐利有金属光泽，音符头特别清楚。增益比 E650 DS 更凶，饱和后仍留弦轮廓；手感紧而略欠圆润。",
+   "bestFor": "八十年代重金属与新古典速弹；Rainbow、Deep Purple",
+   "tips": "GAIN 5-7，MID 6 推鼻腔感，TREBLE 5、BASS 4，PRES 4。配 V30 4x12，加 delay 做 solo。"
+  },
+  {
+   "module": "AMP",
+   "name": "MARKIII CL",
+   "zh": "基于 Mesa Boogie MARK III 音箱前级部分的清音通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Mesa Boogie Mark III（R1 清音通道，Simul-Class）",
+   "tagline": "加州清音，肥而圆",
+   "character": "Mesa Boogie Mark III：Simul-Class 输出（常见 2×6L6 加 2×EL34，约 75-85W），R1/R2/R3 三通道，可选五段图示 EQ。R1 清音以肥圆温暖著称：低频厚而不散、中频饱满、高频顺滑略暗，头顶空间不如 Fender 大但更有肉，手感柔和。",
+   "bestFor": "融合爵士、布鲁斯、八十年代流行金属清音；Santana",
+   "tips": "GAIN 3-4，BASS 3-4 防糊、MID 5-6、TREBLE 5，PRES 5。配 1x12 开背 CAB，EQ 拉低 80Hz。"
+  },
+  {
+   "module": "AMP",
+   "name": "MARKIII DS",
+   "zh": "基于 Mesa Boogie MARK III 音箱前级部分的失真通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Mesa Boogie Mark III（R3 Lead 通道）",
+   "tagline": "Santana 的歌唱失真",
+   "character": "Mark III 的 R3 Lead：前级多级增益叠加，可配五段图示 EQ 塑形。失真以歌唱性闻名：中频厚且突出、低频紧、高频圆润不刺，延音长、颗粒连成片，solo 时像内置压缩一样顺滑。增益从中增益布鲁斯覆盖到高增益金属，手感偏软，很吃揉弦。",
+   "bestFor": "融合爵士摇滚 solo、拉丁摇滚；Santana 与 Petrucci",
+   "tips": "GAIN 6-7 最像原机，MID 7 推歌唱感，BASS 4、TREBLE 5，PRES 5。配 EVM 风格 1x12，加压缩。"
+  },
+  {
+   "module": "AMP",
+   "name": "MARKV CL",
+   "zh": "基于 Mesa Boogie MARK V 音箱前级部分的清音通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Mesa Boogie Mark V（Ch1：Clean / Fat / Tweed）",
+   "tagline": "九种模式的全能清音",
+   "character": "Mark V：90W，四只 6L6 走 Simul-Class（可换 EL34），三通道九模式，Ch1 分 Clean、Fat、Tweed。清音比 Mark III 更通透：低频干净、中频平直、高频更开，解析力提升。Fat 加厚低频与增益，Tweed 模拟老 Fender 的松软压缩。",
+   "bestFor": "全能清音平台、融合与流行、需极高解析的分解和弦",
+   "tips": "Clean 模式 GAIN 3，Fat 模式 GAIN 4；BASS 4、MID 5、TREBLE 5，PRES 5。配 2x12。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1t4411p7VB/",
+     "title": "「美式夹心！」铁人测评 Mesa Boogie Mark V 25 / LoneStar"
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "MARKV DS",
+   "zh": "基于 Mesa Boogie MARK V 音箱前级部分的失真通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Mesa Boogie Mark V（Ch3：IIC+ / Mark IV / Extreme）",
+   "tagline": "IIC+ 到 Extreme",
+   "character": "Mark V 的 Ch3 含 IIC+、Mark IV、Extreme 三模式，四只 6L6 输出。IIC+ 是八十年代金属圣杯：中频紧实带哇感、低频极紧、高频锐利有颗粒；Mark IV 更厚更饱和，Extreme 把低频与增益推满。attack 极快，配五段 EQ 可做勺形。",
+   "bestFor": "前卫金属、现代金属节奏与 solo；Dream Theater 音色",
+   "tips": "GAIN 6-7，MID 5-6 保咬字、BASS 3-4 防浑，TREBLE 5-6，PRES 4。配 V30 4x12，加 TS 收紧。"
+  },
+  {
+   "module": "AMP",
+   "name": "TRI REC CL",
+   "zh": "基于 Mesa Boogie Triple Rectifier 的清音通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Mesa Boogie Triple Rectifier（Ch1 Clean / Pushed）",
+   "tagline": "150瓦的美式大干净",
+   "character": "Triple Rectifier：150W，六只 6L6，硅二极管整流而非胆整流，三通道，Ch1 为 Clean 与 Pushed。清音极宽大、头顶空间惊人：低频深而干净、中频平、高频明亮通透，几乎不压缩。Pushed 加一点前级增益做毛边，功率巨大让它始终从容。",
+   "bestFor": "另类摇滚、后摇、需巨大清音墙的现场；氛围音色",
+   "tips": "GAIN 2-3，BASS 4-5 别贪、MID 5、TREBLE 5，PRES 5。配 4x12 V30，音量开大有惊喜。"
+  },
+  {
+   "module": "AMP",
+   "name": "TRI REC DS",
+   "zh": "基于 Mesa Boogie Triple Rectifier 的失真通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Mesa Boogie Triple Rectifier（Ch3：Raw / Vintage / Modern）",
+   "tagline": "现代金属的一堵墙",
+   "character": "Triple Rectifier 的 Ch3 含 Raw、Vintage、Modern，六只 6L6 提供 150W 余量，硅整流让低频硬且快。Modern 是招牌：低频厚如墙、中频深深凹陷、高频带砂砾，增益极高且饱和，刷弦有推土机感。手感硬、压缩大，多轨叠加极占空间。",
+   "bestFor": "金属核、后硬核、现代金属节奏；Korn、Lamb of God",
+   "tips": "GAIN 6-7 足够，BASS 3 减浑、MID 3-4 留凹槽、TREBLE 5，PRES 4。配 V30 4x12，加 TS 收紧。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1jw411e7y7/",
+     "title": "80s 流行金属上古神器（ADA MP1 / Mesa 双整流 / Peavey 6505 / JCM2000）"
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "ROCK VRB CL",
+   "zh": "基于 Orange Rockerverb 音箱前级部分的清音通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Orange Rockerverb 100（Clean 清音通道）",
+   "tagline": "橘子味的厚清音",
+   "character": "Orange Rockerverb 100：100W，四只 EL34 推 4×12，晶体管整流，Clean 与 Dirty 双通道加弹簧混响，前级四只 ECC83。清音是英式厚而暗：低频丰满带木头味、中频浓稠靠前、高频收得早且圆润。头顶空间中等，音量推大会提前破音，手感黏。",
+   "bestFor": "复古摇滚、stoner、doom、英伦摇滚；QOTSA 式音色",
+   "tips": "GAIN 4-5 得微破清音，BASS 5、MID 6、TREBLE 4，PRES 3-4。配 4x12 V30 或绿背，前面加 fuzz。"
+  },
+  {
+   "module": "AMP",
+   "name": "ROCK VRB DS",
+   "zh": "基于 Orange Rockerverb 音箱前级部分的失真通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Orange Rockerverb 50 MKIII（Dirty 通道）",
+   "tagline": "橙皮厚墙式中高增益",
+   "character": "4×ECC83 加 2×ECC81 前级，2×EL34 后级 50W，可切 25W。失真通道增益级多，中频厚实前凸，低频松而有体积，高频圆钝不刺；从经典摇滚到现代金属都有余量，手感发黏、延音长，拨弦力度仍能分辨。",
+   "bestFor": "石人摇滚、现代金属、Queens of the Stone Age 式厚音墙",
+   "tips": "GAIN 10–11 点已足，BASS 不超 11 点防糊，MID 12–1 点，TREBLE 11 点；配 CITRUS 412。"
+  },
+  {
+   "module": "AMP",
+   "name": "CITRUS 30",
+   "zh": "基于 Orange AD30 音箱前级部分",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Orange AD30（单通道前级）",
+   "tagline": "EL84 奶油英式失真",
+   "character": "30W、4×EL84 后级配 GZ34 胆整流，前级两级增益、不靠堆叠。清音圆润带鼻音，中频靠前，低频不紧但有弹性，高频柔和带绒感；音量推大后进入饱满过载，压缩自然，靠手上力度控制脏度。",
+   "bestFor": "英式摇滚、蓝调摇滚、Oasis 式刷弦",
+   "tips": "GAIN 过 12 点才脏，BASS 10–11 点、MID 1 点、TREBLE 11–12 点；配 CITRUS 212，前加 TS。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1UP4y187za/",
+     "title": "【Tubes&Tone】复古英国声 Orange AD30"
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "CITRUS 50",
+   "zh": "基于 Orange OR50 音箱前级部分",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Orange OR50（单通道前级）",
+   "tagline": "粗粝复古英式咆哮",
+   "character": "50W、2×EL34、晶体整流，单通道、增益结构简单直接。中低频厚而毛糙，高频带颗粒感的咬，清音头不算大但冲击强；轻推到浓密失真过渡自然，手感硬朗，音量与拨弦力度反馈明显。",
+   "bestFor": "复古硬摇滚、石人摇滚、Led Zeppelin 式粗节奏",
+   "tips": "GAIN 12 点最像原箱，BASS 11 点、MID 1 点、TREBLE 12 点、PRES 略降；配 CITRUS 412。"
+  },
+  {
+   "module": "AMP",
+   "name": "SLOW 100 CR",
+   "zh": "基于 Soldano SLO-100 音箱前级部分的 Crunch 通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Soldano SLO-100（Crunch 通道）",
+   "tagline": "改装 Plexi 式脆响",
+   "character": "100W、4×6L6 后级，前级多级 12AX7 级联，音调网络置于增益级之后以保住高频。Crunch 增益适中，中频集中、低频紧实、高频开阔带亮泽；手感直接，拨弦细节清楚，像被改装过的 Plexi 节奏声。",
+   "bestFor": "80 年代硬摇滚、Van Halen 式节奏与独奏",
+   "tips": "GAIN 10–12 点做节奏，BASS 12 点、MID 1 点、TREBLE 12 点；配 SLOW 412，前加清推可提紧度。"
+  },
+  {
+   "module": "AMP",
+   "name": "SLOW 100 DS",
+   "zh": "基于 Soldano SLO-100 音箱前级部分的失真通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Soldano SLO-100（Overdrive 通道）",
+   "tagline": "丝滑高增益的传奇",
+   "character": "同样 4×6L6、100W，Overdrive 通道比 Crunch 多两级增益，饱和高却保住音符分离。中频饱满前凸，低频紧而有弹性，高频顺滑不刺；手感会唱、延音长，失真结构细密，是九十年代高增益的参照。",
+   "bestFor": "高增益独奏、硬摇滚与融合、Steve Vai 式延音",
+   "tips": "GAIN 11–1 点，BASS 11 点防浑、MID 12–1 点、TREBLE 11 点、PRES 12 点；配 SLOW 412。"
+  },
+  {
+   "module": "AMP",
+   "name": "DR.ZEE 18 JR",
+   "zh": "基于 DR.Z Maz18 Jr 音箱前级部分",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Dr. Z Maz 18 Jr（MAZ 18 NR 单通道前级）",
+   "tagline": "EL84 灵动咬字",
+   "character": "18W、2×EL84 阴极偏压、5AR4 胆整流。前级增益不高，清音透亮有弹性，中频略凹、低频紧凑不肥，高频带 EL84 的甜亮；推大后进入带咬的过载，动态范围宽，靠拨弦与音量控制脏度。",
+   "bestFor": "乡村、蓝调、独立摇滚、Brad Paisley 式清亮",
+   "tips": "GAIN 12 点内清音，过 2 点才失真；BASS 11 点、MID 12 点、TREBLE 11–12 点；配 DR.ZEE 112。"
+  },
+  {
+   "module": "AMP",
+   "name": "DR.ZEE RECK",
+   "zh": "基于 DR.Z Z-Wreck 音箱前级部分",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Dr. Z Z-Wreck（单通道前级）",
+   "tagline": "Wreck 式爆裂感应",
+   "character": "30W 级、4×EL84 后级、5AR4 整流，3×12AX7 前级。清音通透有空气感，中频饱满、低频结实，高频亮而不刺；增益上升极快，12 点后迅速进入浓烈过载，对拨弦力度与琴上音量极其敏感。",
+   "bestFor": "蓝调摇滚、独立摇滚、Trainwreck 爱好者",
+   "tips": "GAIN 从 10 点试起，变化极敏感；BASS 11 点、MID 12 点、TREBLE 11 点；配 DR.ZEE 212，慎加推子。"
+  },
+  {
+   "module": "AMP",
+   "name": "JET 100H CL",
+   "zh": "基于 Jet City JCA100H 音箱前级部分的清音通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Jet City JCA100H（Clean 通道）",
+   "tagline": "Soldano 血统平价清音",
+   "character": "100W、4×6L6 后级，Soldano 设计的双通道电路。清音 headroom 大，低频干净紧实，中频平直略暖，高频明亮不刺；高音量下仍不易破音，适合当单块平台，手感偏硬朗、反应快。",
+   "bestFor": "单块平台、摇滚清音、预算有限的现场",
+   "tips": "GAIN 9–11 点保干净，BASS 12 点、MID 12 点、TREBLE 12 点；配 1960 412，前接失真块很合适。"
+  },
+  {
+   "module": "AMP",
+   "name": "JET 100H OD",
+   "zh": "基于 Jet City JCA100H 音箱前级部分的过载通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Jet City JCA100H（Overdrive 通道）",
+   "tagline": "平价 SLO 式高增益",
+   "character": "与清音共用 4×6L6 后级和音调网络，过载通道多一级增益。中频突出、低频紧实，高频带细颗粒，失真密度接近 SLO 但更直接、少些丝滑；GAIN 覆盖经典摇滚到 Thrash 的范围。",
+   "bestFor": "金属、硬摇滚、预算型高增益录音室",
+   "tips": "GAIN 11–1 点，BASS 11 点、MID 1 点、TREBLE 12 点；配 SLOW 412 或 1960 412，降噪必开。"
+  },
+  {
+   "module": "AMP",
+   "name": "JAZZ 120",
+   "zh": "基于 Roland JC-120 音箱前级部分",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Roland JC-120 Jazz Chorus（前级）",
+   "tagline": "晶体管水晶冷清音",
+   "character": "120W 全晶体管、原箱 2×12，没有胆机压缩。前级极干净，低频紧、下潜一般，中频平直略前，高频冷亮带玻璃感；几乎不自然过载，失真交给踏板，手感瞬时、忠实反映演奏。",
+   "bestFor": "爵士、后摇、New Wave、Andy Summers 式合唱清音",
+   "tips": "GAIN 压低，BASS 12 点、MID 12 点、TREBLE 11–12 点防刺；配 JAZZ 212，后接 CHORUS。"
+  },
+  {
+   "module": "AMP",
+   "name": "UK30 CL",
+   "zh": "基于 Vox AC30 音箱前级部分清音设置",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Vox AC30（Top Boost 清音设置）",
+   "tagline": "英式钟声 EL84 清音",
+   "character": "30W、4×EL84、GZ34 胆整流，Top Boost 通道带独立高、低频。清音通透带钟声泛音，中频略凹、低频不肥，高频亮而有咬；音量过半后自然压缩，进入甜美的边缘过载，手感弹性十足。",
+   "bestFor": "英伦入侵、The Beatles 与 Queen 式清音刷弦",
+   "tips": "GAIN 10–11 点，BASS 11 点、MID 12 点、TREBLE 11 点（过高会刺）；配 UK 212。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1o6421f7UN/",
+     "title": "AC10C1 / AC15C1 / AC30C2 过载推前级对比（4K）"
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "UK30 OD",
+   "zh": "基于 Vox AC30 音箱前级部分过载设置",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Vox AC30（过载设置）",
+   "tagline": "钟声过载的英伦咬",
+   "character": "同为 4×EL84 后级，前级推得更深。过载时中频转饱满、低频略松，高频仍保 chime 但带刺；压缩感强，音符彼此交融，适合和弦刷奏；GAIN 过高会糊，要靠 TREBLE 与音量拉开层次。",
+   "bestFor": "英伦摇滚、Britpop、R.E.M. 式 jangle 过载",
+   "tips": "GAIN 1–2 点，BASS 10–11 点、MID 1 点、TREBLE 11 点；配 UK 212，前面可加清推。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1o6421f7UN/",
+     "title": "AC30C2 前级开满 + 过载推子对比（4K）"
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "HWT 103",
+   "zh": "基于 Hiwatt DR-103 音箱前级部分",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Hiwatt DR-103 Custom 100（前级）",
+   "tagline": "铁塔般的干净冲击",
+   "character": "100W、4×EL34、晶体整流配 Partridge 变压器，双通道 Normal/Brilliant。清音 headroom 极大，低频紧实有力，中频平直，高频清晰不刺；几乎不压缩，冲击感强，是 The Who 式巨响的根基。",
+   "bestFor": "经典摇滚、The Who 与 Pink Floyd 式大动态清音",
+   "tips": "GAIN 压低，BASS 12 点、MID 12 点、TREBLE 12 点；配 HWT 412，靠音量与推子做脏度。"
+  },
+  {
+   "module": "AMP",
+   "name": "PV 5050 CL",
+   "zh": "基于 Peavey 5150 音箱前级部分的清音通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Peavey 5150（Rhythm 通道清音设置）",
+   "tagline": "硬朗直接的美式清音",
+   "character": "120W、4×6L6 后级、晶体整流，前级多级 12AX7 级联。清音 headroom 大但声音偏硬，低频紧、中频平，高频清晰偏亮；不像 Fender 那样柔，颗粒分明，推大后带轻微粗糙。",
+   "bestFor": "现代摇滚清音、金属清音段、单块平台",
+   "tips": "GAIN 9–10 点保干净，BASS 11 点、MID 12 点、TREBLE 11 点；配 PV 5050 412，可加压缩。"
+  },
+  {
+   "module": "AMP",
+   "name": "PV 5050 DS",
+   "zh": "基于 Peavey 5150 音箱前级部分的失真通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Peavey 5150（Lead 通道）",
+   "tagline": "Brown Sound 标尺",
+   "character": "同为 120W、4×6L6 后级，Lead 通道五级增益级联，带 resonance 与 presence。低频紧而猛，中频凹出金属勺形，高频锐利；增益极大仍保音符边界，手感快速、压迫感强，是现代金属的参照。",
+   "bestFor": "金属核、Thrash、Machine Head 式现代金属节奏",
+   "tips": "GAIN 11–1 点已够，BASS 11 点、MID 10 点、TREBLE 12 点、PRES 12 点；配 PV 5050 412。"
+  },
+  {
+   "module": "AMP",
+   "name": "REGAL TONE CL",
+   "zh": "基于 Tone King Falcon 音箱前级部分的 Rhythm 通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Tone King Falcon（Rhythm 通道，12W 1×10）",
+   "tagline": "黑面式温润小清音",
+   "character": "12W、6V6 后级、1×10 箱体，内置衰减。Rhythm 为黑面风格：清音温暖圆润，低频略松、中频自然，高频柔顺不刺；headroom 小，音量一大就进入边缘破音，手感软而有弹性。",
+   "bestFor": "复古流行、乡村、小音量录音室清音",
+   "tips": "GAIN 10 点内最干净，BASS 12 点、MID 12 点、TREBLE 11 点；配 REGAL TONE 110，借衰减开大。"
+  },
+  {
+   "module": "AMP",
+   "name": "REGAL TONE Od1",
+   "zh": "基于 Tone King Falcon 音箱前级部分的 Tweed 通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Tone King Falcon（Tweed 通道）",
+   "tagline": "Tweed 中频的粗布脏",
+   "character": "同一 12W、6V6 后级，Tweed 档改变前级音调与增益结构。中频明显凸起，低频收紧，高频带纸盆般的粗糙；增益中等，破音颗粒大而松，像老 Fender 被推爆，手感直接、少有压缩。",
+   "bestFor": "芝加哥蓝调、复古摇滚、Neil Young 式粗粒",
+   "tips": "GAIN 12–2 点，BASS 11 点、MID 1 点、TREBLE 11 点；配 REGAL TONE 110，少加推子留原味。"
+  },
+  {
+   "module": "AMP",
+   "name": "REGAL TONE Od2",
+   "zh": "基于 Tone King Falcon 音箱前级部分的 Lead 通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Tone King Falcon（Lead 通道）",
+   "tagline": "小箱体的大增益歌唱",
+   "character": "Lead 档在 Tweed 基础上再提增益与中高频。失真饱满绵密，中频靠前、低频紧，高频亮而不刺；虽只有 12W，压缩与延音却足，手感会唱，适合把独奏推到最前。",
+   "bestFor": "蓝调摇滚独奏、经典摇滚主音音色与连奏",
+   "tips": "GAIN 1–3 点，BASS 11 点、MID 12 点、TREBLE 11 点；配 REGAL TONE 110，后接少量延时。"
+  },
+  {
+   "module": "AMP",
+   "name": "CAROL CL",
+   "zh": "基于 Two Rock Coral 音箱前级部分的清音通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Two-Rock Coral（清音通道，50W 版）",
+   "tagline": "贵族级黑面清音",
+   "character": "50W、2×6L6，双通道共享 EQ、级联增益结构，另有 100W 版。清音通透细腻，低频饱满带回弹，中频平顺，高频华丽有空气感；headroom 大，手感灵敏，音量与拨弦层次分明。",
+   "bestFor": "融合爵士、蓝调、John Mayer 式清音",
+   "tips": "GAIN 10 点内，BASS 12 点、MID 12 点、TREBLE 11–12 点；配 TWO STONES 212，后接板式混响。"
+  },
+  {
+   "module": "AMP",
+   "name": "CAROL OD",
+   "zh": "基于 Two Rock Coral 音箱前级部分的过载通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Two-Rock Coral（过载通道）",
+   "tagline": "由清音延伸的绵密过载",
+   "character": "过载是清音通道的级联延伸，而非独立 Lead 通道。中频厚而不挤，低频保持紧实，高频圆润；增益中等偏多，失真细密、动态保留好，收小琴上音量即可回到清音，两通道衔接自然。",
+   "bestFor": "蓝调摇滚、融合独奏、Dumble 式歌唱音色",
+   "tips": "GAIN 12–2 点，BASS 11 点、MID 12 点、TREBLE 11 点；配 TWO STONES 212，可叠清推。"
+  },
+  {
+   "module": "AMP",
+   "name": "CARDEFF",
+   "zh": "基于 Two Rock Cardiff 音箱前级部分",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Two-Rock Cardiff（15W 单通道前级）",
+   "tagline": "英式 chime 厚中频",
+   "character": "15W、2×EL84 后级、2×12AX7 前级，单通道，原机只有 Low/Hi EQ、Volume 与 Contour。兼具英式 chime 与 Two-Rock 的厚中频、结实低频；从清音到中等过载，压缩比一般 EL84 箱少，手感干净利落。",
+   "bestFor": "英式流行、独立摇滚、小音量录音室",
+   "tips": "GAIN 11–1 点，BASS 11–12 点、TREBLE 11–12 点、PRES 居中；配 CARDEFF 112，高频宜收。"
+  },
+  {
+   "module": "AMP",
+   "name": "EV 5050 CL",
+   "zh": "基于 EVH 5150 音箱前级部分的清音通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "EVH 5150III（Clean 通道）",
+   "tagline": "高 headroom 清音",
+   "character": "50W 或 100W、6L6 后级，三通道 Clean/Crunch/Lead。清音通道干净通透，低频紧、中频平直略前、高频明亮；headroom 很大，几乎不自然过载，是金属乐队少见的好清音平台。",
+   "bestFor": "现代摇滚清音、金属乐队清音段、单块平台",
+   "tips": "GAIN 9–11 点，BASS 12 点、MID 12 点、TREBLE 11 点；配 EV 5050 412，可加压缩与合唱。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1B9XcYgERS/",
+     "title": "Fender Super Reverb vs EVH 5150III 清音对比"
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "EV 5050 DS",
+   "zh": "基于 EVH 5150 音箱前级部分的失真通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "EVH 5150III（Lead 通道）",
+   "tagline": "现代高增益的精准利刃",
+   "character": "6L6 后级给出紧实低频，Lead 通道增益极高却保音符分离。中频可调范围大，高频锐利带嘶，低频快速受控；手感极快、压缩明显，适合高速闷音与复杂和弦，也扛得住独奏。",
+   "bestFor": "现代金属、Djent、Van Halen 后期音色",
+   "tips": "GAIN 11–1 点，BASS 11 点、MID 10–11 点、TREBLE 12 点、PRES 12 点；配 EV 5050 412。"
+  },
+  {
+   "module": "AMP",
+   "name": "HT CLUB CL",
+   "zh": "基于 Blackstar HT Stage 100 音箱前级部分的清音通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Blackstar HT Stage 100（HT Venue 系列 100W 箱头，清音通道）",
+   "tagline": "英式清音的通透底子",
+   "character": "Blackstar HT Stage 100 的清音通道：100W、4 支 EL34 后级，前级带 ISF 旋钮，可在英式厚实与美式通透之间无级过渡。清音本身干净利落，中频饱满不刺，高频有玻璃感但收得住，动态余量大。它是综合效果器里难得的干净平台，推吃力时也只是轻微压缩，不会突然变硬。",
+   "bestFor": "干净平台、清音扫弦、过载与延时前的底音",
+   "tips": "GAIN 保持 9–11 点，用 MST 提音量；CAB 选 US TWN 212 或 1960 412；想更亮把 PRES 推到 1 点。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1HB4y1F76V/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "HT CLUB DS",
+   "zh": "基于 Blackstar HT Stage 100 音箱前级部分的失真通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Blackstar HT Stage 100（HT Venue 系列 100W 箱头，OD1/OD2 失真通道）",
+   "tagline": "厚壁高增益的英式失真",
+   "character": "HT Stage 100 的失真通道由两级增益叠加，比清音通道厚一档：中低频密实，颗粒偏现代英式，音符之间有黏性，适合长音与和弦重击。ISF 往美式拧会收紧低频、突出 2–4kHz 的切割感；往英式拧则更肥更暖。整体压缩适中，不像美式高增益那样糊，收吉他音量能明显减失真。",
+   "bestFor": "硬摇滚节奏、主音 solo、需要颗粒感的英式高增益",
+   "tips": "GE200 里 GAIN 别顶满，11–1 点已足够；CAB 用 1960 412 或 HT 412；MID 拉半格防糊。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1u4411c7zk/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "HUGEN CL",
+   "zh": "基于 Diezel Hagen 音箱前级部分的清音通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Diezel Hagen 清音通道（Ch1 Clean，100W / 6×12AX7 四通道箱头）",
+   "tagline": "德系旗舰的聚焦清音",
+   "character": "Diezel Hagen 是 100W、6 支 12AX7 前级的四通道德系旗舰，清音通道以「紧、聚焦」著称：低频收得干净不拖尾，中频有木质厚度，高频延伸顺滑不刺。它不是 Fender 那种松软水波清音，而是能在高音量下保持形状的固态清音，分解和弦时每个音的轮廓都清楚。Deep 旋钮加强低频耦合。",
+   "bestFor": "大音量清音、分解和弦、现代金属的干净前奏",
+   "tips": "GAIN 压低换最大 headroom；配 GAS STATION 412（G12K-100）最像原厂；PRES 略降更耐听。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1npJRzREJm/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "HUGEN OD",
+   "zh": "基于 Diezel Hagen 音箱前级部分的过载通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Diezel Hagen Crunch 通道（Ch2 Crunch）",
+   "tagline": "crunch 与现代失真之间",
+   "character": "Hagen 的 Crunch 通道覆盖经典摇滚到现代摇滚：GAIN 在低位是硬边 crunch，往上一格就变成厚墙节奏。与清音通道相比，它把中频往前推、低频收紧，音符起音有「咬」的质感，松弦时仍保留空气感。它的过载不是削波堆出来的糊，而是分层叠加，吉他音量旋钮在这一档特别有效。",
+   "bestFor": "经典摇滚节奏、蓝调摇滚、轻度过载的主音",
+   "tips": "GAIN 10–12 点当 crunch，再串 DS 模块推；CAB 选 1960 412，DISTANCE 稍大更开。",
+   "videos": [
+    {
+     "url": "https://boogieforum.com/threads/diezel-hagen-studio-clip-and-video.53909/",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1vd4y1H7ds/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "HUGEN DS",
+   "zh": "基于 Diezel Hagen 音箱前级部分的失真通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Diezel Hagen Mega / Lead 通道（Ch3–Ch4，100W 高增益）",
+   "tagline": "现代高增益的德式重锤",
+   "character": "Hagen 的 Mega 与 Lead 通道是这台机器的招牌：极高增益下依然保持音符分离度，低把位重和弦不糊成一团，低频紧实、中频有拳感、高频带一点干燥的砂纸质感。压缩自然，长音不啸叫，五度和弦的拍频清楚。它比 Herbert 更生猛开放，手感稍松，适合降弦与 progressive 金属。",
+   "bestFor": "现代金属节奏、降弦 riff、需要清晰度的高增益 solo",
+   "tips": "GAIN 12–2 点就够凶；MID 别低于 11 点；CAB 配 REC 412 或 GAS STATION 412。",
+   "videos": [
+    {
+     "url": "https://www.rig-talk.com/forum/threads/tony-mckenzie-diezel-hagen-review-video.152524/",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1vd4y1H7ds/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "KOCHE OD",
+   "zh": "基于 Koch Powertone 音箱前级部分的过载通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Koch Powertone（荷兰手工 EL34 箱头，过载通道）",
+   "tagline": "荷兰手工的弹性过载",
+   "character": "Koch Powertone 是荷兰小厂手工头，EL34 后级、50/100W 可切，声音带着欧陆改良 Marshall 的味道：过载通道颗粒偏圆，中频厚而不顶，低频有弹性，推弦时能听出管子被压住的呼吸感。增益范围比外观看起来大，从轻度过载到硬摇滚都能覆盖，但对手上拾音器很敏感，单线圈会更清透。",
+   "bestFor": "蓝调、经典摇滚、需要手感反馈的中增益",
+   "tips": "GAIN 从 10 点慢慢加；CAB 试 DR.ZEE 212 换掉英式味；PRES 略降更暖。"
+  },
+  {
+   "module": "AMP",
+   "name": "KOCHE DS",
+   "zh": "基于 Koch Powertone 音箱前级部分的失真通道",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "Koch Powertone（荷兰手工 EL34 箱头，失真 / Lead 通道）",
+   "tagline": "厚而不糊的欧陆失真",
+   "character": "Powertone 的失真档把过载通道的中频再往前推一步：增益更高、压缩更紧，却保留了 EL34 带毛边的谐波，不是美式高增益那种塑料光滑。低频比英式箱头更收，适合快速连击与泛音；高频偏亮，TREBLE 过 1 点容易刺，MID 稍微拉起来反而更顺。整体听感介于 80 年代硬摇滚与现代摇滚之间。",
+   "bestFor": "80 年代硬摇滚、主音、需要咬字感的失真节奏",
+   "tips": "TREBLE 收到 11 点、MID 1 点最平衡；CAB 搭 EAGLE P412 补低频。"
+  },
+  {
+   "module": "AMP",
+   "name": "ACOUSTIC 1",
+   "zh": "原声吉他音色模拟 1",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "GE200 内置原声吉他前级模拟 1（压电拾音器取向，非真实音箱复刻）",
+   "tagline": "压电脆亮的木吉他底音",
+   "character": "这不是真实音箱的复刻，而是 GE200 自带的木吉他前级模拟：模拟压电拾音器直接进台的信号链，把 Piezo 那种过于清楚的高频与硬边修圆，同时补上木箱共鸣的低中频，削掉电吉他式的 2–3kHz 尖刺。三档中这一档最中性，保留指弹的指甲细节与弦噪，听起来像隔了一点距离的琴身，而不是贴脸的拾音器。",
+   "bestFor": "指弹、分解和弦、把电箱琴直接送进 PA",
+   "tips": "接木吉他时 CAB 选 ACOUSTIC 112 或关掉；GAIN 别超 10 点，避免压电信号过载。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/av35468241/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "ACOUSTIC 2",
+   "zh": "原声吉他音色模拟 2",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "GE200 内置原声吉他前级模拟 2（暖厚取向，非真实音箱复刻）",
+   "tagline": "更暖更厚的木箱共鸣",
+   "character": "第二档在原声模拟上加了明显的低频与低中频：声音变暖变厚，琴身箱音更多，高频的金属感被柔化。适合薄声的旅行琴、小箱体或压电输出偏亮的琴——它把 100–300Hz 补起来，让扫弦不再像纸片，同时保留足够弦细节，不至于变成闷住的木桶声，更像在安静房间里弹一把开声多年的全单。",
+   "bestFor": "扫弦伴奏、薄声木吉他、录音时少加 EQ",
+   "tips": "GAIN 10 点、BASS 12 点起；与 ACOUSTIC 1 来回切，选更贴琴身的那档。"
+  },
+  {
+   "module": "AMP",
+   "name": "ACOUSTIC 3",
+   "zh": "原声吉他音色模拟 3",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "origin": "GE200 内置原声吉他前级模拟 3（明亮现代取向，非真实音箱复刻）",
+   "tagline": "明亮现代的木吉他取向",
+   "character": "第三档把重心移到高频与临场感：弦的金属光泽、泛音与指甲触弦的嗒声都被强调，低频相对收紧，整体更亮更现代。它接近尼龙弦或现代指弹录音里那种贴脸的清晰度，也适合需要穿透混音的木吉他节奏。缺点是容易放大压电的 quack 味，配薄琴时要把 TREBLE 收一点，或用 MID 做补偿。",
+   "bestFor": "现代指弹、需要穿透混音的木吉他节奏",
+   "tips": "TREBLE 收 1 点、MID 加半格压 quack；CAB 用 ACOUSTIC 112 或直接关 CAB。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/av35039855/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "US DLX 112",
+   "zh": "基于 Fender Deluxe Reverb 112 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Fender Deluxe Reverb 1x12 箱体（'65 Reissue，Jensen C12K 单元）",
+   "tagline": "美式小箱的松软清音",
+   "character": "Deluxe Reverb 的 1x12 开放背板箱体，原厂 Jensen C12K 陶瓷单元：低频松而不紧，中频略后退，高频明亮带圆润。开放背板让声音散得开，指向性不尖，近场收音有箱体空气感，适合清音与轻过载。",
+   "bestFor": "清音、轻过载、复古美式摇滚与蓝调",
+   "tips": "搭 HT CLUB CL 或 KOCHE OD；DISTANCE 拉到 40% 模拟近场；开 CAB SIM THRU 可接真箱。"
+  },
+  {
+   "module": "CAB",
+   "name": "US TWN 212",
+   "zh": "基于 Fender Twin Reverb 212 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Fender Twin Reverb 2x12 箱体（Jensen C12K ×2，开放背板）",
+   "tagline": "巨型清音的钢感",
+   "character": "Twin Reverb 的 2x12 开放背板箱体，两只 Jensen C12K 并联：headroom 极大，低频紧实，中频干净，高频通透带钢感。双喇叭耦合让声音更宽更有墙感，同时保留开放背板扩散，失真下略硬。",
+   "bestFor": "大动态清音、踏板平台、乡村与爵士",
+   "tips": "推失真类 AMP 时 BASS 减一点防浑；DISTANCE 30–50% 最自然；与 US DLX 对比选宽度。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV195bu6REZQ/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "US BASS 410",
+   "zh": "基于 Fender Bassman 410 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Fender Bassman 4x10 箱体（Jensen P10R 铝镍钴单元）",
+   "tagline": "四只十寸的鼻音冲击",
+   "character": "Bassman 的 4x10 开放背板箱体，四只 Jensen P10R 铝镍钴单元：中频突出、低频紧、高频亮而薄，冲击感强，压缩来得早。十寸单元让起音更快、指向性比 12 寸集中，扫弦带鼻音味。天生适合布鲁斯与摇滚节奏，过大增益会显刺。",
+   "bestFor": "布鲁斯、摇滚节奏、需要中频穿透的分解",
+   "tips": "配 KOCHE OD 或 HT CLUB DS；MID 略降防鼻音；DISTANCE 拉近些更贴脸。"
+  },
+  {
+   "module": "CAB",
+   "name": "SONIC 112",
+   "zh": "基于 Fender Super Sonic 112 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Fender Super-Sonic 1x12 箱体（12 寸陶瓷单元，开放背板）",
+   "tagline": "现代美式的高增益清音",
+   "character": "Super-Sonic 的 1x12 开放背板箱体，12 寸陶瓷单元：比 Deluxe 更现代，低频更紧，中高频更前，失真下不容易发散。它把美式清音的亮度与现代高增益的收紧结合，适合清音与失真快速切换。",
+   "bestFor": "流行摇滚、现代清音、单块效果器平台",
+   "tips": "搭 HUGEN OD 做厚节奏；DISTANCE 40% 起步；想更亮可换 US TWN 212 对比。"
+  },
+  {
+   "module": "CAB",
+   "name": "BLUES 112",
+   "zh": "基于 Fender Blues Deluxe 112 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Fender Blues Deluxe 1x12 箱体（Fender Special Design by Eminence 单元）",
+   "tagline": "热蓝调的厚中频",
+   "character": "Blues Deluxe 的 1x12 开放背板箱体，Fender Special Design（Eminence 代工）陶瓷单元：中频厚、低频偏多，高频比 Deluxe 暗一档，过载时特别肥。清音略浑但耐听，失真下颗粒圆肩。",
+   "bestFor": "布鲁斯、南方摇滚、温暖的过载节奏",
+   "tips": "配 KOCHE OD 最贴；BASS 减一点防糊；DISTANCE 30% 保留箱体厚度。"
+  },
+  {
+   "module": "CAB",
+   "name": "1960 412",
+   "zh": "基于 Marshall 1960A 412 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Marshall 1960A 4x12 箱体（Celestion G12T-75 ×4，斜角密闭）",
+   "tagline": "英式大箱的招牌墙",
+   "character": "Marshall 1960A 是斜角 4x12 密闭箱体，四只 Celestion G12T-75：低频量大、中频凹陷、高频有颗粒，形成经典挖中频的英式墙声。密闭结构让低频紧实有推力，斜角上排让指向性略向上。",
+   "bestFor": "硬摇滚、金属节奏、需要低频推力的高增益",
+   "tips": "配 HUGEN DS 或 HT CLUB DS；MID 加半格补凹陷；DISTANCE 20–40% 保留冲击。",
+   "videos": [
+    {
+     "url": "https://bbs.guitarschina.com/forum.php?mod=viewthread&tid=1351951",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "EAGLE P412",
+   "zh": "基于 Engl Pro XXL 412 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Engl Pro XXL 4x12 箱体（E412XXL，Celestion Vintage 30 ×4）",
+   "tagline": "超大容积的现代金属箱",
+   "character": "Engl Pro XXL（E412XXL）是超大容积密闭 4x12，四只英产 Celestion Vintage 30，240W：低频比标准 412 更肥、下潜更深，中频紧、高频顺。它把 V30 的颗粒放大成现代金属的标准音色。",
+   "bestFor": "现代金属、降弦节奏、需要低频体量的高增益",
+   "tips": "配 HUGEN DS 最对味；BASS 别推太多防轰鸣；DISTANCE 25% 保紧实。"
+  },
+  {
+   "module": "CAB",
+   "name": "EAGLE S412",
+   "zh": "基于 Engl Vintage XXL 412 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Engl Vintage XXL 4x12 箱体（Celestion Vintage 30 ×4，密闭）",
+   "tagline": "复古取向的 V30 大箱",
+   "character": "Engl Vintage XXL 412 装四只 Celestion Vintage 30，调校偏复古：低频比 Pro XXL 收一点，中频更靠前，高频略柔，像 70–80 年代摇滚录音里的 412。密闭厚箱板给出紧实冲击，失真下中频不糊。",
+   "bestFor": "经典摇滚、老派金属、需要中频穿透的失真",
+   "tips": "配 KOCHE DS 或 HUGEN OD；TREBLE 收半格；与 EAGLE P412 对比选紧或肥。"
+  },
+  {
+   "module": "CAB",
+   "name": "MARK 112",
+   "zh": "基于 Mesa Boogie Mark 112 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Mesa Boogie Mark 1x12 箱体（Closed Back，Celestion C90）",
+   "tagline": "密闭小箱的紧凑中频",
+   "character": "Mesa Mark 系列的 1x12 密闭箱体，Celestion C90（Black Shadow）：低频紧、量不大但下潜够，中频密实，高频比 V30 平顺。密闭结构让 1x12 也有拳感，指向性强，近场收音聚焦，空间感略小。",
+   "bestFor": "Mark 系失真、紧凑节奏、小音量录音",
+   "tips": "配 HUGEN DS 偏干，加一点 RV；DISTANCE 30%；接真箱时注意阻抗。"
+  },
+  {
+   "module": "CAB",
+   "name": "REC 412",
+   "zh": "基于 Mesa Boogie Rectifier 412 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Mesa Boogie Rectifier 4x12 箱体（Standard/Traditional，Vintage 30 ×4，240W）",
+   "tagline": "低频轰击的美式大箱",
+   "character": "Mesa Rectifier 412 是超大容积密闭箱，四只 Celestion Vintage 30，240W：低频厚重、下潜深，中频颗粒粗，高频偏暗但有力。它是 90 年代后美式高增益的标杆，低频容易盖住贝斯。",
+   "bestFor": "现代美式高增益、重节奏、drop 调弦",
+   "tips": "配 HUGEN DS；BASS 减 1–2 格防浑；DISTANCE 20% 保留低频冲击。",
+   "videos": [
+    {
+     "url": "https://bbs.guitarschina.com/forum.php?mod=viewthread&tid=1351951",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "CITRUS 412",
+   "zh": "基于 Orange PC412 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Orange PPC412 4x12 箱体（Celestion Vintage 30 ×4，18 层桦木密闭）",
+   "tagline": "厚板密闭的橙味中频",
+   "character": "Orange PPC412 用 18 层桦木厚板与密闭结构，四只 Celestion Vintage 30：中频极厚，低频紧而有体积，高频比 Marshall 暗，毛边多。厚板让箱体几乎不共振，是 stoner 与厚重复古摇滚的经典选择。",
+   "bestFor": "stoner、厚重复古摇滚、sludge 与 doom",
+   "tips": "配 HT CLUB DS 或 KOCHE DS；TREBLE 可加半格；DISTANCE 30% 保留厚度。",
+   "videos": [
+    {
+     "url": "https://www.ultimate-guitar.com/reviews/guitar_amplifiers/orange/ppc412/42599/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "CITRUS 212",
+   "zh": "基于 Orange PC212 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Orange PPC212 2x12 箱体（Celestion Vintage 30 ×2，密闭）",
+   "tagline": "小一号的橙味厚声",
+   "character": "PPC212 是 PPC412 的 2x12 密闭版本，两只 Celestion Vintage 30、120W：保留厚中频与紧低频，但体积小、低频少一档，声音更聚焦、更易在混音里摆位。指向性比 412 集中，适合中小型演出。",
+   "bestFor": "中小型演出、厚声中频、录音摆位灵活",
+   "tips": "配 KOCHE OD；BASS 可略加补体积；与 CITRUS 412 对比选轻便或体量。"
+  },
+  {
+   "module": "CAB",
+   "name": "SLOW 412",
+   "zh": "基于 Soldano SLO 412 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Soldano 4x12 箱体（Classic Straight/Slant，波罗的海桦木密闭）",
+   "tagline": "高增益的桦木直给",
+   "character": "Soldano 的 4x12 密闭箱体，波罗的海桦木、前障板厚实：低频紧、起音快，中频直给不甜，高频带干爽颗粒。它不像 Marshall 挖中频，也不像 Mesa 肥，配合 SLO 类失真能得到著名的液态主音。",
+   "bestFor": "高增益主音、清晰的重节奏、80 年代 shred",
+   "tips": "配 HUGEN DS 或 HT CLUB DS；MID 保持 12 点；DISTANCE 25% 保清晰。",
+   "videos": [
+    {
+     "url": "https://www.rig-talk.com/forum/threads/soldano-412-with-slo.64762/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "DR.ZEE 112",
+   "zh": "基于 DR.Z Maz 112 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Dr. Z 1x12 箱体（Maz 系列配套，桦木开放背板）",
+   "tagline": "手工小箱的木质呼吸",
+   "character": "Dr. Z 的 1x12 开放背板箱体，桦木结构、单元选配偏英式：低频松而不散，中频有木质暖意，高频圆润不刺。开放背板让声音在房间里散开，近场收音能收到背板反射的空气感，适合低增益清音与轻过载。",
+   "bestFor": "低增益清音、轻过载、室内录音与练习",
+   "tips": "配 HT CLUB CL 或 KOCHE OD；DISTANCE 拉到 20% 更贴；增益大时换 MARK 112。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1hV4y127JQ/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "DR.ZEE 212",
+   "zh": "基于 DR.Z Z-Wreck 212 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Dr. Z Z-Wreck 2x12 箱体（12 寸英式陶瓷单元 ×2，开放背板）",
+   "tagline": "双喇叭的空气感",
+   "character": "Z-Wreck 配套的 2x12 开放背板箱体：两只 12 寸英式陶瓷单元，低频比 1x12 更松更宽，中频带木质暖调，高频顺滑。开放背板加双喇叭让声音有明显呼吸与房间感，适合 clean 到 crunch 的复古音色。",
+   "bestFor": "复古 clean、crunch、需要空间感的录音",
+   "tips": "配 KOCHE OD 最像原厂搭配；BASS 减一点防散；DISTANCE 40% 取空气感。"
+  },
+  {
+   "module": "CAB",
+   "name": "JAZZ 212",
+   "zh": "基于 Roland JC120 212 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Roland JC-120 Jazz Chorus 2x12 箱体（Roland 原厂单元 ×2）",
+   "tagline": "晶体管的玻璃清音",
+   "character": "JC-120 的 2x12 箱体配 Roland 原厂单元：几乎没有压缩与染色，低频干净、中频平直、高频通透偏亮，是玻璃感清音的代表。它不会随音量 breakup，指向性宽，立体声合唱时声场极大。",
+   "bestFor": "清音、chorus 音色、80 年代流行与 fusion",
+   "tips": "配 ACOUSTIC 或清音 AMP；GAIN 压低；与 MOD 里的 CHORUS 一起用最经典。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1hV4y127JQ/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "UK 212",
+   "zh": "基于 Vox AC30 212 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Vox AC30 2x12 箱体（Celestion Alnico Blue ×2，开放背板）",
+   "tagline": "蓝喇叭的钟声",
+   "character": "AC30 的 2x12 开放背板箱体，两只 Celestion Alnico Blue 铝镍钴单元：中高频有独特钟声与咬感，低频不多但弹性好，压缩自然，推大音量时甜美地压缩。瞬态极快，是英式 chime 的源头。",
+   "bestFor": "英式 chime、beat 摇滚、清音到 crunch",
+   "tips": "配 HT CLUB CL 或 KOCHE OD；TREBLE 别过 1 点；DISTANCE 40% 取开放感。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV14v4y1K7tw/",
+     "title": ""
+    },
+    {
+     "url": "https://www.production-expert.com/video-reviews/2016/9/23/review-vox-ac30-hw2x",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "HWT 412",
+   "zh": "基于 Hiwatt AP412 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Hiwatt AP412 4x12 箱体（Fane Purpleback ×4，密闭）",
+   "tagline": "巨大清音的石墙",
+   "character": "Hiwatt 的 4x12 密闭箱体，四只 Fane Purpleback：headroom 巨大、低频紧实有力、中频平直不甜、高频干净利落。它几乎没有自己的味道，是放大器的诚实镜子，经典摇滚的现场墙声就来自这里。",
+   "bestFor": "大音量清音、复古摇滚节奏、pedal platform",
+   "tips": "配 HT CLUB CL；GAIN 低、MST 高；DISTANCE 25% 保紧实。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1bc411m7fe/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "PV 5050 412",
+   "zh": "基于 Peavey 5150 412 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Peavey 5150 4x12 箱体（Peavey Sheffield 1200 ×4，密闭）",
+   "tagline": "九十年代的重型直拳",
+   "character": "Peavey 5150 的 4x12 密闭箱体，四只 Peavey Sheffield 1200：低频量大、中频有硬边、高频偏亮，颗粒粗而直接，是 90 年代 nu-metal 的标准声音。密闭结构给出紧实推背感，高频略刺、低频容易浑。",
+   "bestFor": "90 年代重型、drop 调弦、粗颗粒节奏",
+   "tips": "配 HUGEN DS 或 HT CLUB DS；BASS 减一格、TREBLE 收半格；DISTANCE 20%。",
+   "videos": [
+    {
+     "url": "https://www.guitariste.com/forums/amplification,5150-6505-evh-5150iii-club-sample-et-video-page1,232682,3420.html",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "REGAL TONE 110",
+   "zh": "基于 Tone King Falcon 110 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Tone King Falcon 1x10 箱体（10 寸单元，开放背板）",
+   "tagline": "十寸小箱的复古咬字",
+   "character": "Tone King Falcon 的 1x10 开放背板箱体：小口径单元让中频突出、起音快，低频量少但紧，高频带复古纸盆质感。它适合低功率下的清音与轻过载，breakup 来得早，做高增益会显箱体太小。",
+   "bestFor": "复古清音、轻过载、卧室与小场地录音",
+   "tips": "配 HT CLUB CL、GAIN 压低；BASS 减一点防薄；与 DR.ZEE 112 对比选咬字或厚度。"
+  },
+  {
+   "module": "CAB",
+   "name": "TWO STONES 212",
+   "zh": "基于 Two Rock 212 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Two-Rock 2x12 箱体（厚板桦木密闭，12 寸陶瓷单元 ×2）",
+   "tagline": "boutique 的丝绸失真",
+   "character": "Two-Rock 的 2x12 密闭箱体，厚板桦木、单元调校偏平滑：低频紧实、中频圆润、高频柔顺不刺，声音有明显丝绸质感。失真下依然保持音符分离与尾音衰减自然，是 boutique clean 的经典搭配。",
+   "bestFor": "boutique clean、Dumble 风格过载、fusion",
+   "tips": "配 HT CLUB CL 或 KOCHE OD；TREBLE 保持 12 点；DISTANCE 30% 取平滑。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1hV4y127JQ/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "CARDEFF 112",
+   "zh": "基于 Two Rock 112 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Two-Rock 1x12 箱体（密闭，12 寸陶瓷单元）",
+   "tagline": "小体积的平滑中频",
+   "character": "Two-Rock 的 1x12 密闭箱体：低频比 2x12 少一档但更聚焦，中频圆润、高频柔顺，声音干净不张扬。它特别适合小音量下的 boutique clean 与轻过载，近场收音能得到紧凑、易混音的音色。",
+   "bestFor": "小音量 clean、录音、室内练习",
+   "tips": "配 HT CLUB CL；BASS 可略加补体量；与 TWO STONES 212 对比选聚焦或宽度。"
+  },
+  {
+   "module": "CAB",
+   "name": "EV 5050 412",
+   "zh": "基于 EVH 5150 412 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "EVH 5150III 4x12 箱体（Celestion G12EVH ×4，密闭）",
+   "tagline": "现代高增益的清晰推背",
+   "character": "EVH 5150III 的 4x12 密闭箱体，四只 Celestion G12EVH：低频紧而有推力，中频颗粒清晰，高频比 Sheffield 版本顺、少刺，整体更现代。它保留 5150 式攻击性，但把粗糙边缘磨平。",
+   "bestFor": "现代金属、硬摇滚、需要清晰度的高增益",
+   "tips": "配 HUGEN DS 最搭；BASS 不用大减；DISTANCE 25% 保攻击性。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1vd4y1H7ds/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "HT 412",
+   "zh": "基于 Blackstar HTV 412 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Blackstar HTV 412 4x12 箱体（12 寸陶瓷单元 ×4，密闭）",
+   "tagline": "英式大箱的均衡版",
+   "character": "Blackstar HTV 412 是密闭 4x12，四只 12 寸陶瓷单元：调校比 1960 更均衡，中频没那么凹，低频紧实、高频顺滑，属于什么都能干的现代英式大箱，清音到高增益通吃。",
+   "bestFor": "全能英式音色、摇滚与金属通用、现场",
+   "tips": "与 HT CLUB CL/DS 同厂最协调；MID 保持 12 点；DISTANCE 30%。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1HB4y1F76V/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "GAS STATION 412",
+   "zh": "基于 Diezel Hagen 412 箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "Diezel 412FK 4x12 箱体（前装密闭，Celestion G12K-100 ×4）",
+   "tagline": "前装大箱的现代低频",
+   "character": "Diezel 412FK 是前装式密闭 4x12，四只 Celestion G12K-100、多层桦木：低频极其厚实、下潜深，中频硬朗，高频收敛不刺。前装结构让声音更直接、更有冲击，是 Diezel 高增益的官方答案。",
+   "bestFor": "Diezel 高增益、现代金属、需要巨大低频",
+   "tips": "与 HUGEN DS 是原厂组合；BASS 减一格防盖贝斯；DISTANCE 20% 保冲击。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1npJRzREJm/",
+     "title": ""
+    },
+    {
+     "url": "https://www.rig-talk.com/forum/threads/tony-mckenzie-diezel-hagen-review-video.152524/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "ACOUSTIC 112",
+   "zh": "模拟原声吉他音箱 12 寸喇叭箱体",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "origin": "原声吉他音箱 1x12 箱体（全频单元，开放背板）",
+   "tagline": "木吉他的全频箱体",
+   "character": "原声吉他音箱的 1x12 开放背板箱体，单元偏全频、少染色：低频不夸张、中频自然、高频延伸到 10kHz 以上，能还原弦的泛音与琴身共鸣。它不削中频也不做低频隆起，声音更平，适合把木吉他送进 PA。",
+   "bestFor": "木吉他、压电拾音器、直接进 PA 或录音",
+   "tips": "配 ACOUSTIC 1–3；DISTANCE 50% 取自然；电吉他失真别用这个 CAB。"
+  },
+  {
+   "module": "NS",
+   "name": "NOISE KILLER",
+   "zh": "基于 MOOER NOISE KILLER 降噪效果器（适合在失真类效果后使用）",
+   "knobs": [
+    "THRESHOLD",
+    "DECAY"
+   ],
+   "origin": "MOOER Noise Killer",
+   "tagline": "失真后的硬/软双模降噪",
+   "character": "模拟噪声门，THRESHOLD 定起控电平，DECAY 决定门关断快慢，另有 Hard／Soft 两种动作模式：Hard 断得干脆、Soft 收得平滑。放高增益之后能把嘶声一刀切掉，代价是尾音被截、轻奏可能被吞。门限只需略高于底噪，DECAY 太短会听到“咔”的断口。",
+   "bestFor": "高增益失真、长串单块链里需要干净静音的乐手",
+   "tips": "必须放失真或前级之后；先把 THRESHOLD 开到刚好静音再回退一点，DECAY 留一成到两成保住尾音。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=TMW4DLeRP-g",
+     "title": "The MOOER Noise Killer Pedal Demo and Review"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xAP3M71Dx_Y",
+     "title": "Northwest Guitars: Mooer Noise Killer"
+    }
+   ]
+  },
+  {
+   "module": "NS",
+   "name": "INTEL REDUCER",
+   "zh": "MOOER 智能降噪（适合在失真类效果前使用）",
+   "knobs": [
+    "THRESHOLD"
+   ],
+   "origin": "MOOER Intelligent Noise Reduction",
+   "tagline": "会看信号的智能降噪",
+   "character": "GE200 机内的智能降噪算法，不是固定门限的硬门，而是持续分析输入的频谱与包络，区分底噪和正在衰减的乐句，让音尾自然收拢而不是被切断。它的强项在失真之前：先把吉他本身与线材的底噪压掉，再交给失真放大干净信号，切尾与误判比传统门小得多。",
+   "bestFor": "单线圈、高增益前级之前，想要安静又不切尾音",
+   "tips": "放效果链最前端、失真之前；门限只开到压得住底噪，别追求绝对静音，否则弱拨会被当成噪声吃掉。"
+  },
+  {
+   "module": "NS",
+   "name": "NOISE GATE",
+   "zh": "MOOER 手动噪音门（适合在失真类效果后使用）",
+   "knobs": [
+    "THRESHOLD",
+    "DECAY"
+   ],
+   "origin": "MOOER Digital Noise Gate",
+   "tagline": "手动门限的数字噪音门",
+   "character": "数字硬门：超过阈值立即开、低于阈值按设定时间关，动作干脆、没有模拟门的拖尾，也不做频谱判断，所以设置直白可预测。适合失真之后做“一停就死静”的效果；代价是门限以上的杂音（例如手离弦的余噪）会一起放行，尾音短促、略带机械感。",
+   "bestFor": "停手就要绝对安静的金属节奏与舞台演出",
+   "tips": "接在失真之后；阈值调到比反馈啸叫略高，起音别设太慢，否则重击的第一下会被削掉。"
+  },
+  {
+   "module": "EQ",
+   "name": "MOOER G",
+   "zh": "5 段吉他均衡模块，每段提供 ±12dB 增益范围",
+   "knobs": [
+    "100HZ",
+    "250HZ",
+    "630HZ",
+    "1.6KHZ",
+    "4KHZ",
+    "LEVEL"
+   ],
+   "origin": "MOOER Graphic G",
+   "tagline": "5 段图示均衡，塑形主力",
+   "character": "复刻自家 Graphic G 迷你图示均衡：100Hz、250Hz、630Hz、1.6kHz、4kHz 五段，原块每段 ±18dB，GE200 内收在 ±12dB。段落固定、Q 偏宽，属整体造型：250–630Hz 管琴体厚薄，1.6kHz 管穿透力，4kHz 调毛刺，带总 LEVEL 可推音量。",
+   "bestFor": "演出中快速修整体平衡、给不同琴做统一音色",
+   "tips": "放失真后、空间效果前做整体修形；先只动 250Hz 与 1.6kHz，4kHz 每次不超过 2dB，免得现场刺耳。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=rsJXQ4doaxQ",
+     "title": "Mooer Graphic G 5-Band Guitar Equalizer Micro Pedal (official)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=8ZAemqxcMic",
+     "title": "Micro Review - Mooer Graphic G Equalizer Pedal"
+    }
+   ]
+  },
+  {
+   "module": "EQ",
+   "name": "MOOER HM",
+   "zh": "5 段吉他均衡模块，每段提供 ±12dB 增益范围",
+   "knobs": [
+    "62.5HZ",
+    "125HZ",
+    "500HZ",
+    "1KHZ",
+    "4KHZ",
+    "LEVEL"
+   ],
+   "origin": "MOOER Graphic B",
+   "tagline": "贝斯频段的 5 段图示均衡",
+   "character": "对应 Mooer Graphic B 贝斯图示均衡：62.5Hz、125Hz、500Hz、1kHz、4kHz 五段，重心明显低于吉他版。62.5／125Hz 管低频厚度与下潜，500Hz 是贝斯鼻音区，1kHz 决定指弹清晰度，4kHz 给拨片与 slap 的脆度。吉他上用它低频会变厚、听感靠后。",
+   "bestFor": "降低音吉他、七弦八弦与需要厚底的中低频修形",
+   "tips": "接失真后压 500Hz 可去“盒子味”，抬 62.5Hz 要节制；在吉他上当低频塑形专用，别拿它做主 EQ。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=w8pQZkUapok",
+     "title": "Mooer Graphic B 5-Band Bass Equalizer Micro Pedal (official)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=mlDQMy-NnO0",
+     "title": "Mooer Audio Graphic B - Ant Hill Music"
+    }
+   ]
+  },
+  {
+   "module": "EQ",
+   "name": "MOOER G-6",
+   "zh": "6 段吉他均衡模块，每段提供 ±12dB 增益范围",
+   "knobs": [
+    "100HZ",
+    "250HZ",
+    "500HZ",
+    "1KHZ",
+    "2KHZ",
+    "4KHZ"
+   ],
+   "origin": "MOOER G-6 Graphic EQ",
+   "tagline": "6 段图示，频段更细的均衡",
+   "character": "GE200 机内的 6 段吉他图示均衡，比 MOOER G 多切一段，频段划分更细，做中频凹陷或双峰时更容易对准。每段 ±12dB，相邻段仍有交叠，仍是宽 Q 的图示式设计：做大形状（低频收紧、中频挖坑、加空气感）比做窄带修补更合适，连续大幅调整会互相牵制。",
+   "bestFor": "需要精细雕中频的金属节奏与清音塑形",
+   "tips": "放失真后修中频：先挖 400–800Hz 去浑浊，再小幅抬 2–3kHz 增清晰，总电平抬高别超 3dB 免得后级过载。"
+  },
+  {
+   "module": "EQ",
+   "name": "CUSTOM EQ",
+   "zh": "3 段可定义频点均衡模块，每段提供 ±12dB 增益范围",
+   "knobs": [
+    "LOW FREQ",
+    "LOW GAIN",
+    "MID FREQ",
+    "MID GAIN",
+    "HIGH FREQ",
+    "HIGH GAIN"
+   ],
+   "origin": "MOOER CUSTOM EQ",
+   "tagline": "三段参数均衡，指哪打哪",
+   "character": "3 段参数均衡，每段频点自定、增益 ±12dB，等于把图示均衡换成可移动的钟形曲线：Q 偏宽、增益受限，但能精确对准某个共振点，比如琴体 200Hz 的箱音、3kHz 的刺耳点。比固定段落灵活，也更考判断力，挖错位置会留下空洞、动态发虚。",
+   "bestFor": "有明确频点问题要修的音箱、IR 与录音场景",
+   "tips": "放链路末端做最后修形；先用增益扫频找到啸叫点，再回拉 2–3dB，只做减法通常比加法好听。"
+  },
+  {
+   "module": "MOD",
+   "name": "PHASER",
+   "zh": "流动的移相音色",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "FEEDBACK",
+    "MIX"
+   ],
+   "origin": "MOOER 自研算法（对应 EHX Small Stone / MXR Phase 90 类四级 JFET 模拟移相）",
+   "tagline": "四级移相的流动涡流",
+   "character": "四级全通滤波器串联，LFO 周期推移陷波频点，与干声叠加出缓慢扫过的“哇”感。RATE 低时是 Small Stone 的呼吸感，3–5Hz 进入旋转涡流；DEPTH 决定陷波深浅，FEEDBACK 稍加会让峰谷更尖、更有口水味。清音分解与放克扫弦最能体现它的流动性。",
+   "bestFor": "70 年代迷幻与放克清音，Gilmour、Van Halen 的慢速扫频",
+   "tips": "放前级前更细腻，放延时后更宽；配表情踏板控 RATE 可做手动扫频，DEPTH 别超 70% 以免清音发虚。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1EV411y7xu/",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1KD4y1G74t/",
+     "title": ""
+    },
+    {
+     "url": "https://www.ehx.com/topic/small-stone-fuzz-yum-video-demo/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "STEP PHASER",
+   "zh": "基于方波的移相音色",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "STEPS",
+    "MIX"
+   ],
+   "origin": "MOOER 自研算法（对应 Boss PH-3 的 Step 模式与 EQD 阶梯移相类电路）",
+   "tagline": "方波驱动的阶梯移相",
+   "character": "用方波或采样保持信号驱动全通滤波器，中心频率在几个离散频点间硬跳而非平滑扫过，产生“机器台阶”式的音高错觉。RATE 决定每级停留时长，STEPS 决定台阶数量，DEPTH 控制跳跃跨度。慢速有大跳的电子感，快速则接近机械抖动式的颤音。",
+   "bestFor": "电子、后摇与实验摇滚的机械律动，Tame Impala 式段落",
+   "tips": "接在失真后做节奏切片最出彩；RATE 与歌曲 BPM 对齐，阶梯感才不显凌乱，慎用于和弦铺底。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1ix4y137dw/",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1Nt4y1Y7q4/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "FAT PHASER",
+   "zh": "突出低频的移相音色",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "FEEDBACK",
+    "MIX"
+   ],
+   "origin": "MOOER 自研算法（对应 MXR Phase 90 Script 与低频加厚的改良移相电路）",
+   "tagline": "低频加厚的肥厚移相",
+   "character": "在常规四级移相上抬高低频支路、加深陷波，扫频落在 200–800Hz 的吉他厚度区，声音更肥更黏。RATE 慢速适合铺底，DEPTH 大时低频被呼吸般推拉；FEEDBACK 高会带出明显共振峰。单线圈吉他用来补厚度效果最直接，双线圈则要收一点 DEPTH。",
+   "bestFor": "单线圈补厚的放克节奏与 90 年代另类摇滚清音",
+   "tips": "放在过载之前能保住低频厚度；与压缩同开时注意低频叠加，MIX 保持 50% 附近最自然。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1KD4y1G74t/",
+     "title": ""
+    },
+    {
+     "url": "https://www.ehx.com/topic/nano-small-stone/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "FLANGER",
+   "zh": "飘忽的镶边音色",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "FEEDBACK",
+    "MIX"
+   ],
+   "origin": "MOOER 自研算法（对应 EHX Electric Mistress / MXR M117 类 BBD 镶边）",
+   "tagline": "BBD 短延时的飘忽镶边",
+   "character": "1–10ms 短延时被 LFO 调制，与干声梳状叠加形成喷气式“嗖”声。RATE 慢是 Electric Mistress 的飘忽合唱味，中速进入经典喷气扫频；DEPTH 越大梳齿移动越宽，FEEDBACK 过 50% 便哨音自激。MIX 压到一半最接近老式 BBD 听感。",
+   "bestFor": "80 年代流行金属清音与喷气扫频，Van Halen 式段落",
+   "tips": "放前级前更复古，放延时后更宽；高 FEEDBACK 时务必降 MIX，否则哨音会盖过演奏。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1Zh4y1Z7dy/",
+     "title": ""
+    },
+    {
+     "url": "https://www.ehx.com/topic/bill-rupperts-stereo-electric-mistress-demo/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "JET-FLANGER",
+   "zh": "更加强烈的镶边音色",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "FEEDBACK",
+    "MIX"
+   ],
+   "origin": "MOOER 自研算法（对应 A/DA Flanger、Boss BF-2 类高强度镶边）",
+   "tagline": "猛烈深邃的喷气镶边",
+   "character": "延时范围更宽、反馈更深，梳状滤波的峰谷更尖锐，扫频带出飞机起飞般的巨大气流声。RATE 慢速像 A/DA 的深海呼吸，快速接近金属切割；FEEDBACK 拉高会自激成啸叫，DEPTH 全开配失真可做“喷气墙”。整体音量偏大，注意后级余量。",
+   "bestFor": "后摇与盯鞋的失真音墙，Smashing Pumpkins 式气流",
+   "tips": "放在失真之后才有喷射感；先降 MIX 再加 FEEDBACK，避免啸叫，现场建议用 CTRL 一键开关。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1dj411z7Fr/",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1Zh4y1Z7dy/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "TREMOLO",
+   "zh": "信号音量产生周期性变化的效果",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "WAVE",
+    "MIX"
+   ],
+   "origin": "MOOER 自研算法（对应 Boss TR-2 与 Fender 管箱 Bias 颤音）",
+   "tagline": "周期起伏的音量颤音",
+   "character": "LFO 直接调制增益，音量按正弦或方波周期起伏。RATE 20 以下像老式管箱的缓慢呼吸，4–6Hz 是经典冲浪颤音，8Hz 以上进入机械感；DEPTH 决定从轻微律动到全断音。波形偏方波时切得更硬，偏三角时更柔和。",
+   "bestFor": "冲浪摇滚与 60 年代清音，Crimson and Clover 式律动",
+   "tips": "放在延时与混响之前更干净；用 CTRL 踩钉控 RATE 可做加速收尾，DEPTH 100% 时注意与音量踏板冲突。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1B9nt6aEVX/",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1Nt4y1Y7q4/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "STUTTER",
+   "zh": "周期性断音效果",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "DUTY",
+    "MIX"
+   ],
+   "origin": "MOOER 自研算法（对应 Coppersound Telegraph 类断音切片与门控切片效果）",
+   "tagline": "周期切分的断音节奏",
+   "character": "用门控或短采样循环把信号切成等长片段，形成打碟式“咔哒”断音。RATE 决定每秒切片数，与 60–120BPM 的八分、十六分对齐最实用；DEPTH 或占空比控制通断比例，长通短断接近 Tremolo，短通长断像机枪。数字门控没有爆音，但切点没对齐会显得凌乱。",
+   "bestFor": "电子、djent 与氛围段落里的节奏切片与渐变过门",
+   "tips": "接在失真后最明显；RATE 与鼓机 BPM 同步，或用 CTRL 做瞬间切片，长音铺底时慎开。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1ix4y137dw/",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1Nt4y1Y7q4/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "VIBRATO",
+   "zh": "音高产生周期变化的效果",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "MIX"
+   ],
+   "origin": "MOOER 自研算法（对应 Boss VB-2 与 Magnatone 管箱音高颤音）",
+   "tagline": "纯音高起伏的颤音",
+   "character": "调制短延时时间而非音量，因此只有音高在周期摆动，没有音量起伏，听感像手动摇把。RATE 5Hz 附近最像人声颤音，1–2Hz 是缓慢走音感；DEPTH 小时是细微摇晃，大时能听出接近半音的偏离。全湿时定位会略飘，适合独奏尾音。",
+   "bestFor": "复古摇滚清音与蓝调尾音，Magnatone 音箱的味道",
+   "tips": "放在失真前更像摇把，放在延时后更飘；DEPTH 建议 30% 起步，太高会让人觉得琴没调准。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1ix4y137dw/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "POLY PITCH",
+   "zh": "支持复弦使用的移调效果，可通过表情踏板设置控制音高的变化",
+   "knobs": [
+    "SHIFT",
+    "MIX",
+    "TONE",
+    "MODE"
+   ],
+   "origin": "MOOER 自研算法（对应 DigiTech Whammy 与 Boss PS-6 复音移调）",
+   "tagline": "复音移调加表情踏板",
+   "character": "数字复音算法对整块和弦实时重采样，输出保留和弦结构，可移调 ±12 或加减八度。SHIFT 决定音程，MIX 压到 50% 以下更像和声而非替代；接表情踏板后可做 Whammy 式实时俯冲。大跨度快速扫弦时会有轻微颗粒感与几毫秒延迟。",
+   "bestFor": "整和弦移调与和声，Whammy 式 solo 与现场降调",
+   "tips": "放链首、失真前最准；EXP 分配 SHIFT 做俯冲，降调时把 MIX 拉满，和声用法保持 30–50%。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1hkWR6iENw/",
+     "title": ""
+    },
+    {
+     "url": "https://www.premierguitar.com/videos/namm/digitech-whammy-5-demo",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1oY411G7yr/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "DETUNE",
+   "zh": "基于原音的细微音高变化效果",
+   "knobs": [
+    "DEPTH",
+    "RATE",
+    "MIX",
+    "WIDTH"
+   ],
+   "origin": "MOOER 自研算法（对应 Eventide MicroPitch 类微失谐加厚）",
+   "tagline": "微失谐的双轨加厚",
+   "character": "把原音左右各偏移几音分（约 ±5–15 cents），不做整音程移调，靠微小拍频把单轨变成“双轨”。DEPTH 控制失谐量与两轨分离度，MIX 50% 时最宽；超过 30 cents 会明显走音。是叠录吉他和清音铺底的隐形厚度工具，几乎听不出效果本身。",
+   "bestFor": "双轨叠录感的清音铺底与 80 年代宽合唱墙",
+   "tips": "放在压缩之后、延时之前；立体声输出时左右分离更宽，单声道下 DEPTH 别过 20%。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1ix4y137dw/",
+     "title": ""
+    },
+    {
+     "url": "https://list.youku.com/albumlist/show/id_51885905.html",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "ROTARY",
+   "zh": "模拟回旋喇叭转动的音色",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "SLOW/FAST",
+    "MIX"
+   ],
+   "origin": "MOOER 自研算法（对应 Leslie 122 与 Boss RT-2 回旋喇叭模拟）",
+   "tagline": "回旋喇叭的旋转声场",
+   "character": "模拟高低两个转子的 Doppler 与振幅调制：低频转子慢（约 0.8Hz）、高频转子快（约 6Hz），交叉淡化产生空间旋转。SLOW/FAST 切换是灵魂，慢速像 Leslie 合唱，快速进入风琴涡流。DEPTH 大时声像摆动明显，单声道会损失一半效果。",
+   "bestFor": "风琴摇滚与蓝调过载，Beatles、Clapton 式 Leslie",
+   "tips": "放失真后才有喇叭感；立体声输出必开，用 CTRL 切 SLOW/FAST 做段落对比最像真 Leslie。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV11ignzyERm/",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1VugAzgEcH/",
+     "title": ""
+    },
+    {
+     "url": "https://www.premierguitar.com/videos/first-look/the-boss-rt-2-rotary-ensemble-demo",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "ANA-CHORUS",
+   "zh": "具有优秀空间感的合唱音色",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "MIX",
+    "TONE"
+   ],
+   "origin": "MOOER 自研算法（对应 Boss CE-2 与 EHX Small Clone 类 BBD 合唱）",
+   "tagline": "BBD 模拟味的温暖合唱",
+   "character": "单路 BBD 短延时由三角波调制，只做一次和声复制，音色温润不夸张。RATE 慢是 CE-2 的经典清音晃动，DEPTH 小像轻微 doubling，大则接近 Small Clone 的水波；MIX 保持 40–60% 最自然，过高会让清音发虚、低频变薄。",
+   "bestFor": "80 年代清音与抒情分解，CE-2 经典 shimmer 质感",
+   "tips": "放延时之前、失真之后最经典；与 DETUNE 二选一即可，两个同开低频会糊。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1fm411f7oh/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "TRI-CHORUS",
+   "zh": "更为明显的多重合唱音色",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "MIX",
+    "WIDTH"
+   ],
+   "origin": "MOOER 自研算法（对应 TC Electronic SCF 与 Eventide TriceraChorus 三相合唱）",
+   "tagline": "三路相位错开宽合唱",
+   "character": "三路延时用相位错开 120° 的 LFO 分别调制，形成比单路更宽更密的合唱墙，左右声像铺开。RATE 慢速是 80 年代抒情清音的招牌，DEPTH 大时像多把吉他齐奏；三路叠加会抬高整体音量并让低频略浑，建议配高通。",
+   "bestFor": "80 年代抒情金属清音与宽立体声分解和弦",
+   "tips": "立体声输出效果翻倍；放延时前，MIX 60% 左右，低频浑时先加一点 HIGH PASS。",
+   "videos": [
+    {
+     "url": "https://effector-life.com/tricerachorus/",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1fm411f7oh/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "RING MOD",
+   "zh": "该效果产生铃音般的音色",
+   "knobs": [
+    "FREQ",
+    "DEPTH",
+    "RATE",
+    "MIX"
+   ],
+   "origin": "MOOER 自研算法（对应 EHX Ring Thing 与 Moog 类环形调制）",
+   "tagline": "金属铃音环形调制",
+   "character": "输入信号与内部载波相乘，输出和频与差频，产生铃铛般非谐波的金属音。FREQ 决定载波：几十 Hz 是震动的嗡鸣，几百 Hz 是铃声，1kHz 以上变成尖锐变频噪声。MIX 50% 时保留原始音高轮廓最可用，全湿时几乎听不出原音。",
+   "bestFor": "实验摇滚与科幻音效，Muse、Radiohead 式段落",
+   "tips": "放在失真前做和声、放在延时后做音效；用 EXP 控 FREQ 可做扫频，MIX 从 30% 慢推更音乐化。",
+   "videos": [
+    {
+     "url": "https://www.ehx.com/topic/ring-thing-video/",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1ix4y137dw/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "Q-FILTER",
+   "zh": "调制滤波效果",
+   "knobs": [
+    "SENS",
+    "Q",
+    "RATE",
+    "MIX"
+   ],
+   "origin": "MOOER 自研算法（对应 EHX Q-Tron 与 Mu-Tron III 包络滤波）",
+   "tagline": "跟手劲走的调制滤波",
+   "character": "带共振峰的低通滤波，中心频率随输入包络或 LFO 移动，形成“哇”与“啊”的元音感。Q/RES 越高峰越尖，越接近 Mu-Tron 的唱腔；SENS 决定起振力度，轻拨可能不打开。包络模式比 LFO 模式更音乐化，配合断奏放克最像经典哇音。",
+   "bestFor": "放克节奏与贝斯 wah，P-Funk 式律动与断奏",
+   "tips": "放链首、压缩之前最灵敏；SENS 按琴的输出调，单线圈要加大，LFO 模式适合铺底扫频。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV19J41167RH/",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/av52870004/",
+     "title": ""
+    },
+    {
+     "url": "https://www.ehx.com/topic/q-tron-plus-violin/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "HIGH PASS",
+   "zh": "突出高频的调制滤波效果",
+   "knobs": [
+    "CUTOFF",
+    "RES",
+    "RATE",
+    "MIX"
+   ],
+   "origin": "MOOER 自研算法（对应 Moogerfooger MF-101 高通调制滤波类电路）",
+   "tagline": "切低频的明亮调制滤波",
+   "character": "只让高频通过并对其调制，低频被削掉，声音变薄变亮，像电话或老收音机。CUTOFF 抬到 1kHz 以上只剩“嘶嘶”空气感，LFO 扫动时高频像风一样开合。与失真前后搭配可做 Lo-fi 无线电独奏，单独用在清音上会显得单薄。",
+   "bestFor": "Lo-fi 无线电独奏与前奏音效，盯鞋的撕裂高频",
+   "tips": "放在失真之后做“破喇叭”最像；CUTOFF 别超过 2kHz，配混响尾巴能补回空间。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/av52870004/",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV121W3z9Eos/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "LOW PASS",
+   "zh": "突出低频的调制滤波效果",
+   "knobs": [
+    "CUTOFF",
+    "RES",
+    "RATE",
+    "MIX"
+   ],
+   "origin": "MOOER 自研算法（对应 Mu-Tron 与 Moog 阶梯低通调制滤波）",
+   "tagline": "切高频的闷厚调制滤波",
+   "character": "高频被滚降，只留中低频的厚实部分，截止频率被 LFO 或包络推动，形成“闷—开”的呼吸。CUTOFF 低时像隔墙听箱体，RES 高时在截止点出现哨音共鸣；与法兹搭配是经典迷幻摇滚配置。全湿时适合做前奏铺底与段落过渡。",
+   "bestFor": "迷幻摇滚与法兹搭配的闷厚呼吸，前奏铺底",
+   "tips": "放在法兹之后是经典迷幻配置；RES 高时降 MIX 防哨音，用 EXP 控 CUTOFF 做手扫。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/av52870004/",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV121W3z9Eos/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "SLOW GEAR",
+   "zh": "慢发音效果",
+   "knobs": [
+    "SENS",
+    "ATTACK",
+    "MIX"
+   ],
+   "origin": "MOOER 自研算法（对应 Boss SG-1 Slow Gear 与 MOOER Slow Engine）",
+   "tagline": "抹掉音头的慢起音",
+   "character": "用包络跟随的门限放大器把每个音的起音斜坡化，拨弦瞬间没有音头，音量在几十到几百毫秒内淡入，像小提琴运弓或踏板钢弦乐。SENS 决定触发门槛，ATTACK 决定淡入长度；连奏不会重新触发，断奏才重新起音。适合无头音的铺底与和声。",
+   "bestFor": "氛围与后摇的弦乐铺底，无头音的 Pad 和声",
+   "tips": "必须放在链首、失真之前；SENS 调到轻拨刚好触发，ATTACK 太长会吃掉节奏。",
+   "videos": [
+    {
+     "url": "https://toneseek.net/pedals/mooer-slow-engine/",
+     "title": ""
+    },
+    {
+     "url": "https://cn.mooeraudio.com/product/Slow-Engine--99.html",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "LOFI",
+   "zh": "将采样效果",
+   "knobs": [
+    "BITS",
+    "SAMPLE RATE",
+    "TONE",
+    "MIX"
+   ],
+   "origin": "MOOER 自研算法（对应 Mooer Lofi Machine 与 ZVEX Lo-Fi Junky 降采样）",
+   "tagline": "降采样与降位深破碎",
+   "character": "降低采样率与位深，加上可选低通与抖动，把吉他变成 8-bit 游戏机或老录音机的质感。BITS 越低颗粒越粗，SAMPLE RATE 降下来会带混叠的金属味；加一点 WOW 抖动会有磁带跑调的怀旧感。放失真前更脏，放后面更像后期处理。",
+   "bestFor": "Lo-fi hiphop、电子与 8-bit 音色，复古磁带质感",
+   "tips": "放在失真前做脏、放延时后做“老唱片”；BITS 8 以下配清音最有游戏机味。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1PhhyzfE3W/",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/BV1ix4y137dw/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "MOD",
+   "name": "MONO PITCH",
+   "zh": "支持单弦使用的移调效果，可通过表情踏板设置控制音高的变化，相比复弦移调效果更稳定以及精度更高",
+   "knobs": [
+    "SHIFT",
+    "MIX",
+    "TONE",
+    "MODE"
+   ],
+   "origin": "MOOER 自研算法（对应 Boss PS-6 与 DigiTech Drop 单音移调）",
+   "tagline": "单弦移调更稳更准",
+   "character": "单音基频跟踪算法，只对单弦单音移调，延迟低、音准稳，不像复音算法在和弦上发糊。SHIFT 可做 ±12 或降八度当贝斯线，表情踏板能实时滑音；但双音与和弦会跟踪失败产生跳音。适合单音 riff 与 solo 的八度叠加。",
+   "bestFor": "单音 riff 的八度叠加与降调，djent 与金属节奏",
+   "tips": "放链首最准，降八度做贝斯线时 MIX 100%；避免和弦与双音，EXP 控 SHIFT 做滑音。",
+   "videos": [
+    {
+     "url": "https://www.bilibili.com/video/BV1ix4y137dw/",
+     "title": ""
+    },
+    {
+     "url": "https://www.bilibili.com/video/av35039855/",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "DLY",
+   "name": "DIGITAL",
+   "zh": "基础的数字延迟，每一次都清晰重复弹奏的信号",
+   "knobs": [
+    "TIME",
+    "FEEDBACK",
+    "MIX",
+    "TONE",
+    "SUB-D",
+    "TRAIL"
+   ],
+   "origin": "Boss DD-3 数字延迟（1986）",
+   "tagline": "干净利落的标准数字回声",
+   "character": "纯数字采样存储：信号经 A/D 写入内存再读出，不添加任何染色，重复音与原始信号同亮度。DD-3 提供 12.5–800ms 三档时间，回授可推到自激振荡。GE200 版重复次数增加时高频几乎不衰减，只在极高 FEEDBACK 时略显堆积，因此节奏对位极其精确。",
+   "bestFor": "流行后摇的节奏对点，如 U2 的精准拍点回声",
+   "tips": "TIME 按 8 分音符对齐，FEEDBACK 25–35%，MIX 25%；TRAIL 开防断音，放在 REVERB 前。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=vHFbY21HEvo",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=FXWalEoSw9o",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0Xy5yakhu7s",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "DLY",
+   "name": "ANALOG",
+   "zh": "用数字技术重现了模拟电路延迟温暖柔和的特色",
+   "knobs": [
+    "TIME",
+    "FEEDBACK",
+    "MIX",
+    "TONE",
+    "MOD"
+   ],
+   "origin": "MXR Carbon Copy M169（BBD 模拟延迟）",
+   "tagline": "温暖发暗的 BBD 模拟回声",
+   "character": "用数字算法复刻 BBD 电荷耦合延迟线：每级采样保持都吃掉一点高频，并引入时钟噪声与轻微失真，所以第一次重复就已变暗，之后逐次更糊更暖，尾音像化开的墨。GE200 保留这种高频递减与轻微漂移，短时间时还会带一点合唱味。",
+   "bestFor": "蓝调爵士与复古摇滚，如 Gilmour 的温暖底噪",
+   "tips": "TIME 300–450ms、FEEDBACK 35–45%，MIX 30%；TONE 略降让尾音更暗，长尾时开 TRAIL。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=HGWzAXY_Z_4",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=rVCovrBHs68",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=HG0dn5jblCk",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "DLY",
+   "name": "DYNAMIC",
+   "zh": "数字动态延迟，在停止演奏的间隙清楚地显现效果音",
+   "knobs": [
+    "TIME",
+    "FEEDBACK",
+    "MIX",
+    "TONE",
+    "SUB-D",
+    "TRAIL"
+   ],
+   "origin": "TC Electronic 2290 Dynamic Digital Delay（Ducking）",
+   "tagline": "停手才浮现的躲闪回声",
+   "character": "内置包络检测的 ducking 延迟：演奏时自动压低效果音量，音符间隙才把延迟推回，快句不被糊住，慢句与停顿处又浮出空间。2290 当年正是靠这一手成为录音室标配。GE200 版阈值与恢复速度固定，效果声本身仍是干净的数字味。",
+   "bestFor": "密集扫弦与人声化主音，如 The Police 的留白",
+   "tips": "TIME 300–500ms、FEEDBACK 30–40%，MIX 可到 40% 也不糊；SUB-D 打附点，TRAIL 开。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=ve-tpdyXnjA",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=2kWj83V1tvc",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=awfyPgfzqfQ",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "DLY",
+   "name": "REAL",
+   "zh": "重现了真实空间的回声音色",
+   "knobs": [
+    "TIME",
+    "FEEDBACK",
+    "MIX",
+    "TONE",
+    "SUB-D"
+   ],
+   "origin": "Yamaha SPX90 Early Reflection（真实空间反射算法）",
+   "tagline": "像房间墙壁回来的回声",
+   "character": "不做单一重复，而是模拟真实空间的早期反射群：几条不等间隔、不等强度的回声叠在一起，频响随距离自然变暗，密度高而不成周期。听感像在一个具体房间里弹琴，比纯数字延迟更有形，又不像混响那样拖泥带水。",
+   "bestFor": "原声吉他、氛围流行的清音分解，如 Radiohead",
+   "tips": "TIME 80–160ms、FEEDBACK 20% 以内防糊，MIX 25%；TRAIL 开，可当短混响用。"
+  },
+  {
+   "module": "DLY",
+   "name": "TAPE",
+   "zh": "模拟经典的磁带延迟平滑的音色",
+   "knobs": [
+    "TIME",
+    "FEEDBACK",
+    "MIX",
+    "TONE",
+    "MOD",
+    "TRAIL"
+   ],
+   "origin": "Roland RE-201 Space Echo / Boss RE-20",
+   "tagline": "带抖动与损耗的磁带回声",
+   "character": "模拟磁头录放循环：走带不匀造成音高抖动，每次重复经磁带与磁头损耗而高频递减、低频变厚，还叠加嘶声与轻微压缩。RE-201 的多磁头还会产生不等间隔的多重回声。GE200 把抖动与高频衰减写进算法，长 FEEDBACK 时尾音明显发糊。",
+   "bestFor": "迷幻、dub 与复古摇滚，如 Pink Floyd 的漂移回声",
+   "tips": "TIME 350–500ms、FEEDBACK 40–55%，MIX 30%；TONE 降到一半，开 TRAIL。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=HPXA1Uq_4fs",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Si4hLjs-mqI",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=mMY_ttiRBqc",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "DLY",
+   "name": "MOD",
+   "zh": "在延迟效果上添加合唱效果",
+   "knobs": [
+    "DECAY",
+    "PRE-DELAY",
+    "MIX",
+    "MOD",
+    "TONE"
+   ],
+   "origin": "Boss RV-5 Modulate 模式",
+   "tagline": "带合唱起伏的混响",
+   "character": "在混响的延迟线路上加合唱式调制，尾音的反射被缓慢推拉，产生音高微漂与左右游移，混响不再静止而像在呼吸。RV-5 的 Modulate 是千禧年最流行的一档：衰减 2–3 秒，密度高、偏亮，湿声比干声更抢耳。",
+   "bestFor": "shoegaze 与 dream pop，如 Cocteau Twins",
+   "tips": "MIX 35–45% 才听得出起伏，DECAY 2–3s；放 DELAY 后，TRAIL 开。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=HVt2Yd0L3Z0",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=LjtBHRT95ig",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=_zINNNEi1ZA",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "DLY",
+   "name": "REVERSE",
+   "zh": "反向的延迟效果音音色",
+   "knobs": [
+    "TIME",
+    "FEEDBACK",
+    "MIX",
+    "TONE",
+    "TRAIL"
+   ],
+   "origin": "Danelectro Back Talk Reverse Delay",
+   "tagline": "倒着来的反向回声",
+   "character": "把输入缓冲整段反向播放：音头被削掉，音量由弱渐强，在原始音符之前先出现一段上扬的吸入声。Back Talk 用数字缓冲实现，反向片段边界带明显门限。GE200 的反向段长度由 TIME 决定，长音进短音出最戏剧化，多次叠加会转成旋转感。",
+   "bestFor": "shoegaze 前奏铺陈，如 My Bloody Valentine",
+   "tips": "TIME 400–800ms、FEEDBACK 20–30%，MIX 40%；切块感强，务必开 TRAIL。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=NXjcUfpPv8k",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=cqV1-MfzL3A",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Lc1zvoU6tmg",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "DLY",
+   "name": "DUAL DELAY",
+   "zh": "具有两个独立延时时间的效果",
+   "knobs": [
+    "TIME1",
+    "TIME2",
+    "FEEDBACK",
+    "MIX",
+    "TONE"
+   ],
+   "origin": "MOOER Ocean Machine（Devin Townsend 双延迟）",
+   "tagline": "两条独立时间并行的回声",
+   "character": "两条完全独立的延迟线各有时间、回授与音量：可一条做 8 分附点、一条做 4 分，形成交叉节奏；也可一条短 slap、一条长尾做层次。两路相加时相位固定、不会互相吞掉，密度明显高于单线延迟，节奏关系更复杂。",
+   "bestFor": "前卫金属与氛围节奏织体，如 Devin Townsend",
+   "tips": "两条设 380ms 与 570ms，MIX 各 20–25%，FEEDBACK 30%；TRAIL 开，串 REVERB 前。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=X1EtskdGUy8",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Rh51cXVxLu0",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "DLY",
+   "name": "PINGPONG",
+   "zh": "极具空间感的左右声道乒乓延时效果",
+   "knobs": [
+    "TIME",
+    "FEEDBACK",
+    "MIX",
+    "TONE",
+    "SUB-D",
+    "TRAIL"
+   ],
+   "origin": "Strymon DIG V2（Ping-Pong 立体声延迟）",
+   "tagline": "左右来回弹跳的立体声回声",
+   "character": "单声道输入被分到左右两条延迟线，第一下进左、第二下进右，交替弹跳，中间空档由另一侧填满，同参数下听感比单声道更宽更快。DIG 还把两次重复做成一明一暗的 80 年代数字味。GE200 需立体声输出才听得出左右分离。",
+   "bestFor": "80 年代流行与宽广清音，如 The Police",
+   "tips": "TIME 300–400ms、FEEDBACK 30%、MIX 30%；需双输出接立体声，TRAIL 开。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=soy2TDg2pYg",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ek2gP-drpQk",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "RV",
+   "name": "ROOM",
+   "zh": "重现了较小空间的房间混响音色",
+   "knobs": [
+    "DECAY",
+    "PRE-DELAY",
+    "MIX",
+    "TONE",
+    "DAMPING"
+   ],
+   "origin": "Lexicon 224 数字混响（Room 程序）",
+   "tagline": "小房间的自然短混响",
+   "character": "早期反射密集、衰减快，衰减时间约 0.4–1.0 秒，预延迟几乎为零，中高频略亮。听感是把乐器放进一个具体的小房间，能听出墙面距离却不觉得加了效果；密度高、尾巴短，因此几乎不占频谱，也不拖慢乐句。",
+   "bestFor": "爵士放克与唱作人清音，如 Norah Jones",
+   "tips": "MIX 15–25% 保持贴脸，DECAY 约 0.6s，PRE-DELAY 近零；放 DELAY 后，TRAIL 开。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=ihLLeSNIUo8",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=qB74yQoRUr0",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "RV",
+   "name": "HALL",
+   "zh": "重现了较大空间的大厅混响，拥有丰富的漫反射和较长的衰减时间",
+   "knobs": [
+    "DECAY",
+    "PRE-DELAY",
+    "MIX",
+    "TONE",
+    "DAMPING"
+   ],
+   "origin": "Lexicon 480L（Hall 程序）",
+   "tagline": "漫反射绵长的大厅混响",
+   "character": "延迟网络更长、扩散更充分，衰减 1.8–4 秒，预延迟 20–40ms，高频在尾部渐被吸收而变暗。480L 的 Hall 是 80 年代唱片混响模板：尾音平滑、密度高、没有离散反射，音符之间自然连成一片，湿声可以推得很高。",
+   "bestFor": "后摇氛围与电影感主音，如 Sigur Rós",
+   "tips": "MIX 30–40%、DECAY 2.5s 起，PRE-DELAY 30ms 保清晰；放 DELAY 后，TRAIL 开。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=pfqxTr6XydQ",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=1k6Lr-7gptU",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "RV",
+   "name": "CHURCH",
+   "zh": "更大空间的教堂混响，拥有更长的衰减时间",
+   "knobs": [
+    "DECAY",
+    "PRE-DELAY",
+    "MIX",
+    "TONE",
+    "DAMPING"
+   ],
+   "origin": "TC Electronic Hall of Fame 2（Church 模式）",
+   "tagline": "石砌大教堂的长尾混响",
+   "character": "比 HALL 更长的衰减（3–8 秒）与更慢的建立时间，早期反射稀疏、方向感弱，中低频堆出管风琴式的厚度，高频被石材吸走而偏暗。音符停下后尾音仍在空间里翻滚，密度高但颗粒粗，细节容易被盖住。",
+   "bestFor": "圣咏与后摇氛围段落，如 Sigur Rós 的长音",
+   "tips": "DECAY 4s 以上、MIX 35%，PRE-DELAY 40ms 防字头糊；DELAY 的 MIX 要降。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=_F-H1fTtdLg",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=PnVLqwmNIuU",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "RV",
+   "name": "PLATE",
+   "zh": "模拟了明亮的金属板混响效果",
+   "knobs": [
+    "DECAY",
+    "PRE-DELAY",
+    "MIX",
+    "TONE",
+    "DAMPING"
+   ],
+   "origin": "EMT 140 板式混响（1957）",
+   "tagline": "明亮密集的金属板混响",
+   "character": "EMT 用一块悬挂钢板加电磁驱动与拾音器做混响：没有房间模式，反射极密，衰减 1–5 秒可调，频响明亮带金属光泽，预延迟几乎为零。听感直接、亮而有板味，人声与吉他都能穿透混音，却不会糊住中频。",
+   "bestFor": "摇滚人声与 70 年代吉他，如 Led Zeppelin",
+   "tips": "MIX 25–35%、DECAY 1.5–2s，TONE 偏亮；PRE-DELAY 20ms，放 DELAY 后。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=EyS8ONOMwP0",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ucKIPWdUNUg",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=yQ4p1r7GM5o",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "RV",
+   "name": "SPRING",
+   "zh": "模拟复古的弹簧混响效果",
+   "knobs": [
+    "DECAY",
+    "MIX",
+    "TONE",
+    "DWELL",
+    "PRE-DELAY"
+   ],
+   "origin": "Fender 6G15 弹簧混响（1961）",
+   "tagline": "弹簧抖动的复古冲浪混响",
+   "character": "信号经弹簧线圈的扭转波传播，再由拾音器拾回：频响带明显梳状滤波与金属啵声，敲击音箱还能听到弹簧碰撞的轰鸣。衰减 1.5–3 秒，高频亮而薄、低频被切掉，密度低但辨识度极高，一听就是 60 年代。",
+   "bestFor": "冲浪摇滚与乡村复古，如 Dick Dale 的弹簧",
+   "tips": "MIX 30–40% 才有弹簧味，DECAY 中等、TONE 略亮；别接大失真后，TRAIL 可关。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=GX5EhRCWJOs",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=HCsU-FxO-6c",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=sU7VplT9ZWw",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "module": "RV",
+   "name": "MOD",
+   "zh": "在混响效果音种加入了合唱，以获得细节丰富的混响效果",
+   "knobs": [
+    "DECAY",
+    "PRE-DELAY",
+    "MIX",
+    "MOD",
+    "TONE"
+   ]
+  },
+  {
+   "module": "RV",
+   "name": "CAVE",
+   "zh": "重现了洞穴内不规则表面漫反射的混响效果",
+   "knobs": [
+    "DECAY",
+    "PRE-DELAY",
+    "MIX",
+    "TONE",
+    "DAMPING"
+   ],
+   "origin": "MOOER R7（Cave 洞穴混响）",
+   "tagline": "不规则石壁的洞穴混响",
+   "character": "模拟洞穴内凹凸不平的岩壁：反射路径长短不一、扩散不规则，早期反射稀疏而离散，衰减 2–5 秒且尾部带颗粒感，低频厚重、高频被岩石吸掉。比 HALL 更脏更有形状，能听见回声在洞里拐弯，空间边界模糊。",
+   "bestFor": "黑金属与 dark ambient，如 Burzum 的地下感",
+   "tips": "DECAY 3s、MIX 35%，PRE-DELAY 30ms 保字头；TONE 压低做潮湿感，TRAIL 开。",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=QSkoPsKDjAQ",
+     "title": ""
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=b9PyfKDBDG8",
+     "title": ""
+    }
+   ]
+  }
+ ],
+ "knobSet": {
+  "FX": [],
+  "DS": [
+   "VOLUME",
+   "TONE",
+   "GAIN"
+  ],
+  "AMP": [
+   "GAIN",
+   "BASS",
+   "MID",
+   "TREBLE",
+   "PRES",
+   "MST"
+  ],
+  "CAB": [
+   "CENTER",
+   "DISTANCE"
+  ],
+  "NS": [
+   "THRES",
+   "SENS",
+   "ATTACK",
+   "RELEASE"
+  ],
+  "EQ": [
+   "100HZ",
+   "250HZ",
+   "630HZ",
+   "1.6KHZ",
+   "4KHZ",
+   "LEVEL"
+  ],
+  "MOD": [
+   "RATE",
+   "DEPTH",
+   "FEEDBACK",
+   "MIX"
+  ],
+  "DLY": [
+   "LEVEL",
+   "F.BACK",
+   "TIME",
+   "TIME A",
+   "THRE",
+   "TIME B"
+  ],
+  "RV": [
+   "PRE DELAY",
+   "LEVEL",
+   "DECAY",
+   "TONE"
+  ]
+ },
+ "knobExact": {
+  "FX": false,
+  "DS": true,
+  "AMP": true,
+  "CAB": true,
+  "NS": true,
+  "EQ": false,
+  "MOD": false,
+  "DLY": true,
+  "RV": true
+ },
+ "official": [
+  "AMP",
+  "CAB",
+  "DLY",
+  "DS",
+  "NS",
+  "RV"
+ ],
+ "valCount": {
+  "DS": 3,
+  "AMP": 6,
+  "CAB": 2,
+  "NS": 4,
+  "DLY": 6,
+  "RV": 4,
+  "FX": 4,
+  "EQ": 6,
+  "MOD": 4
+ },
+ "counts": {
+  "FX": 8,
+  "DS": 20,
+  "AMP": 55,
+  "CAB": 26,
+  "NS": 3,
+  "EQ": 4,
+  "MOD": 20,
+  "DLY": 9,
+  "RV": 7
+ }
+}

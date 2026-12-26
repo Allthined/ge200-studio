@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>GE200 Studio</title>
+<link rel="stylesheet" href="app.css">
+<script defer src="qwebchannel.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand" aria-label="GE200 Studio"><span class="brand-icon" aria-hidden="true">∿</span><span>GE200 <b>Studio</b></span></div>
+  <nav aria-label="工作区"><span class="tab active">音色编辑</span><button class="tab" id="btnAtlas" type="button">效果图鉴 ↗</button></nav>
+  <div class="toolbar">
+    <span class="connection" id="devChip"><i></i><span id="devText">离线演示</span></span>
+    <button class="button secondary" id="btnReload" type="button">连接设备</button>
+    <button class="button primary" id="btnSave" type="button">保存音色</button>
+  </div>
+</header>
+
+<main class="layout" id="workspace">
+  <aside class="presets" aria-labelledby="preset-heading">
+    <div class="presets-head">
+      <div class="heading-line"><h2 id="preset-heading">预设库</h2><span class="count mono" id="count"></span></div>
+      <label class="search"><span aria-hidden="true">⌕</span><input id="search" placeholder="搜索名称或编号" aria-label="搜索预设" autocomplete="off"><kbd>/</kbd></label>
+    </div>
+    <div class="plist" id="plist" aria-label="预设列表"></div>
+  </aside>
+
+  <section class="stage" aria-label="音色编辑">
+    <div class="preset-head">
+      <div>
+        <div class="preset-meta"><span id="pno" class="mono"></span><span id="dirty" hidden>未保存</span></div>
+        <h1 id="pname">正在打开</h1>
+      </div>
+      <div class="volume"><span>预设音量</span><strong class="mono" id="pvol">—</strong></div>
+    </div>
+
+    <section class="route" aria-labelledby="route-heading">
+      <div class="section-head">
+        <div><h2 id="route-heading">信号链</h2><span id="chainCount" class="muted"></span></div>
+        <span class="hint">拖动模块调整顺序</span>
+      </div>
+      <div class="route-scroll">
+        <div class="signal">
+          <span class="terminal"><i></i>IN</span>
+          <div class="rack" id="rack"></div>
+          <span class="terminal"><i></i>OUT</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="edit-grid">
+      <section class="inspector" id="inspector" aria-label="模块参数"></section>
+      <aside class="models" aria-labelledby="models-heading">
+        <div class="library-head">
+          <div class="heading-line"><h2 id="models-heading">效果型号</h2><span class="count mono" id="modelCount"></span></div>
+          <label class="search"><span aria-hidden="true">⌕</span><input id="modelSearch" placeholder="搜索型号" aria-label="搜索效果型号" autocomplete="off"></label>
+        </div>
+        <div class="model-list" id="modelList"></div>
+        <div class="model-profile" id="profile"></div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="statusbar">
+  <span id="status" role="status">离线演示 · 编辑仅保留在当前会话</span>
+  <span id="verChip" class="mono"></span>
+</footer>
+
+<div class="overlay" id="overlay" hidden><div class="progress" role="status"><i></i><strong id="ovMsg"></strong><span id="ovSub"></span></div></div>
+
+<dialog id="saveDialog">
+  <form id="saveForm">
+    <h2>保存音色</h2>
+    <label>保存到<select id="saveSlot"></select></label>
+    <label>音色名称<input id="saveName" required maxlength="12" pattern="[ -~À-ÿ]{1,12}" title="最多 12 个英文字母、数字或西欧字符"></label>
+    <p id="saveNote" class="muted"></p>
+    <div class="dialog-actions"><button class="button secondary" id="saveCancel" type="button">取消</button><button class="button primary" type="submit">确认保存</button></div>
+  </form>
+</dialog>
+
+<dialog id="discardDialog">
+  <form method="dialog">
+    <h2>当前音色有未保存的编辑</h2>
+    <p class="muted">继续操作会放弃当前编辑。</p>
+    <div class="dialog-actions"><button class="button secondary" value="cancel" autofocus>取消</button><button class="button primary" value="discard">放弃编辑</button></div>
+  </form>
+</dialog>
+</body>
+</html>

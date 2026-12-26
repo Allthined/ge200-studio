@@ -1,0 +1,981 @@
+{
+ "modules": [
+  {
+   "id": "FX",
+   "name": "FX/COMP",
+   "sub": "哇音 / 压缩",
+   "count": 8,
+   "color": "#f5a524"
+  },
+  {
+   "id": "DS",
+   "name": "DS/OD",
+   "sub": "过载 / 失真 / 法兹",
+   "count": 20,
+   "color": "#ef4b4b"
+  },
+  {
+   "id": "AMP",
+   "name": "AMP",
+   "sub": "箱头前级模拟",
+   "count": 55,
+   "color": "#ff7a45"
+  },
+  {
+   "id": "CAB",
+   "name": "CAB",
+   "sub": "箱体 / IR 模拟",
+   "count": 26,
+   "color": "#d4b483"
+  },
+  {
+   "id": "NS",
+   "name": "NS",
+   "sub": "降噪",
+   "count": 3,
+   "color": "#5bd1d7"
+  },
+  {
+   "id": "EQ",
+   "name": "EQ",
+   "sub": "均衡",
+   "count": 4,
+   "color": "#8bc34a"
+  },
+  {
+   "id": "MOD",
+   "name": "MOD",
+   "sub": "调制 / 滤波 / 移调",
+   "count": 20,
+   "color": "#a06cff"
+  },
+  {
+   "id": "DLY",
+   "name": "DELAY",
+   "sub": "延时",
+   "count": 9,
+   "color": "#37c2ff"
+  },
+  {
+   "id": "RV",
+   "name": "REVERB",
+   "sub": "混响",
+   "count": 7,
+   "color": "#ff6fb5"
+  }
+ ],
+ "effects": [
+  {
+   "module": "FX",
+   "idx": 1,
+   "name": "CRY WAH",
+   "zh": "基于 DUNLOP GCB95 的哇音效果"
+  },
+  {
+   "module": "FX",
+   "idx": 2,
+   "name": "535 WAH",
+   "zh": "基于 DUNLOP Crybaby 535Q 的哇音效果"
+  },
+  {
+   "module": "FX",
+   "idx": 3,
+   "name": "AUTO WAH",
+   "zh": "基于 MOOER @WAH 的自动哇音效果"
+  },
+  {
+   "module": "FX",
+   "idx": 4,
+   "name": "TALK WAH AH",
+   "zh": "基于 MOOER RedKid Talk wah 模拟人声 'AH' 哇音效果"
+  },
+  {
+   "module": "FX",
+   "idx": 5,
+   "name": "TALK WAH OH",
+   "zh": "基于 MOOER RedKid Talk wah 模拟人声 'OH' 哇音效果"
+  },
+  {
+   "module": "FX",
+   "idx": 6,
+   "name": "TOUCH WAH",
+   "zh": "基于 MOOER Envelope 自动哇音效果器"
+  },
+  {
+   "module": "FX",
+   "idx": 7,
+   "name": "YELLOW COMP",
+   "zh": "基于 MOOER YELLOW COMP 压缩效果器"
+  },
+  {
+   "module": "FX",
+   "idx": 8,
+   "name": "BLUE COMP",
+   "zh": "基于 MOOER BLUE COMP 压缩效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 1,
+   "name": "TUBE DR",
+   "zh": "基于 B.K. Butler Tubedrive 电子管过载效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 2,
+   "name": "808",
+   "zh": "基于 IBANEZ TS808 过载效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 3,
+   "name": "PURE BOOST",
+   "zh": "基于 MOOER PURE BOOST 效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 4,
+   "name": "FLEX BOOST",
+   "zh": "基于 MOOER FLEX BOOST 效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 5,
+   "name": "DDRIVE",
+   "zh": "基于 BARBER Direct Drive 过载效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 6,
+   "name": "BLACKRAT",
+   "zh": "基于 ProCo Rat 失真效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 7,
+   "name": "GREY FAZE",
+   "zh": "基于 Dunlop Fuzz Face 法兹效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 8,
+   "name": "MUFFY",
+   "zh": "基于 EH Big Muff 法兹效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 9,
+   "name": "MTL ZONE",
+   "zh": "基于 BOSS METAL ZONE 效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 10,
+   "name": "MTL MASTER",
+   "zh": "基于 Digitech METAL MASTER 效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 11,
+   "name": "OBSESSIVE DIST",
+   "zh": "基于 Fulltone OCD 失真效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 12,
+   "name": "JIMMY OD",
+   "zh": "基于 Paul Cochrane Timmy OD 过载效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 13,
+   "name": "FULL DRV",
+   "zh": "基于 Fulltone Fulldrive 2 过载效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 14,
+   "name": "SHRED",
+   "zh": "基于 Marshall Shredmaster 失真效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 15,
+   "name": "BeeBee PRE",
+   "zh": "基于 Xotic BB Preamp 过载激励效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 16,
+   "name": "BeeBee +",
+   "zh": "基于 Xotic BB Plus 过载失真效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 17,
+   "name": "RIET",
+   "zh": "基于 Suhr Riot 失真效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 18,
+   "name": "TIGHT DS",
+   "zh": "基于 Amptweaker TightRock 失真效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 19,
+   "name": "FULL DS",
+   "zh": "基于 Fulltone GT-500 失真效果器"
+  },
+  {
+   "module": "DS",
+   "idx": 20,
+   "name": "GOLD CLON",
+   "zh": "基于 Klon Centaur gold 过载效果器"
+  },
+  {
+   "module": "AMP",
+   "idx": 1,
+   "name": "65 US DX",
+   "zh": "基于 Fender 65 Deluxe Reverb 音箱前级部分"
+  },
+  {
+   "module": "AMP",
+   "idx": 2,
+   "name": "65 US TW",
+   "zh": "基于 Fender 65 Twin Reverb 音箱前级部分"
+  },
+  {
+   "module": "AMP",
+   "idx": 3,
+   "name": "59 US BASS",
+   "zh": "基于 Fender 59 Bassman 音箱前级部分"
+  },
+  {
+   "module": "AMP",
+   "idx": 4,
+   "name": "US SONIC",
+   "zh": "基于 Fender Super Sonic 音箱前级部分"
+  },
+  {
+   "module": "AMP",
+   "idx": 5,
+   "name": "US BLUES CL",
+   "zh": "基于 Fender Blues Deluxe 音箱前级部分的清音通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 6,
+   "name": "US BLUES OD",
+   "zh": "基于 Fender Blues Deluxe 音箱前级部分的过载通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 7,
+   "name": "J800",
+   "zh": "基于 Marshall JCM800 音箱前级部分"
+  },
+  {
+   "module": "AMP",
+   "idx": 8,
+   "name": "J900",
+   "zh": "基于 Marshall JCM900 音箱前级部分"
+  },
+  {
+   "module": "AMP",
+   "idx": 9,
+   "name": "PLX 100",
+   "zh": "基于 Marshall Plexi 100 音箱前级部分"
+  },
+  {
+   "module": "AMP",
+   "idx": 10,
+   "name": "E650 CL",
+   "zh": "基于 Engl E650 音箱前级部分的清音通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 11,
+   "name": "E650 DS",
+   "zh": "基于 Engl E650 音箱前级部分的失真通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 12,
+   "name": "POWERBELL CL",
+   "zh": "基于 Engl E645 音箱前级部分的清音通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 13,
+   "name": "POWERBELL DS",
+   "zh": "基于 Engl E645 音箱前级部分的失真通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 14,
+   "name": "BLACKNIGHT CL",
+   "zh": "基于 Engl E650 Blackmore 签名款音箱前级清音通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 15,
+   "name": "BLACKNIGHT DS",
+   "zh": "基于 Engl E650 Blackmore 签名款音箱前级失真通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 16,
+   "name": "MARKIII CL",
+   "zh": "基于 Mesa Boogie MARK III 音箱前级部分的清音通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 17,
+   "name": "MARKIII DS",
+   "zh": "基于 Mesa Boogie MARK III 音箱前级部分的失真通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 18,
+   "name": "MARKV CL",
+   "zh": "基于 Mesa Boogie MARK V 音箱前级部分的清音通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 19,
+   "name": "MARKV DS",
+   "zh": "基于 Mesa Boogie MARK V 音箱前级部分的失真通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 20,
+   "name": "TRI REC CL",
+   "zh": "基于 Mesa Boogie Triple Rectifier 的清音通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 21,
+   "name": "TRI REC DS",
+   "zh": "基于 Mesa Boogie Triple Rectifier 的失真通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 22,
+   "name": "ROCK VRB CL",
+   "zh": "基于 Orange Rockerverb 音箱前级部分的清音通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 23,
+   "name": "ROCK VRB DS",
+   "zh": "基于 Orange Rockerverb 音箱前级部分的失真通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 24,
+   "name": "CITRUS 30",
+   "zh": "基于 Orange AD30 音箱前级部分"
+  },
+  {
+   "module": "AMP",
+   "idx": 25,
+   "name": "CITRUS 50",
+   "zh": "基于 Orange OR50 音箱前级部分"
+  },
+  {
+   "module": "AMP",
+   "idx": 26,
+   "name": "SLOW 100 CR",
+   "zh": "基于 Soldano SLO-100 音箱前级部分的 Crunch 通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 27,
+   "name": "SLOW 100 DS",
+   "zh": "基于 Soldano SLO-100 音箱前级部分的失真通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 28,
+   "name": "DR.ZEE 18 JR",
+   "zh": "基于 DR.Z Maz18 Jr 音箱前级部分"
+  },
+  {
+   "module": "AMP",
+   "idx": 29,
+   "name": "DR.ZEE RECK",
+   "zh": "基于 DR.Z Z-Wreck 音箱前级部分"
+  },
+  {
+   "module": "AMP",
+   "idx": 30,
+   "name": "JET 100H CL",
+   "zh": "基于 Jet City JCA100H 音箱前级部分的清音通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 31,
+   "name": "JET 100H OD",
+   "zh": "基于 Jet City JCA100H 音箱前级部分的过载通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 32,
+   "name": "JAZZ 120",
+   "zh": "基于 Roland JC-120 音箱前级部分"
+  },
+  {
+   "module": "AMP",
+   "idx": 33,
+   "name": "UK30 CL",
+   "zh": "基于 Vox AC30 音箱前级部分清音设置"
+  },
+  {
+   "module": "AMP",
+   "idx": 34,
+   "name": "UK30 OD",
+   "zh": "基于 Vox AC30 音箱前级部分过载设置"
+  },
+  {
+   "module": "AMP",
+   "idx": 35,
+   "name": "HWT 103",
+   "zh": "基于 Hiwatt DR-103 音箱前级部分"
+  },
+  {
+   "module": "AMP",
+   "idx": 36,
+   "name": "PV 5050 CL",
+   "zh": "基于 Peavey 5150 音箱前级部分的清音通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 37,
+   "name": "PV 5050 DS",
+   "zh": "基于 Peavey 5150 音箱前级部分的失真通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 38,
+   "name": "REGAL TONE CL",
+   "zh": "基于 Tone King Falcon 音箱前级部分的 Rhythm 通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 39,
+   "name": "REGAL TONE Od1",
+   "zh": "基于 Tone King Falcon 音箱前级部分的 Tweed 通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 40,
+   "name": "REGAL TONE Od2",
+   "zh": "基于 Tone King Falcon 音箱前级部分的 Lead 通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 41,
+   "name": "CAROL CL",
+   "zh": "基于 Two Rock Coral 音箱前级部分的清音通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 42,
+   "name": "CAROL OD",
+   "zh": "基于 Two Rock Coral 音箱前级部分的过载通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 43,
+   "name": "CARDEFF",
+   "zh": "基于 Two Rock Cardiff 音箱前级部分"
+  },
+  {
+   "module": "AMP",
+   "idx": 44,
+   "name": "EV 5050 CL",
+   "zh": "基于 EVH 5150 音箱前级部分的清音通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 45,
+   "name": "EV 5050 DS",
+   "zh": "基于 EVH 5150 音箱前级部分的失真通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 46,
+   "name": "HT CLUB CL",
+   "zh": "基于 Blackstar HT Stage 100 音箱前级部分的清音通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 47,
+   "name": "HT CLUB DS",
+   "zh": "基于 Blackstar HT Stage 100 音箱前级部分的失真通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 48,
+   "name": "HUGEN CL",
+   "zh": "基于 Diezel Hagen 音箱前级部分的清音通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 49,
+   "name": "HUGEN OD",
+   "zh": "基于 Diezel Hagen 音箱前级部分的过载通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 50,
+   "name": "HUGEN DS",
+   "zh": "基于 Diezel Hagen 音箱前级部分的失真通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 51,
+   "name": "KOCHE OD",
+   "zh": "基于 Koch Powertone 音箱前级部分的过载通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 52,
+   "name": "KOCHE DS",
+   "zh": "基于 Koch Powertone 音箱前级部分的失真通道"
+  },
+  {
+   "module": "AMP",
+   "idx": 53,
+   "name": "ACOUSTIC 1",
+   "zh": "原声吉他音色模拟 1"
+  },
+  {
+   "module": "AMP",
+   "idx": 54,
+   "name": "ACOUSTIC 2",
+   "zh": "原声吉他音色模拟 2"
+  },
+  {
+   "module": "AMP",
+   "idx": 55,
+   "name": "ACOUSTIC 3",
+   "zh": "原声吉他音色模拟 3"
+  },
+  {
+   "module": "CAB",
+   "idx": 1,
+   "name": "US DLX 112",
+   "zh": "基于 Fender Deluxe Reverb 112 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 2,
+   "name": "US TWN 212",
+   "zh": "基于 Fender Twin Reverb 212 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 3,
+   "name": "US BASS 410",
+   "zh": "基于 Fender Bassman 410 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 4,
+   "name": "SONIC 112",
+   "zh": "基于 Fender Super Sonic 112 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 5,
+   "name": "BLUES 112",
+   "zh": "基于 Fender Blues Deluxe 112 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 6,
+   "name": "1960 412",
+   "zh": "基于 Marshall 1960A 412 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 7,
+   "name": "EAGLE P412",
+   "zh": "基于 Engl Pro XXL 412 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 8,
+   "name": "EAGLE S412",
+   "zh": "基于 Engl Vintage XXL 412 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 9,
+   "name": "MARK 112",
+   "zh": "基于 Mesa Boogie Mark 112 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 10,
+   "name": "REC 412",
+   "zh": "基于 Mesa Boogie Rectifier 412 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 11,
+   "name": "CITRUS 412",
+   "zh": "基于 Orange PC412 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 12,
+   "name": "CITRUS 212",
+   "zh": "基于 Orange PC212 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 13,
+   "name": "SLOW 412",
+   "zh": "基于 Soldano SLO 412 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 14,
+   "name": "DR.ZEE 112",
+   "zh": "基于 DR.Z Maz 112 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 15,
+   "name": "DR.ZEE 212",
+   "zh": "基于 DR.Z Z-Wreck 212 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 16,
+   "name": "JAZZ 212",
+   "zh": "基于 Roland JC120 212 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 17,
+   "name": "UK 212",
+   "zh": "基于 Vox AC30 212 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 18,
+   "name": "HWT 412",
+   "zh": "基于 Hiwatt AP412 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 19,
+   "name": "PV 5050 412",
+   "zh": "基于 Peavey 5150 412 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 20,
+   "name": "REGAL TONE 110",
+   "zh": "基于 Tone King Falcon 110 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 21,
+   "name": "TWO STONES 212",
+   "zh": "基于 Two Rock 212 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 22,
+   "name": "CARDEFF 112",
+   "zh": "基于 Two Rock 112 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 23,
+   "name": "EV 5050 412",
+   "zh": "基于 EVH 5150 412 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 24,
+   "name": "HT 412",
+   "zh": "基于 Blackstar HTV 412 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 25,
+   "name": "GAS STATION 412",
+   "zh": "基于 Diezel Hagen 412 箱体"
+  },
+  {
+   "module": "CAB",
+   "idx": 26,
+   "name": "ACOUSTIC 112",
+   "zh": "模拟原声吉他音箱 12 寸喇叭箱体"
+  },
+  {
+   "module": "NS",
+   "idx": 1,
+   "name": "NOISE KILLER",
+   "zh": "基于 MOOER NOISE KILLER 降噪效果器（适合在失真类效果后使用）"
+  },
+  {
+   "module": "NS",
+   "idx": 2,
+   "name": "INTEL REDUCER",
+   "zh": "MOOER 智能降噪（适合在失真类效果前使用）"
+  },
+  {
+   "module": "NS",
+   "idx": 3,
+   "name": "NOISE GATE",
+   "zh": "MOOER 手动噪音门（适合在失真类效果后使用）"
+  },
+  {
+   "module": "EQ",
+   "idx": 1,
+   "name": "MOOER G",
+   "zh": "5 段吉他均衡模块，每段提供 ±12dB 增益范围"
+  },
+  {
+   "module": "EQ",
+   "idx": 2,
+   "name": "MOOER HM",
+   "zh": "5 段吉他均衡模块，每段提供 ±12dB 增益范围"
+  },
+  {
+   "module": "EQ",
+   "idx": 3,
+   "name": "MOOER G-6",
+   "zh": "6 段吉他均衡模块，每段提供 ±12dB 增益范围"
+  },
+  {
+   "module": "EQ",
+   "idx": 4,
+   "name": "CUSTOM EQ",
+   "zh": "3 段可定义频点均衡模块，每段提供 ±12dB 增益范围"
+  },
+  {
+   "module": "MOD",
+   "idx": 1,
+   "name": "PHASER",
+   "zh": "流动的移相音色"
+  },
+  {
+   "module": "MOD",
+   "idx": 2,
+   "name": "STEP PHASER",
+   "zh": "基于方波的移相音色"
+  },
+  {
+   "module": "MOD",
+   "idx": 3,
+   "name": "FAT PHASER",
+   "zh": "突出低频的移相音色"
+  },
+  {
+   "module": "MOD",
+   "idx": 4,
+   "name": "FLANGER",
+   "zh": "飘忽的镶边音色"
+  },
+  {
+   "module": "MOD",
+   "idx": 5,
+   "name": "JET-FLANGER",
+   "zh": "更加强烈的镶边音色"
+  },
+  {
+   "module": "MOD",
+   "idx": 6,
+   "name": "TREMOLO",
+   "zh": "信号音量产生周期性变化的效果"
+  },
+  {
+   "module": "MOD",
+   "idx": 7,
+   "name": "STUTTER",
+   "zh": "周期性断音效果"
+  },
+  {
+   "module": "MOD",
+   "idx": 8,
+   "name": "VIBRATO",
+   "zh": "音高产生周期变化的效果"
+  },
+  {
+   "module": "MOD",
+   "idx": 9,
+   "name": "POLY PITCH",
+   "zh": "支持复弦使用的移调效果，可通过表情踏板设置控制音高的变化"
+  },
+  {
+   "module": "MOD",
+   "idx": 10,
+   "name": "DETUNE",
+   "zh": "基于原音的细微音高变化效果"
+  },
+  {
+   "module": "MOD",
+   "idx": 11,
+   "name": "ROTARY",
+   "zh": "模拟回旋喇叭转动的音色"
+  },
+  {
+   "module": "MOD",
+   "idx": 12,
+   "name": "ANA-CHORUS",
+   "zh": "具有优秀空间感的合唱音色"
+  },
+  {
+   "module": "MOD",
+   "idx": 13,
+   "name": "TRI-CHORUS",
+   "zh": "更为明显的多重合唱音色"
+  },
+  {
+   "module": "MOD",
+   "idx": 14,
+   "name": "RING MOD",
+   "zh": "该效果产生铃音般的音色"
+  },
+  {
+   "module": "MOD",
+   "idx": 15,
+   "name": "Q-FILTER",
+   "zh": "调制滤波效果"
+  },
+  {
+   "module": "MOD",
+   "idx": 16,
+   "name": "HIGH PASS",
+   "zh": "突出高频的调制滤波效果"
+  },
+  {
+   "module": "MOD",
+   "idx": 17,
+   "name": "LOW PASS",
+   "zh": "突出低频的调制滤波效果"
+  },
+  {
+   "module": "MOD",
+   "idx": 18,
+   "name": "SLOW GEAR",
+   "zh": "慢发音效果"
+  },
+  {
+   "module": "MOD",
+   "idx": 19,
+   "name": "LOFI",
+   "zh": "将采样效果"
+  },
+  {
+   "module": "MOD",
+   "idx": 20,
+   "name": "MONO PITCH",
+   "zh": "支持单弦使用的移调效果，可通过表情踏板设置控制音高的变化，相比复弦移调效果更稳定以及精度更高"
+  },
+  {
+   "module": "DLY",
+   "idx": 1,
+   "name": "DIGITAL",
+   "zh": "基础的数字延迟，每一次都清晰重复弹奏的信号"
+  },
+  {
+   "module": "DLY",
+   "idx": 2,
+   "name": "ANALOG",
+   "zh": "用数字技术重现了模拟电路延迟温暖柔和的特色"
+  },
+  {
+   "module": "DLY",
+   "idx": 3,
+   "name": "DYNAMIC",
+   "zh": "数字动态延迟，在停止演奏的间隙清楚地显现效果音"
+  },
+  {
+   "module": "DLY",
+   "idx": 4,
+   "name": "REAL",
+   "zh": "重现了真实空间的回声音色"
+  },
+  {
+   "module": "DLY",
+   "idx": 5,
+   "name": "TAPE",
+   "zh": "模拟经典的磁带延迟平滑的音色"
+  },
+  {
+   "module": "DLY",
+   "idx": 6,
+   "name": "MOD",
+   "zh": "在延迟效果上添加合唱效果"
+  },
+  {
+   "module": "DLY",
+   "idx": 7,
+   "name": "REVERSE",
+   "zh": "反向的延迟效果音音色"
+  },
+  {
+   "module": "DLY",
+   "idx": 8,
+   "name": "DUAL DELAY",
+   "zh": "具有两个独立延时时间的效果"
+  },
+  {
+   "module": "DLY",
+   "idx": 9,
+   "name": "PINGPONG",
+   "zh": "极具空间感的左右声道乒乓延时效果"
+  },
+  {
+   "module": "RV",
+   "idx": 1,
+   "name": "ROOM",
+   "zh": "重现了较小空间的房间混响音色"
+  },
+  {
+   "module": "RV",
+   "idx": 2,
+   "name": "HALL",
+   "zh": "重现了较大空间的大厅混响，拥有丰富的漫反射和较长的衰减时间"
+  },
+  {
+   "module": "RV",
+   "idx": 3,
+   "name": "CHURCH",
+   "zh": "更大空间的教堂混响，拥有更长的衰减时间"
+  },
+  {
+   "module": "RV",
+   "idx": 4,
+   "name": "PLATE",
+   "zh": "模拟了明亮的金属板混响效果"
+  },
+  {
+   "module": "RV",
+   "idx": 5,
+   "name": "SPRING",
+   "zh": "模拟复古的弹簧混响效果"
+  },
+  {
+   "module": "RV",
+   "idx": 6,
+   "name": "MOD",
+   "zh": "在混响效果音种加入了合唱，以获得细节丰富的混响效果"
+  },
+  {
+   "module": "RV",
+   "idx": 7,
+   "name": "CAVE",
+   "zh": "重现了洞穴内不规则表面漫反射的混响效果"
+  }
+ ]
+}

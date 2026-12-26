@@ -1,0 +1,320 @@
+{
+  "module": "DELAY+REVERB",
+  "items": [
+    {
+      "name": "DIGITAL",
+      "origin": "Boss DD-3 数字延迟（1986）",
+      "tagline": "干净利落的标准数字回声",
+      "character": "纯数字采样存储：信号经 A/D 写入内存再读出，不添加任何染色，重复音与原始信号同亮度。DD-3 提供 12.5–800ms 三档时间，回授可推到自激振荡。GE200 版重复次数增加时高频几乎不衰减，只在极高 FEEDBACK 时略显堆积，因此节奏对位极其精确。",
+      "bestFor": "流行后摇的节奏对点，如 U2 的精准拍点回声",
+      "tips": "TIME 按 8 分音符对齐，FEEDBACK 25–35%，MIX 25%；TRAIL 开防断音，放在 REVERB 前。",
+      "knobs": [
+        "TIME",
+        "FEEDBACK",
+        "MIX",
+        "TONE",
+        "SUB-D",
+        "TRAIL"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=vHFbY21HEvo",
+        "https://www.youtube.com/watch?v=FXWalEoSw9o",
+        "https://www.youtube.com/watch?v=0Xy5yakhu7s"
+      ]
+    },
+    {
+      "name": "ANALOG",
+      "origin": "MXR Carbon Copy M169（BBD 模拟延迟）",
+      "tagline": "温暖发暗的 BBD 模拟回声",
+      "character": "用数字算法复刻 BBD 电荷耦合延迟线：每级采样保持都吃掉一点高频，并引入时钟噪声与轻微失真，所以第一次重复就已变暗，之后逐次更糊更暖，尾音像化开的墨。GE200 保留这种高频递减与轻微漂移，短时间时还会带一点合唱味。",
+      "bestFor": "蓝调爵士与复古摇滚，如 Gilmour 的温暖底噪",
+      "tips": "TIME 300–450ms、FEEDBACK 35–45%，MIX 30%；TONE 略降让尾音更暗，长尾时开 TRAIL。",
+      "knobs": [
+        "TIME",
+        "FEEDBACK",
+        "MIX",
+        "TONE",
+        "MOD"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=HGWzAXY_Z_4",
+        "https://www.youtube.com/watch?v=rVCovrBHs68",
+        "https://www.youtube.com/watch?v=HG0dn5jblCk"
+      ]
+    },
+    {
+      "name": "DYNAMIC",
+      "origin": "TC Electronic 2290 Dynamic Digital Delay（Ducking）",
+      "tagline": "停手才浮现的躲闪回声",
+      "character": "内置包络检测的 ducking 延迟：演奏时自动压低效果音量，音符间隙才把延迟推回，快句不被糊住，慢句与停顿处又浮出空间。2290 当年正是靠这一手成为录音室标配。GE200 版阈值与恢复速度固定，效果声本身仍是干净的数字味。",
+      "bestFor": "密集扫弦与人声化主音，如 The Police 的留白",
+      "tips": "TIME 300–500ms、FEEDBACK 30–40%，MIX 可到 40% 也不糊；SUB-D 打附点，TRAIL 开。",
+      "knobs": [
+        "TIME",
+        "FEEDBACK",
+        "MIX",
+        "TONE",
+        "SUB-D",
+        "TRAIL"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=ve-tpdyXnjA",
+        "https://www.youtube.com/watch?v=2kWj83V1tvc",
+        "https://www.youtube.com/watch?v=awfyPgfzqfQ"
+      ]
+    },
+    {
+      "name": "REAL",
+      "origin": "Yamaha SPX90 Early Reflection（真实空间反射算法）",
+      "tagline": "像房间墙壁回来的回声",
+      "character": "不做单一重复，而是模拟真实空间的早期反射群：几条不等间隔、不等强度的回声叠在一起，频响随距离自然变暗，密度高而不成周期。听感像在一个具体房间里弹琴，比纯数字延迟更有形，又不像混响那样拖泥带水。",
+      "bestFor": "原声吉他、氛围流行的清音分解，如 Radiohead",
+      "tips": "TIME 80–160ms、FEEDBACK 20% 以内防糊，MIX 25%；TRAIL 开，可当短混响用。",
+      "knobs": [
+        "TIME",
+        "FEEDBACK",
+        "MIX",
+        "TONE",
+        "SUB-D"
+      ],
+      "videos": []
+    },
+    {
+      "name": "TAPE",
+      "origin": "Roland RE-201 Space Echo / Boss RE-20",
+      "tagline": "带抖动与损耗的磁带回声",
+      "character": "模拟磁头录放循环：走带不匀造成音高抖动，每次重复经磁带与磁头损耗而高频递减、低频变厚，还叠加嘶声与轻微压缩。RE-201 的多磁头还会产生不等间隔的多重回声。GE200 把抖动与高频衰减写进算法，长 FEEDBACK 时尾音明显发糊。",
+      "bestFor": "迷幻、dub 与复古摇滚，如 Pink Floyd 的漂移回声",
+      "tips": "TIME 350–500ms、FEEDBACK 40–55%，MIX 30%；TONE 降到一半，开 TRAIL。",
+      "knobs": [
+        "TIME",
+        "FEEDBACK",
+        "MIX",
+        "TONE",
+        "MOD",
+        "TRAIL"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=HPXA1Uq_4fs",
+        "https://www.youtube.com/watch?v=Si4hLjs-mqI",
+        "https://www.youtube.com/watch?v=mMY_ttiRBqc"
+      ]
+    },
+    {
+      "name": "MOD",
+      "origin": "Electro-Harmonix Deluxe Memory Man（BBD 加合唱调制）",
+      "tagline": "会游动的合唱味延迟",
+      "character": "在延迟线上叠一路低频振荡调制延迟时间，每次重复的音高便轻微起伏，像磁带抖动的合唱感。DMM 用 BBD 加调制，尾音温暖又彼此错开，形成宽阔的立体声幻觉。GE200 版速率偏慢，重复多时层层散开，能把单音铺成一片。",
+      "bestFor": "后摇与 shoegaze 氛围主音，如 Slowdive",
+      "tips": "TIME 400–600ms、FEEDBACK 45%，MIX 35%；SUB-D 取 4 分，TRAIL 开。",
+      "knobs": [
+        "TIME",
+        "FEEDBACK",
+        "MIX",
+        "MOD",
+        "TONE",
+        "TRAIL"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=f8f5OvT5CTw",
+        "https://www.youtube.com/watch?v=2CRPhGP2bI8",
+        "https://www.youtube.com/watch?v=URXNc8jTyiI"
+      ]
+    },
+    {
+      "name": "REVERSE",
+      "origin": "Danelectro Back Talk Reverse Delay",
+      "tagline": "倒着来的反向回声",
+      "character": "把输入缓冲整段反向播放：音头被削掉，音量由弱渐强，在原始音符之前先出现一段上扬的吸入声。Back Talk 用数字缓冲实现，反向片段边界带明显门限。GE200 的反向段长度由 TIME 决定，长音进短音出最戏剧化，多次叠加会转成旋转感。",
+      "bestFor": "shoegaze 前奏铺陈，如 My Bloody Valentine",
+      "tips": "TIME 400–800ms、FEEDBACK 20–30%，MIX 40%；切块感强，务必开 TRAIL。",
+      "knobs": [
+        "TIME",
+        "FEEDBACK",
+        "MIX",
+        "TONE",
+        "TRAIL"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=NXjcUfpPv8k",
+        "https://www.youtube.com/watch?v=cqV1-MfzL3A",
+        "https://www.youtube.com/watch?v=Lc1zvoU6tmg"
+      ]
+    },
+    {
+      "name": "DUAL DELAY",
+      "origin": "MOOER Ocean Machine（Devin Townsend 双延迟）",
+      "tagline": "两条独立时间并行的回声",
+      "character": "两条完全独立的延迟线各有时间、回授与音量：可一条做 8 分附点、一条做 4 分，形成交叉节奏；也可一条短 slap、一条长尾做层次。两路相加时相位固定、不会互相吞掉，密度明显高于单线延迟，节奏关系更复杂。",
+      "bestFor": "前卫金属与氛围节奏织体，如 Devin Townsend",
+      "tips": "两条设 380ms 与 570ms，MIX 各 20–25%，FEEDBACK 30%；TRAIL 开，串 REVERB 前。",
+      "knobs": [
+        "TIME1",
+        "TIME2",
+        "FEEDBACK",
+        "MIX",
+        "TONE"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=X1EtskdGUy8",
+        "https://www.youtube.com/watch?v=Rh51cXVxLu0"
+      ]
+    },
+    {
+      "name": "PINGPONG",
+      "origin": "Strymon DIG V2（Ping-Pong 立体声延迟）",
+      "tagline": "左右来回弹跳的立体声回声",
+      "character": "单声道输入被分到左右两条延迟线，第一下进左、第二下进右，交替弹跳，中间空档由另一侧填满，同参数下听感比单声道更宽更快。DIG 还把两次重复做成一明一暗的 80 年代数字味。GE200 需立体声输出才听得出左右分离。",
+      "bestFor": "80 年代流行与宽广清音，如 The Police",
+      "tips": "TIME 300–400ms、FEEDBACK 30%、MIX 30%；需双输出接立体声，TRAIL 开。",
+      "knobs": [
+        "TIME",
+        "FEEDBACK",
+        "MIX",
+        "TONE",
+        "SUB-D",
+        "TRAIL"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=soy2TDg2pYg",
+        "https://www.youtube.com/watch?v=ek2gP-drpQk"
+      ]
+    },
+    {
+      "name": "ROOM",
+      "origin": "Lexicon 224 数字混响（Room 程序）",
+      "tagline": "小房间的自然短混响",
+      "character": "早期反射密集、衰减快，衰减时间约 0.4–1.0 秒，预延迟几乎为零，中高频略亮。听感是把乐器放进一个具体的小房间，能听出墙面距离却不觉得加了效果；密度高、尾巴短，因此几乎不占频谱，也不拖慢乐句。",
+      "bestFor": "爵士放克与唱作人清音，如 Norah Jones",
+      "tips": "MIX 15–25% 保持贴脸，DECAY 约 0.6s，PRE-DELAY 近零；放 DELAY 后，TRAIL 开。",
+      "knobs": [
+        "DECAY",
+        "PRE-DELAY",
+        "MIX",
+        "TONE",
+        "DAMPING"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=ihLLeSNIUo8",
+        "https://www.youtube.com/watch?v=qB74yQoRUr0"
+      ]
+    },
+    {
+      "name": "HALL",
+      "origin": "Lexicon 480L（Hall 程序）",
+      "tagline": "漫反射绵长的大厅混响",
+      "character": "延迟网络更长、扩散更充分，衰减 1.8–4 秒，预延迟 20–40ms，高频在尾部渐被吸收而变暗。480L 的 Hall 是 80 年代唱片混响模板：尾音平滑、密度高、没有离散反射，音符之间自然连成一片，湿声可以推得很高。",
+      "bestFor": "后摇氛围与电影感主音，如 Sigur Rós",
+      "tips": "MIX 30–40%、DECAY 2.5s 起，PRE-DELAY 30ms 保清晰；放 DELAY 后，TRAIL 开。",
+      "knobs": [
+        "DECAY",
+        "PRE-DELAY",
+        "MIX",
+        "TONE",
+        "DAMPING"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=pfqxTr6XydQ",
+        "https://www.youtube.com/watch?v=1k6Lr-7gptU"
+      ]
+    },
+    {
+      "name": "CHURCH",
+      "origin": "TC Electronic Hall of Fame 2（Church 模式）",
+      "tagline": "石砌大教堂的长尾混响",
+      "character": "比 HALL 更长的衰减（3–8 秒）与更慢的建立时间，早期反射稀疏、方向感弱，中低频堆出管风琴式的厚度，高频被石材吸走而偏暗。音符停下后尾音仍在空间里翻滚，密度高但颗粒粗，细节容易被盖住。",
+      "bestFor": "圣咏与后摇氛围段落，如 Sigur Rós 的长音",
+      "tips": "DECAY 4s 以上、MIX 35%，PRE-DELAY 40ms 防字头糊；DELAY 的 MIX 要降。",
+      "knobs": [
+        "DECAY",
+        "PRE-DELAY",
+        "MIX",
+        "TONE",
+        "DAMPING"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=_F-H1fTtdLg",
+        "https://www.youtube.com/watch?v=PnVLqwmNIuU"
+      ]
+    },
+    {
+      "name": "PLATE",
+      "origin": "EMT 140 板式混响（1957）",
+      "tagline": "明亮密集的金属板混响",
+      "character": "EMT 用一块悬挂钢板加电磁驱动与拾音器做混响：没有房间模式，反射极密，衰减 1–5 秒可调，频响明亮带金属光泽，预延迟几乎为零。听感直接、亮而有板味，人声与吉他都能穿透混音，却不会糊住中频。",
+      "bestFor": "摇滚人声与 70 年代吉他，如 Led Zeppelin",
+      "tips": "MIX 25–35%、DECAY 1.5–2s，TONE 偏亮；PRE-DELAY 20ms，放 DELAY 后。",
+      "knobs": [
+        "DECAY",
+        "PRE-DELAY",
+        "MIX",
+        "TONE",
+        "DAMPING"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=EyS8ONOMwP0",
+        "https://www.youtube.com/watch?v=ucKIPWdUNUg",
+        "https://www.youtube.com/watch?v=yQ4p1r7GM5o"
+      ]
+    },
+    {
+      "name": "SPRING",
+      "origin": "Fender 6G15 弹簧混响（1961）",
+      "tagline": "弹簧抖动的复古冲浪混响",
+      "character": "信号经弹簧线圈的扭转波传播，再由拾音器拾回：频响带明显梳状滤波与金属啵声，敲击音箱还能听到弹簧碰撞的轰鸣。衰减 1.5–3 秒，高频亮而薄、低频被切掉，密度低但辨识度极高，一听就是 60 年代。",
+      "bestFor": "冲浪摇滚与乡村复古，如 Dick Dale 的弹簧",
+      "tips": "MIX 30–40% 才有弹簧味，DECAY 中等、TONE 略亮；别接大失真后，TRAIL 可关。",
+      "knobs": [
+        "DECAY",
+        "MIX",
+        "TONE",
+        "DWELL",
+        "PRE-DELAY"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=GX5EhRCWJOs",
+        "https://www.youtube.com/watch?v=HCsU-FxO-6c",
+        "https://www.youtube.com/watch?v=sU7VplT9ZWw"
+      ]
+    },
+    {
+      "name": "MOD",
+      "origin": "Boss RV-5 Modulate 模式",
+      "tagline": "带合唱起伏的混响",
+      "character": "在混响的延迟线路上加合唱式调制，尾音的反射被缓慢推拉，产生音高微漂与左右游移，混响不再静止而像在呼吸。RV-5 的 Modulate 是千禧年最流行的一档：衰减 2–3 秒，密度高、偏亮，湿声比干声更抢耳。",
+      "bestFor": "shoegaze 与 dream pop，如 Cocteau Twins",
+      "tips": "MIX 35–45% 才听得出起伏，DECAY 2–3s；放 DELAY 后，TRAIL 开。",
+      "knobs": [
+        "DECAY",
+        "PRE-DELAY",
+        "MIX",
+        "MOD",
+        "TONE"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=HVt2Yd0L3Z0",
+        "https://www.youtube.com/watch?v=LjtBHRT95ig",
+        "https://www.youtube.com/watch?v=_zINNNEi1ZA"
+      ]
+    },
+    {
+      "name": "CAVE",
+      "origin": "MOOER R7（Cave 洞穴混响）",
+      "tagline": "不规则石壁的洞穴混响",
+      "character": "模拟洞穴内凹凸不平的岩壁：反射路径长短不一、扩散不规则，早期反射稀疏而离散，衰减 2–5 秒且尾部带颗粒感，低频厚重、高频被岩石吸掉。比 HALL 更脏更有形状，能听见回声在洞里拐弯，空间边界模糊。",
+      "bestFor": "黑金属与 dark ambient，如 Burzum 的地下感",
+      "tips": "DECAY 3s、MIX 35%，PRE-DELAY 30ms 保字头；TONE 压低做潮湿感，TRAIL 开。",
+      "knobs": [
+        "DECAY",
+        "PRE-DELAY",
+        "MIX",
+        "TONE",
+        "DAMPING"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=QSkoPsKDjAQ",
+        "https://www.youtube.com/watch?v=b9PyfKDBDG8"
+      ]
+    }
+  ]
+}

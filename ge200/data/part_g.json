@@ -1,0 +1,365 @@
+{
+ "module": "MOD",
+ "items": [
+  {
+   "name": "PHASER",
+   "origin": "MOOER 自研算法（对应 EHX Small Stone / MXR Phase 90 类四级 JFET 模拟移相）",
+   "tagline": "四级移相的流动涡流",
+   "character": "四级全通滤波器串联，LFO 周期推移陷波频点，与干声叠加出缓慢扫过的“哇”感。RATE 低时是 Small Stone 的呼吸感，3–5Hz 进入旋转涡流；DEPTH 决定陷波深浅，FEEDBACK 稍加会让峰谷更尖、更有口水味。清音分解与放克扫弦最能体现它的流动性。",
+   "bestFor": "70 年代迷幻与放克清音，Gilmour、Van Halen 的慢速扫频",
+   "tips": "放前级前更细腻，放延时后更宽；配表情踏板控 RATE 可做手动扫频，DEPTH 别超 70% 以免清音发虚。",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "FEEDBACK",
+    "MIX"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1EV411y7xu/",
+    "https://www.bilibili.com/video/BV1KD4y1G74t/",
+    "https://www.ehx.com/topic/small-stone-fuzz-yum-video-demo/"
+   ]
+  },
+  {
+   "name": "STEP PHASER",
+   "origin": "MOOER 自研算法（对应 Boss PH-3 的 Step 模式与 EQD 阶梯移相类电路）",
+   "tagline": "方波驱动的阶梯移相",
+   "character": "用方波或采样保持信号驱动全通滤波器，中心频率在几个离散频点间硬跳而非平滑扫过，产生“机器台阶”式的音高错觉。RATE 决定每级停留时长，STEPS 决定台阶数量，DEPTH 控制跳跃跨度。慢速有大跳的电子感，快速则接近机械抖动式的颤音。",
+   "bestFor": "电子、后摇与实验摇滚的机械律动，Tame Impala 式段落",
+   "tips": "接在失真后做节奏切片最出彩；RATE 与歌曲 BPM 对齐，阶梯感才不显凌乱，慎用于和弦铺底。",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "STEPS",
+    "MIX"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1ix4y137dw/",
+    "https://www.bilibili.com/video/BV1Nt4y1Y7q4/"
+   ]
+  },
+  {
+   "name": "FAT PHASER",
+   "origin": "MOOER 自研算法（对应 MXR Phase 90 Script 与低频加厚的改良移相电路）",
+   "tagline": "低频加厚的肥厚移相",
+   "character": "在常规四级移相上抬高低频支路、加深陷波，扫频落在 200–800Hz 的吉他厚度区，声音更肥更黏。RATE 慢速适合铺底，DEPTH 大时低频被呼吸般推拉；FEEDBACK 高会带出明显共振峰。单线圈吉他用来补厚度效果最直接，双线圈则要收一点 DEPTH。",
+   "bestFor": "单线圈补厚的放克节奏与 90 年代另类摇滚清音",
+   "tips": "放在过载之前能保住低频厚度；与压缩同开时注意低频叠加，MIX 保持 50% 附近最自然。",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "FEEDBACK",
+    "MIX"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1KD4y1G74t/",
+    "https://www.ehx.com/topic/nano-small-stone/"
+   ]
+  },
+  {
+   "name": "FLANGER",
+   "origin": "MOOER 自研算法（对应 EHX Electric Mistress / MXR M117 类 BBD 镶边）",
+   "tagline": "BBD 短延时的飘忽镶边",
+   "character": "1–10ms 短延时被 LFO 调制，与干声梳状叠加形成喷气式“嗖”声。RATE 慢是 Electric Mistress 的飘忽合唱味，中速进入经典喷气扫频；DEPTH 越大梳齿移动越宽，FEEDBACK 过 50% 便哨音自激。MIX 压到一半最接近老式 BBD 听感。",
+   "bestFor": "80 年代流行金属清音与喷气扫频，Van Halen 式段落",
+   "tips": "放前级前更复古，放延时后更宽；高 FEEDBACK 时务必降 MIX，否则哨音会盖过演奏。",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "FEEDBACK",
+    "MIX"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1Zh4y1Z7dy/",
+    "https://www.ehx.com/topic/bill-rupperts-stereo-electric-mistress-demo/"
+   ]
+  },
+  {
+   "name": "JET-FLANGER",
+   "origin": "MOOER 自研算法（对应 A/DA Flanger、Boss BF-2 类高强度镶边）",
+   "tagline": "猛烈深邃的喷气镶边",
+   "character": "延时范围更宽、反馈更深，梳状滤波的峰谷更尖锐，扫频带出飞机起飞般的巨大气流声。RATE 慢速像 A/DA 的深海呼吸，快速接近金属切割；FEEDBACK 拉高会自激成啸叫，DEPTH 全开配失真可做“喷气墙”。整体音量偏大，注意后级余量。",
+   "bestFor": "后摇与盯鞋的失真音墙，Smashing Pumpkins 式气流",
+   "tips": "放在失真之后才有喷射感；先降 MIX 再加 FEEDBACK，避免啸叫，现场建议用 CTRL 一键开关。",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "FEEDBACK",
+    "MIX"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1dj411z7Fr/",
+    "https://www.bilibili.com/video/BV1Zh4y1Z7dy/"
+   ]
+  },
+  {
+   "name": "TREMOLO",
+   "origin": "MOOER 自研算法（对应 Boss TR-2 与 Fender 管箱 Bias 颤音）",
+   "tagline": "周期起伏的音量颤音",
+   "character": "LFO 直接调制增益，音量按正弦或方波周期起伏。RATE 20 以下像老式管箱的缓慢呼吸，4–6Hz 是经典冲浪颤音，8Hz 以上进入机械感；DEPTH 决定从轻微律动到全断音。波形偏方波时切得更硬，偏三角时更柔和。",
+   "bestFor": "冲浪摇滚与 60 年代清音，Crimson and Clover 式律动",
+   "tips": "放在延时与混响之前更干净；用 CTRL 踩钉控 RATE 可做加速收尾，DEPTH 100% 时注意与音量踏板冲突。",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "WAVE",
+    "MIX"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1B9nt6aEVX/",
+    "https://www.bilibili.com/video/BV1Nt4y1Y7q4/"
+   ]
+  },
+  {
+   "name": "STUTTER",
+   "origin": "MOOER 自研算法（对应 Coppersound Telegraph 类断音切片与门控切片效果）",
+   "tagline": "周期切分的断音节奏",
+   "character": "用门控或短采样循环把信号切成等长片段，形成打碟式“咔哒”断音。RATE 决定每秒切片数，与 60–120BPM 的八分、十六分对齐最实用；DEPTH 或占空比控制通断比例，长通短断接近 Tremolo，短通长断像机枪。数字门控没有爆音，但切点没对齐会显得凌乱。",
+   "bestFor": "电子、djent 与氛围段落里的节奏切片与渐变过门",
+   "tips": "接在失真后最明显；RATE 与鼓机 BPM 同步，或用 CTRL 做瞬间切片，长音铺底时慎开。",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "DUTY",
+    "MIX"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1ix4y137dw/",
+    "https://www.bilibili.com/video/BV1Nt4y1Y7q4/"
+   ]
+  },
+  {
+   "name": "VIBRATO",
+   "origin": "MOOER 自研算法（对应 Boss VB-2 与 Magnatone 管箱音高颤音）",
+   "tagline": "纯音高起伏的颤音",
+   "character": "调制短延时时间而非音量，因此只有音高在周期摆动，没有音量起伏，听感像手动摇把。RATE 5Hz 附近最像人声颤音，1–2Hz 是缓慢走音感；DEPTH 小时是细微摇晃，大时能听出接近半音的偏离。全湿时定位会略飘，适合独奏尾音。",
+   "bestFor": "复古摇滚清音与蓝调尾音，Magnatone 音箱的味道",
+   "tips": "放在失真前更像摇把，放在延时后更飘；DEPTH 建议 30% 起步，太高会让人觉得琴没调准。",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "MIX"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1ix4y137dw/"
+   ]
+  },
+  {
+   "name": "POLY PITCH",
+   "origin": "MOOER 自研算法（对应 DigiTech Whammy 与 Boss PS-6 复音移调）",
+   "tagline": "复音移调加表情踏板",
+   "character": "数字复音算法对整块和弦实时重采样，输出保留和弦结构，可移调 ±12 或加减八度。SHIFT 决定音程，MIX 压到 50% 以下更像和声而非替代；接表情踏板后可做 Whammy 式实时俯冲。大跨度快速扫弦时会有轻微颗粒感与几毫秒延迟。",
+   "bestFor": "整和弦移调与和声，Whammy 式 solo 与现场降调",
+   "tips": "放链首、失真前最准；EXP 分配 SHIFT 做俯冲，降调时把 MIX 拉满，和声用法保持 30–50%。",
+   "knobs": [
+    "SHIFT",
+    "MIX",
+    "TONE",
+    "MODE"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1hkWR6iENw/",
+    "https://www.premierguitar.com/videos/namm/digitech-whammy-5-demo",
+    "https://www.bilibili.com/video/BV1oY411G7yr/"
+   ]
+  },
+  {
+   "name": "DETUNE",
+   "origin": "MOOER 自研算法（对应 Eventide MicroPitch 类微失谐加厚）",
+   "tagline": "微失谐的双轨加厚",
+   "character": "把原音左右各偏移几音分（约 ±5–15 cents），不做整音程移调，靠微小拍频把单轨变成“双轨”。DEPTH 控制失谐量与两轨分离度，MIX 50% 时最宽；超过 30 cents 会明显走音。是叠录吉他和清音铺底的隐形厚度工具，几乎听不出效果本身。",
+   "bestFor": "双轨叠录感的清音铺底与 80 年代宽合唱墙",
+   "tips": "放在压缩之后、延时之前；立体声输出时左右分离更宽，单声道下 DEPTH 别过 20%。",
+   "knobs": [
+    "DEPTH",
+    "RATE",
+    "MIX",
+    "WIDTH"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1ix4y137dw/",
+    "https://list.youku.com/albumlist/show/id_51885905.html"
+   ]
+  },
+  {
+   "name": "ROTARY",
+   "origin": "MOOER 自研算法（对应 Leslie 122 与 Boss RT-2 回旋喇叭模拟）",
+   "tagline": "回旋喇叭的旋转声场",
+   "character": "模拟高低两个转子的 Doppler 与振幅调制：低频转子慢（约 0.8Hz）、高频转子快（约 6Hz），交叉淡化产生空间旋转。SLOW/FAST 切换是灵魂，慢速像 Leslie 合唱，快速进入风琴涡流。DEPTH 大时声像摆动明显，单声道会损失一半效果。",
+   "bestFor": "风琴摇滚与蓝调过载，Beatles、Clapton 式 Leslie",
+   "tips": "放失真后才有喇叭感；立体声输出必开，用 CTRL 切 SLOW/FAST 做段落对比最像真 Leslie。",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "SLOW/FAST",
+    "MIX"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV11ignzyERm/",
+    "https://www.bilibili.com/video/BV1VugAzgEcH/",
+    "https://www.premierguitar.com/videos/first-look/the-boss-rt-2-rotary-ensemble-demo"
+   ]
+  },
+  {
+   "name": "ANA-CHORUS",
+   "origin": "MOOER 自研算法（对应 Boss CE-2 与 EHX Small Clone 类 BBD 合唱）",
+   "tagline": "BBD 模拟味的温暖合唱",
+   "character": "单路 BBD 短延时由三角波调制，只做一次和声复制，音色温润不夸张。RATE 慢是 CE-2 的经典清音晃动，DEPTH 小像轻微 doubling，大则接近 Small Clone 的水波；MIX 保持 40–60% 最自然，过高会让清音发虚、低频变薄。",
+   "bestFor": "80 年代清音与抒情分解，CE-2 经典 shimmer 质感",
+   "tips": "放延时之前、失真之后最经典；与 DETUNE 二选一即可，两个同开低频会糊。",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "MIX",
+    "TONE"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1fm411f7oh/"
+   ]
+  },
+  {
+   "name": "TRI-CHORUS",
+   "origin": "MOOER 自研算法（对应 TC Electronic SCF 与 Eventide TriceraChorus 三相合唱）",
+   "tagline": "三路相位错开宽合唱",
+   "character": "三路延时用相位错开 120° 的 LFO 分别调制，形成比单路更宽更密的合唱墙，左右声像铺开。RATE 慢速是 80 年代抒情清音的招牌，DEPTH 大时像多把吉他齐奏；三路叠加会抬高整体音量并让低频略浑，建议配高通。",
+   "bestFor": "80 年代抒情金属清音与宽立体声分解和弦",
+   "tips": "立体声输出效果翻倍；放延时前，MIX 60% 左右，低频浑时先加一点 HIGH PASS。",
+   "knobs": [
+    "RATE",
+    "DEPTH",
+    "MIX",
+    "WIDTH"
+   ],
+   "videos": [
+    "https://effector-life.com/tricerachorus/",
+    "https://www.bilibili.com/video/BV1fm411f7oh/"
+   ]
+  },
+  {
+   "name": "RING MOD",
+   "origin": "MOOER 自研算法（对应 EHX Ring Thing 与 Moog 类环形调制）",
+   "tagline": "金属铃音环形调制",
+   "character": "输入信号与内部载波相乘，输出和频与差频，产生铃铛般非谐波的金属音。FREQ 决定载波：几十 Hz 是震动的嗡鸣，几百 Hz 是铃声，1kHz 以上变成尖锐变频噪声。MIX 50% 时保留原始音高轮廓最可用，全湿时几乎听不出原音。",
+   "bestFor": "实验摇滚与科幻音效，Muse、Radiohead 式段落",
+   "tips": "放在失真前做和声、放在延时后做音效；用 EXP 控 FREQ 可做扫频，MIX 从 30% 慢推更音乐化。",
+   "knobs": [
+    "FREQ",
+    "DEPTH",
+    "RATE",
+    "MIX"
+   ],
+   "videos": [
+    "https://www.ehx.com/topic/ring-thing-video/",
+    "https://www.bilibili.com/video/BV1ix4y137dw/"
+   ]
+  },
+  {
+   "name": "Q-FILTER",
+   "origin": "MOOER 自研算法（对应 EHX Q-Tron 与 Mu-Tron III 包络滤波）",
+   "tagline": "跟手劲走的调制滤波",
+   "character": "带共振峰的低通滤波，中心频率随输入包络或 LFO 移动，形成“哇”与“啊”的元音感。Q/RES 越高峰越尖，越接近 Mu-Tron 的唱腔；SENS 决定起振力度，轻拨可能不打开。包络模式比 LFO 模式更音乐化，配合断奏放克最像经典哇音。",
+   "bestFor": "放克节奏与贝斯 wah，P-Funk 式律动与断奏",
+   "tips": "放链首、压缩之前最灵敏；SENS 按琴的输出调，单线圈要加大，LFO 模式适合铺底扫频。",
+   "knobs": [
+    "SENS",
+    "Q",
+    "RATE",
+    "MIX"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV19J41167RH/",
+    "https://www.bilibili.com/video/av52870004/",
+    "https://www.ehx.com/topic/q-tron-plus-violin/"
+   ]
+  },
+  {
+   "name": "HIGH PASS",
+   "origin": "MOOER 自研算法（对应 Moogerfooger MF-101 高通调制滤波类电路）",
+   "tagline": "切低频的明亮调制滤波",
+   "character": "只让高频通过并对其调制，低频被削掉，声音变薄变亮，像电话或老收音机。CUTOFF 抬到 1kHz 以上只剩“嘶嘶”空气感，LFO 扫动时高频像风一样开合。与失真前后搭配可做 Lo-fi 无线电独奏，单独用在清音上会显得单薄。",
+   "bestFor": "Lo-fi 无线电独奏与前奏音效，盯鞋的撕裂高频",
+   "tips": "放在失真之后做“破喇叭”最像；CUTOFF 别超过 2kHz，配混响尾巴能补回空间。",
+   "knobs": [
+    "CUTOFF",
+    "RES",
+    "RATE",
+    "MIX"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/av52870004/",
+    "https://www.bilibili.com/video/BV121W3z9Eos/"
+   ]
+  },
+  {
+   "name": "LOW PASS",
+   "origin": "MOOER 自研算法（对应 Mu-Tron 与 Moog 阶梯低通调制滤波）",
+   "tagline": "切高频的闷厚调制滤波",
+   "character": "高频被滚降，只留中低频的厚实部分，截止频率被 LFO 或包络推动，形成“闷—开”的呼吸。CUTOFF 低时像隔墙听箱体，RES 高时在截止点出现哨音共鸣；与法兹搭配是经典迷幻摇滚配置。全湿时适合做前奏铺底与段落过渡。",
+   "bestFor": "迷幻摇滚与法兹搭配的闷厚呼吸，前奏铺底",
+   "tips": "放在法兹之后是经典迷幻配置；RES 高时降 MIX 防哨音，用 EXP 控 CUTOFF 做手扫。",
+   "knobs": [
+    "CUTOFF",
+    "RES",
+    "RATE",
+    "MIX"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/av52870004/",
+    "https://www.bilibili.com/video/BV121W3z9Eos/"
+   ]
+  },
+  {
+   "name": "SLOW GEAR",
+   "origin": "MOOER 自研算法（对应 Boss SG-1 Slow Gear 与 MOOER Slow Engine）",
+   "tagline": "抹掉音头的慢起音",
+   "character": "用包络跟随的门限放大器把每个音的起音斜坡化，拨弦瞬间没有音头，音量在几十到几百毫秒内淡入，像小提琴运弓或踏板钢弦乐。SENS 决定触发门槛，ATTACK 决定淡入长度；连奏不会重新触发，断奏才重新起音。适合无头音的铺底与和声。",
+   "bestFor": "氛围与后摇的弦乐铺底，无头音的 Pad 和声",
+   "tips": "必须放在链首、失真之前；SENS 调到轻拨刚好触发，ATTACK 太长会吃掉节奏。",
+   "knobs": [
+    "SENS",
+    "ATTACK",
+    "MIX"
+   ],
+   "videos": [
+    "https://toneseek.net/pedals/mooer-slow-engine/",
+    "https://cn.mooeraudio.com/product/Slow-Engine--99.html"
+   ]
+  },
+  {
+   "name": "LOFI",
+   "origin": "MOOER 自研算法（对应 Mooer Lofi Machine 与 ZVEX Lo-Fi Junky 降采样）",
+   "tagline": "降采样与降位深破碎",
+   "character": "降低采样率与位深，加上可选低通与抖动，把吉他变成 8-bit 游戏机或老录音机的质感。BITS 越低颗粒越粗，SAMPLE RATE 降下来会带混叠的金属味；加一点 WOW 抖动会有磁带跑调的怀旧感。放失真前更脏，放后面更像后期处理。",
+   "bestFor": "Lo-fi hiphop、电子与 8-bit 音色，复古磁带质感",
+   "tips": "放在失真前做脏、放延时后做“老唱片”；BITS 8 以下配清音最有游戏机味。",
+   "knobs": [
+    "BITS",
+    "SAMPLE RATE",
+    "TONE",
+    "MIX"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1PhhyzfE3W/",
+    "https://www.bilibili.com/video/BV1ix4y137dw/"
+   ]
+  },
+  {
+   "name": "MONO PITCH",
+   "origin": "MOOER 自研算法（对应 Boss PS-6 与 DigiTech Drop 单音移调）",
+   "tagline": "单弦移调更稳更准",
+   "character": "单音基频跟踪算法，只对单弦单音移调，延迟低、音准稳，不像复音算法在和弦上发糊。SHIFT 可做 ±12 或降八度当贝斯线，表情踏板能实时滑音；但双音与和弦会跟踪失败产生跳音。适合单音 riff 与 solo 的八度叠加。",
+   "bestFor": "单音 riff 的八度叠加与降调，djent 与金属节奏",
+   "tips": "放链首最准，降八度做贝斯线时 MIX 100%；避免和弦与双音，EXP 控 SHIFT 做滑音。",
+   "knobs": [
+    "SHIFT",
+    "MIX",
+    "TONE",
+    "MODE"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1ix4y137dw/",
+    "https://www.bilibili.com/video/av35039855/"
+   ]
+  }
+ ]
+}

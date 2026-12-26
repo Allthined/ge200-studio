@@ -1,0 +1,332 @@
+{
+  "module": "FX/COMP+NS+EQ",
+  "items": [
+    {
+      "name": "CRY WAH",
+      "origin": "Dunlop Cry Baby GCB95",
+      "tagline": "哇音界最通用的标准音",
+      "character": "纯模拟电感式哇音，靠 Fasel 电感做 LC 谐振，踏板扫过时一段中高频被窄带抬起、低频略削，音色明亮带鼻音、冲击感强。Q 值固定不可调，扫频约从 450Hz 到 2kHz 以上。只有一个脚踏开关，没有旋钮，全凭脚下行程控制，做大幅“哇—哇”切分时颗粒直白、个性最强。",
+      "bestFor": "摇滚、放克、蓝调里需要经典 Cry Baby 音色的乐手",
+      "tips": "放效果链最前，接失真之前哇音更干净；用 GE200 表情踏板控 Position，扫频练到跟节拍同步，踩到底留一点高频防发闷。",
+      "knobs": [],
+      "videos": [
+        {
+          "title": "Dunlop GCB95 Crybaby Wah Pedal Review by Sweetwater",
+          "url": "https://www.youtube.com/watch?v=vKzXJt0dY34"
+        },
+        {
+          "title": "Dunlop CryBaby GCB-95 Wah Pedal Review, Tutorial + Demo",
+          "url": "https://www.youtube.com/watch?v=xXwY7AcfdV4"
+        },
+        {
+          "title": "Dunlop Cry Baby GCB-95 | Reverb Demo Video",
+          "url": "https://www.youtube.com/watch?v=Wgz8OOwrsuA"
+        }
+      ]
+    },
+    {
+      "name": "535 WAH",
+      "origin": "Dunlop Cry Baby 535Q Multi-Wah",
+      "tagline": "六档扫频可调 Q 的哇音",
+      "character": "在 Cry Baby 电感电路上加了六档 RANGE 选择器、可变 Q 和 BOOST 增益。低 Q 时扫频宽而柔，高 Q 时尖峰突出、鼻音重、放克味浓；BOOST 能在哇音响的同时推高电平做独奏。比 GCB95 适应面宽得多，但也更容易把 Q 和增益调过头，变成刺耳的“鸭叫”。",
+      "bestFor": "要在同一块哇音上兼顾放克、独奏与低音域的吉他手",
+      "tips": "RANGE 放中低档配合失真做节奏，Q 取 12 点偏左更自然；表情踏板行程设满，用踩到底的 BOOST 做乐句收尾。",
+      "knobs": [
+        "VOLUME",
+        "Q",
+        "BOOST",
+        "RANGE"
+      ],
+      "videos": [
+        {
+          "title": "Everything You Need to Know about the Dunlop Cry Baby 535Q Multi Wah",
+          "url": "https://www.youtube.com/watch?v=KaubhWqp8iM"
+        },
+        {
+          "title": "Dunlop 535Q Cry Baby Demo and Review",
+          "url": "https://www.youtube.com/watch?v=bGFYSYIUMBQ"
+        },
+        {
+          "title": "Dunlop 535Q Cry Baby: The Most Versatile Wah Pedal?",
+          "url": "https://www.youtube.com/watch?v=Lq4knEBt3X0"
+        }
+      ]
+    },
+    {
+      "name": "AUTO WAH",
+      "origin": "MOOER @Wah Digital Auto Wah",
+      "tagline": "一块顶四块的数字自动哇音",
+      "character": "数字多模式滤波：LP、BP、HP、SP、TALK 五种滤波形态，AUTO 模式按 SPEED 周期自动扫，TOUCH 模式随拨弦力度开合。RANGE 决定中心频点高低，MODE 同时改变混合比与起音。听感现代、边缘略硬，颗粒整齐划一，适合铺节奏而不抢旋律，TALK 档还能做出廉价说话盒的味道。",
+      "bestFor": "放克、迪斯科、Neo-soul 里需要稳定自动哇音的节奏吉他",
+      "tips": "放压缩之后、失真之前触发更均匀；AUTO 档用 SPEED 跟 BPM，TOUCH 档把 RANGE 压低一档避免高频啸叫。",
+      "knobs": [
+        "MODE",
+        "RANGE",
+        "SPEED/GAIN"
+      ],
+      "videos": [
+        {
+          "title": "Mooer @Wah Digital Auto Wah (official)",
+          "url": "https://www.youtube.com/watch?v=CH1BFZPjdoY"
+        },
+        {
+          "title": "Mooer @Wah - Review (Musiker TV)",
+          "url": "https://www.youtube.com/watch?v=yjBMbQ8whPE"
+        },
+        {
+          "title": "Mooer @wah Demo - IPNaea",
+          "url": "https://www.youtube.com/watch?v=zDj4y1CJJ2Y"
+        }
+      ]
+    },
+    {
+      "name": "TALK WAH AH",
+      "origin": "MOOER RedKid Talk Wah",
+      "tagline": "踩出人声“啊”的说话哇音",
+      "character": "RedKid 不是普通哇音，而是用两组共振峰滤波器模拟人声元音，踏板压力改变的是元音过渡而非简单带通。AH 开口大、喉音厚，像对着麦克风唱“啊”，中频共鸣峰明显。纯直通、压力感应开关，底噪低；但必须脚踩住才保持音色，松脚即旁通，手感更像表情控制而非开关。",
+      "bestFor": "做说话盒式独奏、前奏点缀与电子嘻哈风味乐句",
+      "tips": "接失真之后、延迟混响之前更有人声感；用 GE200 表情踏板控元音位置，短句点踩比长踩自然。",
+      "knobs": [],
+      "videos": [
+        {
+          "title": "MOOER REDKID Talk Wah (official)",
+          "url": "https://www.youtube.com/watch?v=C3sMI4nx0ww"
+        },
+        {
+          "title": "MOOER RED KID TALKING WAH PEDAL DEMONSTRATION",
+          "url": "https://www.youtube.com/watch?v=fvO0a8inTmo"
+        }
+      ]
+    },
+    {
+      "name": "TALK WAH OH",
+      "origin": "MOOER RedKid Talk Wah",
+      "tagline": "圆润“哦”音的人声哇音",
+      "character": "同一 RedKid 平台的第二组元音：OH 的共振峰靠下、更圆，嘴唇收拢感强，比 AH 暗一档、尾音更“呜”。滤波 Q 比普通哇音高，扫过时元音形状变化明显，长音滑音特别像人声。同样是压力踏板式，脚离开立即旁通，两种音色靠上电时切换。",
+      "bestFor": "氛围、后摇与电子流行里需要人声化铺底的乐手",
+      "tips": "配长延迟或板式混响做铺底，输出别推太高；叠八度或和声时先降增益，免得共振峰被放大刺耳。",
+      "knobs": [],
+      "videos": [
+        {
+          "title": "[世界最小のワウ?] MOOER REDKID Review",
+          "url": "https://www.youtube.com/watch?v=r77gMjx16Gw"
+        },
+        {
+          "title": "Test Wah MOOER REDKID TALKING PEDAL",
+          "url": "https://www.youtube.com/watch?v=6vTCa4vv2Gk"
+        }
+      ]
+    },
+    {
+      "name": "TOUCH WAH",
+      "origin": "MOOER Envelope Analog Auto Wah",
+      "tagline": "力度驱动的模拟包络哇音",
+      "character": "100% 模拟包络滤波，没有 LFO，靠拨弦瞬态打开滤波器、再按 DECAY 回落。SENSITIVITY 决定触发难易，Q 决定峰窄峰宽，TONE 整体搬移频段。响应快、带弹性：轻拨几乎不打开，重拨“哇”得很夸张。SENSITIVITY 归零时 TONE 变成固定频点静态滤波，可当半个 EQ 用。",
+      "bestFor": "放克扫弦、贝斯 slap 与需要力度表情的演奏",
+      "tips": "放失真前动态最灵敏；单线圈比双线圈好触发，先把 SENSITIVITY 调到刚好不误触，再用 DECAY 控制哇音尾巴。",
+      "knobs": [
+        "SENSITIVITY",
+        "Q",
+        "DECAY",
+        "TONE"
+      ],
+      "videos": [
+        {
+          "title": "Mooer Envelope // Analogue Auto Wah Pedal — DEMO",
+          "url": "https://www.youtube.com/watch?v=_qKFBeDZCwI"
+        },
+        {
+          "title": "Mooer Envelope - Bass Demo",
+          "url": "https://www.youtube.com/watch?v=oz-1K6SryY0"
+        },
+        {
+          "title": "MOOER Envelope Filter Dynamic Auto Wah Featuring Fabio Moreira",
+          "url": "https://www.youtube.com/watch?v=88o13DJ8zno"
+        }
+      ]
+    },
+    {
+      "name": "YELLOW COMP",
+      "origin": "MOOER Yellow Comp",
+      "tagline": "光电式温和压缩，几乎无染色",
+      "character": "光耦压缩加分立场效应管线路，起音软、释放自然，几乎不改原始瞬态，属于“听得出手感、听不出压缩”的类型。COMP 从轻微润色到乡村式紧实颗粒；EQ 是倾斜式，左旋加厚低频、右旋提亮高频。压缩量大时也不明显吃高频，推 VOLUME 可兼作清音推子。",
+      "bestFor": "清音、分解和弦、乡村与放克里要延音又不想丢动态",
+      "tips": "放效果链最前、紧接吉他；压缩量 10–11 点做常开的底色，再推 VOLUME 当清音推子用。",
+      "knobs": [
+        "VOLUME",
+        "EQ",
+        "COMP"
+      ],
+      "videos": [
+        {
+          "title": "Mooer - Yellow Comp - IN DEPTH Demo",
+          "url": "https://www.youtube.com/watch?v=3RfhLJoWYFg"
+        },
+        {
+          "title": "Mooer Yellow Comp | Reverb Demo Video",
+          "url": "https://www.youtube.com/watch?v=F9ZUNNHrQPo"
+        },
+        {
+          "title": "Great or Garbage? | MOOER Yellow Comp",
+          "url": "https://www.youtube.com/watch?v=3Qt5nmOwB9g"
+        }
+      ]
+    },
+    {
+      "name": "BLUE COMP",
+      "origin": "MOOER Blue Comp",
+      "tagline": "紧实颗粒的模拟压缩",
+      "character": "模拟光电压缩，路线接近 Boss CS 系列，带 Normal／Treble 两模式与 ATTACK 控制：Normal 底噪低、延音长，Treble 强调高频延音，专治分解和弦被埋。相比 Yellow Comp 更“抓紧”，起音更有棱角，压缩感一听就知，能把失真连复段压成一排整齐的颗粒。",
+      "bestFor": "需要颗粒整齐的放克扫弦、乡村 Tele 与失真节奏",
+      "tips": "放失真前收紧低频、放失真后压平峰值都行；做金属节奏时 ATTACK 稍快、压缩中等，别把拨片冲击全吃掉。",
+      "knobs": [
+        "COMP",
+        "ATTACK",
+        "LEVEL"
+      ],
+      "videos": [
+        {
+          "title": "Mooer Blue Comp Compressor Micro Pedal (official)",
+          "url": "https://www.youtube.com/watch?v=dnFUOttStoI"
+        },
+        {
+          "title": "Mooer Blue Comp",
+          "url": "https://www.youtube.com/watch?v=x8AAJDnrCPQ"
+        }
+      ]
+    },
+    {
+      "name": "NOISE KILLER",
+      "origin": "MOOER Noise Killer",
+      "tagline": "失真后的硬/软双模降噪",
+      "character": "模拟噪声门，THRESHOLD 定起控电平，DECAY 决定门关断快慢，另有 Hard／Soft 两种动作模式：Hard 断得干脆、Soft 收得平滑。放高增益之后能把嘶声一刀切掉，代价是尾音被截、轻奏可能被吞。门限只需略高于底噪，DECAY 太短会听到“咔”的断口。",
+      "bestFor": "高增益失真、长串单块链里需要干净静音的乐手",
+      "tips": "必须放失真或前级之后；先把 THRESHOLD 开到刚好静音再回退一点，DECAY 留一成到两成保住尾音。",
+      "knobs": [
+        "THRESHOLD",
+        "DECAY"
+      ],
+      "videos": [
+        {
+          "title": "The MOOER Noise Killer Pedal Demo and Review",
+          "url": "https://www.youtube.com/watch?v=TMW4DLeRP-g"
+        },
+        {
+          "title": "Northwest Guitars: Mooer Noise Killer",
+          "url": "https://www.youtube.com/watch?v=xAP3M71Dx_Y"
+        }
+      ]
+    },
+    {
+      "name": "INTEL REDUCER",
+      "origin": "MOOER Intelligent Noise Reduction",
+      "tagline": "会看信号的智能降噪",
+      "character": "GE200 机内的智能降噪算法，不是固定门限的硬门，而是持续分析输入的频谱与包络，区分底噪和正在衰减的乐句，让音尾自然收拢而不是被切断。它的强项在失真之前：先把吉他本身与线材的底噪压掉，再交给失真放大干净信号，切尾与误判比传统门小得多。",
+      "bestFor": "单线圈、高增益前级之前，想要安静又不切尾音",
+      "tips": "放效果链最前端、失真之前；门限只开到压得住底噪，别追求绝对静音，否则弱拨会被当成噪声吃掉。",
+      "knobs": [
+        "THRESHOLD"
+      ],
+      "videos": []
+    },
+    {
+      "name": "NOISE GATE",
+      "origin": "MOOER Digital Noise Gate",
+      "tagline": "手动门限的数字噪音门",
+      "character": "数字硬门：超过阈值立即开、低于阈值按设定时间关，动作干脆、没有模拟门的拖尾，也不做频谱判断，所以设置直白可预测。适合失真之后做“一停就死静”的效果；代价是门限以上的杂音（例如手离弦的余噪）会一起放行，尾音短促、略带机械感。",
+      "bestFor": "停手就要绝对安静的金属节奏与舞台演出",
+      "tips": "接在失真之后；阈值调到比反馈啸叫略高，起音别设太慢，否则重击的第一下会被削掉。",
+      "knobs": [
+        "THRESHOLD",
+        "DECAY"
+      ],
+      "videos": []
+    },
+    {
+      "name": "MOOER G",
+      "origin": "MOOER Graphic G",
+      "tagline": "5 段图示均衡，塑形主力",
+      "character": "复刻自家 Graphic G 迷你图示均衡：100Hz、250Hz、630Hz、1.6kHz、4kHz 五段，原块每段 ±18dB，GE200 内收在 ±12dB。段落固定、Q 偏宽，属整体造型：250–630Hz 管琴体厚薄，1.6kHz 管穿透力，4kHz 调毛刺，带总 LEVEL 可推音量。",
+      "bestFor": "演出中快速修整体平衡、给不同琴做统一音色",
+      "tips": "放失真后、空间效果前做整体修形；先只动 250Hz 与 1.6kHz，4kHz 每次不超过 2dB，免得现场刺耳。",
+      "knobs": [
+        "100HZ",
+        "250HZ",
+        "630HZ",
+        "1.6KHZ",
+        "4KHZ",
+        "LEVEL"
+      ],
+      "videos": [
+        {
+          "title": "Mooer Graphic G 5-Band Guitar Equalizer Micro Pedal (official)",
+          "url": "https://www.youtube.com/watch?v=rsJXQ4doaxQ"
+        },
+        {
+          "title": "Micro Review - Mooer Graphic G Equalizer Pedal",
+          "url": "https://www.youtube.com/watch?v=8ZAemqxcMic"
+        }
+      ]
+    },
+    {
+      "name": "MOOER HM",
+      "origin": "MOOER Graphic B",
+      "tagline": "贝斯频段的 5 段图示均衡",
+      "character": "对应 Mooer Graphic B 贝斯图示均衡：62.5Hz、125Hz、500Hz、1kHz、4kHz 五段，重心明显低于吉他版。62.5／125Hz 管低频厚度与下潜，500Hz 是贝斯鼻音区，1kHz 决定指弹清晰度，4kHz 给拨片与 slap 的脆度。吉他上用它低频会变厚、听感靠后。",
+      "bestFor": "降低音吉他、七弦八弦与需要厚底的中低频修形",
+      "tips": "接失真后压 500Hz 可去“盒子味”，抬 62.5Hz 要节制；在吉他上当低频塑形专用，别拿它做主 EQ。",
+      "knobs": [
+        "62.5HZ",
+        "125HZ",
+        "500HZ",
+        "1KHZ",
+        "4KHZ",
+        "LEVEL"
+      ],
+      "videos": [
+        {
+          "title": "Mooer Graphic B 5-Band Bass Equalizer Micro Pedal (official)",
+          "url": "https://www.youtube.com/watch?v=w8pQZkUapok"
+        },
+        {
+          "title": "Mooer Audio Graphic B - Ant Hill Music",
+          "url": "https://www.youtube.com/watch?v=mlDQMy-NnO0"
+        }
+      ]
+    },
+    {
+      "name": "MOOER G-6",
+      "origin": "MOOER G-6 Graphic EQ",
+      "tagline": "6 段图示，频段更细的均衡",
+      "character": "GE200 机内的 6 段吉他图示均衡，比 MOOER G 多切一段，频段划分更细，做中频凹陷或双峰时更容易对准。每段 ±12dB，相邻段仍有交叠，仍是宽 Q 的图示式设计：做大形状（低频收紧、中频挖坑、加空气感）比做窄带修补更合适，连续大幅调整会互相牵制。",
+      "bestFor": "需要精细雕中频的金属节奏与清音塑形",
+      "tips": "放失真后修中频：先挖 400–800Hz 去浑浊，再小幅抬 2–3kHz 增清晰，总电平抬高别超 3dB 免得后级过载。",
+      "knobs": [
+        "100HZ",
+        "250HZ",
+        "500HZ",
+        "1KHZ",
+        "2KHZ",
+        "4KHZ"
+      ],
+      "videos": []
+    },
+    {
+      "name": "CUSTOM EQ",
+      "origin": "MOOER CUSTOM EQ",
+      "tagline": "三段参数均衡，指哪打哪",
+      "character": "3 段参数均衡，每段频点自定、增益 ±12dB，等于把图示均衡换成可移动的钟形曲线：Q 偏宽、增益受限，但能精确对准某个共振点，比如琴体 200Hz 的箱音、3kHz 的刺耳点。比固定段落灵活，也更考判断力，挖错位置会留下空洞、动态发虚。",
+      "bestFor": "有明确频点问题要修的音箱、IR 与录音场景",
+      "tips": "放链路末端做最后修形；先用增益扫频找到啸叫点，再回拉 2–3dB，只做减法通常比加法好听。",
+      "knobs": [
+        "LOW FREQ",
+        "LOW GAIN",
+        "MID FREQ",
+        "MID GAIN",
+        "HIGH FREQ",
+        "HIGH GAIN"
+      ],
+      "videos": []
+    }
+  ]
+}

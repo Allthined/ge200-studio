@@ -1,0 +1,169 @@
+{
+  "module": "DS/OD 11-20",
+  "items": [
+    {
+      "name": "OBSESSIVE DIST",
+      "origin": "Fulltone OCD Obsessive Compulsive Drive",
+      "tagline": "MOSFET 削波的音箱味",
+      "character": "以 MOSFET 作为削波元件的过载，配高输入阻抗与运放增益级，整体像把音箱前级推到临界。Drive 从轻推到饱满失真都在可用范围，HP/LP 拨档改变低频厚度与增益量。触感是它的招牌：拨弦力度直接决定失真度，收吉他音量能回到近乎清音。",
+      "bestFor": "经典摇滚、流行朋克、后摇；需要一块万能「音箱感」过载的乐手",
+      "tips": "放 AMP 前当推子：Gain 9~11 点、Volume 到 unity；配 J800 最像，LP 档低频多，412 箱体要收 Bass。",
+      "knobs": ["VOLUME", "DRIVE", "TONE", "HP/LP"],
+      "videos": [
+        {
+          "title": "Fulltone OCD V2 Overdrive Pedal Demo（Pro Guitar Studio）",
+          "url": "https://www.youtube.com/watch?v=9P2aqSAUmWk"
+        },
+        {
+          "title": "Fulltone OCD V1.7、V2 与 OCD GE 对比试听（That Pedal Show）",
+          "url": "https://www.youtube.com/watch?v=lYX8MJt4ulc"
+        }
+      ]
+    },
+    {
+      "name": "JIMMY OD",
+      "origin": "Paul Cochrane Timmy Overdrive",
+      "tagline": "透明到几乎听不出染色",
+      "character": "运放加二极管削波的透明过载，Bass 与 Treble 都是「只减不加」的被动衰减式音调，所以怎么拧都不会糊或刺。Gain 范围不大，胜在把音箱本身的性格放大：轻推给颗粒感，重推给绵密。动态极佳，拨弦力度与音量钮的变化全都写在音色里。",
+      "bestFor": "布鲁斯、乡村、独立摇滚；已有好音箱、只想加一层增益的乐手",
+      "tips": "当 booster 最合适，Gain 别过 12 点；先用 Treble 削数字味高频再补 Bass；配 AC30 类清音平台最见效。",
+      "knobs": ["VOLUME", "GAIN", "BASS", "TREBLE"],
+      "videos": [
+        {
+          "title": "【Tubes&Tone】21世纪透明过载鼻祖 - Paul C. Timmy（B 站）",
+          "url": "https://www.bilibili.com/video/BV1BX4y1V7XH/"
+        }
+      ]
+    },
+    {
+      "name": "FULL DRV",
+      "origin": "Fulltone Full-Drive2 MOSFET",
+      "tagline": "过载加独立 Boost",
+      "character": "Tube Screamer 路线的双踩钉设计：主通道是带中频推举的过载，另一颗踩钉是独立可调的 Clean Boost，可单用也可叠加把前级推爆。Vintage/Flat/MOSFET 拨档改变削波方式与频响，Comp-Cut 打开后压缩感消失、动态更松。中频饱满，solo 时非常出得来。",
+      "bestFor": "布鲁斯摇滚、经典摇滚主音；想用一块踩钉直接抬音量的现场乐手",
+      "tips": "Boost 侧设 +3~6dB 做 solo 提升；主通道 Gain 压到 10 点内配 J800 最像；Comp-Cut 打开后低频变多。",
+      "knobs": ["VOLUME", "OVERDRIVE", "TONE", "BOOST"],
+      "videos": [
+        {
+          "title": "Fulltone Full Drive 2 v2 实机试听（Regent Sounds）",
+          "url": "https://www.youtube.com/watch?v=51PP1-j5n0o"
+        },
+        {
+          "title": "Full-Drive 2 V2 官方演示（Michael Fuller / Fulltone）",
+          "url": "https://www.youtube.com/watch?v=UzIv4aRMJX8"
+        }
+      ]
+    },
+    {
+      "name": "SHRED",
+      "origin": "Marshall Shredmaster",
+      "tagline": "英式高增益，中频可扫",
+      "character": "Marshall 九十年代「Master」系列的高增益型号，运放加二极管硬削波，Gain 要到后半段才真正进入失真区。最大特色是 Contour 旋钮，能在中频塌陷与中频凸起之间横扫，一个旋钮就从老派摇滚切到现代金属。低频厚、颗粒粗，压缩感明显，触感偏硬朗。",
+      "bestFor": "英式摇滚、垃圾摇滚、九十年代另类；Radiohead 式音墙制造者",
+      "tips": "Contour 别拧到底，10~11 点配 UK 箱头最像；Gain 过 2 点会糊，前面加 TIGHT 或 EQ 收低频。",
+      "knobs": ["VOLUME", "GAIN", "BASS", "CONTOUR", "TREBLE"],
+      "videos": [
+        {
+          "title": "Marshall Shredmaster 与其复刻、Oxford Drive 音色对比测评（Joe Edelmann，B 站）",
+          "url": "https://www.bilibili.com/video/BV19N4y1p7uy/"
+        }
+      ]
+    },
+    {
+      "name": "BeeBee PRE",
+      "origin": "Xotic BB Preamp",
+      "tagline": "两级主动 EQ 的暖过载",
+      "character": "运放架构的「前级式」过载，Gain 从几乎纯净的推子一路到饱和失真，靠多级增益与柔软削波衔接。Bass、Treble 是主动式提升/衰减，能大幅改形状而不至于变刺。音色偏厚、带轻微压缩的黏性，中频略前，很适合把清音通道推成过载通道。",
+      "bestFor": "流行、fusion、教会乐手；清音平台想要一块万能过载的人",
+      "tips": "18V 供电更通透；放 AMP 前当推子，Gain 9 点、Volume 到 unity；Bass 别超 1 点，配高增益箱头会浑。",
+      "knobs": ["VOLUME", "GAIN", "BASS", "TREBLE"],
+      "videos": [
+        {
+          "title": "Xotic BB Preamp V1.5 过载/助推演示（ChrisPedalDemos）",
+          "url": "https://www.youtube.com/watch?v=pfQMy9xHYKE"
+        },
+        {
+          "title": "BB Preamp v1.5 配 Vox AC15 试听（TL Toneworks）",
+          "url": "https://www.youtube.com/watch?v=p0vIRhM_xo4"
+        }
+      ]
+    },
+    {
+      "name": "BeeBee +",
+      "origin": "Xotic BB Plus",
+      "tagline": "两块 BB 装一箱，可切可串",
+      "character": "把两套独立的 BB Preamp 电路塞进一个外壳：A、B 通道各有 Volume、Gain、Bass、Treble，可单独踩出，也能让 A 串进 B 做两级堆叠。单通道是厚实温暖的过载，串起来接近高增益失真的密度，同时保留主动 EQ 的塑形余地。动态介于压缩与开放之间。",
+      "bestFor": "现场需要一块顶两块、从节奏到主音全覆盖的乐手",
+      "tips": "A 通道做节奏、B 通道加 Gain 当主音；串接时压低 A 的 Volume，避免二次过载糊成一团。",
+      "knobs": ["VOLUME", "GAIN", "BASS", "TREBLE"],
+      "videos": []
+    },
+    {
+      "name": "RIET",
+      "origin": "Suhr Riot Distortion",
+      "tagline": "小体积高增益，箱体感强",
+      "character": "为清音平台设计的高增益失真，内部多级运放增益加削波，声音像箱头已经被推到饱和。Tone 只做高频收放，核心在 Voicing 三段拨档：不同档改中频结构与增益量，从饱满摇滚节奏到紧凑主音。压缩感强但不糊，低音弦有力度，触感偏整齐。",
+      "bestFor": "硬摇滚、现代金属节奏与主音；清音 combo 想直接变高增益的人",
+      "tips": "只进清音通道或 IR 前，别叠在已有失真上；Voicing 中档最通用；Tone 过 1 点会刺。",
+      "knobs": ["DIST", "LEVEL", "TONE", "VOICING"],
+      "videos": [
+        {
+          "title": "Suhr Riot Distortion! Amp-like distortion as it should be（Sasha Ivantic）",
+          "url": "https://www.youtube.com/watch?v=2TnTj1kvnyo"
+        },
+        {
+          "title": "Suhr Riot - INSANE Amounts of Gain in a Tiny Pedal（John Nathan Cordy）",
+          "url": "https://www.youtube.com/watch?v=BcPB4LUXp4A"
+        },
+        {
+          "title": "Guthrie Govan 试 Suhr Riot Distortion（The Music Zoo）",
+          "url": "https://www.youtube.com/watch?v=a7BmTPlTqjM"
+        }
+      ]
+    },
+    {
+      "name": "TIGHT DS",
+      "origin": "Amptweaker TightRock",
+      "tagline": "带 Tight 低切的高增益",
+      "character": "Amptweaker 的摇滚型高增益失真，Gain 结构偏「紧」：前置的 Tight 把进入削波级的低频切掉，让低音弦快速、颗粒清晰不糊。三段 EQ 与 Fat/Tight 拨档进一步改低频量与松紧，另带可调噪声门。音色现代干净，压缩感强，适合密集节奏。",
+      "bestFor": "现代摇滚、金属节奏、djent 前身；要紧凑低频的录音与现场",
+      "tips": "Tight 开大配降弦吉他最见效；Gain 别拧满，用前级 EQ 补；噪声门先关小，否则尾音被切断。",
+      "knobs": ["GAIN", "TONE", "VOLUME", "TIGHT"],
+      "videos": [
+        {
+          "title": "Amptweaker Tight Rock 评测（Guitar Player Magazine）",
+          "url": "https://www.youtube.com/watch?v=yjtPn58h1no"
+        },
+        {
+          "title": "Amptweaker Tight Rock Jr（Mike Hermans）",
+          "url": "https://www.youtube.com/watch?v=BMKxbufNHXU"
+        }
+      ]
+    },
+    {
+      "name": "FULL DS",
+      "origin": "Fulltone GT-500",
+      "tagline": "纯 FET 两级失真加助推",
+      "character": "整块不用运放、不用削波二极管，全靠 9 颗 FET 与 2 颗 MOSFET 逐级放大到失真，动态与音箱感很强。失真侧带电感式中频（内部真有一颗 wah 电感）加 Bass/Treble，能大幅改中频形状；助推侧是独立过载通道。中间 Series 拨档可切换两者先后。",
+      "bestFor": "经典摇滚、硬摇滚；喜欢把两块单块串起来折腾的乐手",
+      "tips": "先决定 Series 方向：Boost 在前更脏、在后更响；收吉他音量能明显变清音，练动态很好用。",
+      "knobs": ["VOLUME", "DISTORTION", "BASS", "MID", "TREBLE", "OVERDRIVE"],
+      "videos": []
+    },
+    {
+      "name": "GOLD CLON",
+      "origin": "Klon Centaur Professional Overdrive",
+      "tagline": "电荷泵升压的人马过载",
+      "character": "最著名的透明过载：内部电荷泵把 9V 抬到约 18V 提高 headroom，双联电位器在加 Gain 时同步混入更多清音，所以低频与拨弦手感始终保留；1N34A 锗二极管做软削波，中频在 800Hz 附近隆起，高频带一点玻璃质感。Gain 极小，靠把音箱推过临界点。",
+      "bestFor": "布鲁斯、摇滚、session 乐手；把它当 always-on 推子的人",
+      "tips": "Gain 几乎不开才是正确用法；放失真后做润色、放最前当 buffer；Treble 收一点压高频。",
+      "knobs": ["GAIN", "TREBLE", "OUTPUT"],
+      "videos": [
+        {
+          "title": "60 元做一台 Klon Centaur 人马过载：Klon 二极管之谜（B 站）",
+          "url": "https://www.bilibili.com/video/BV12SNq6wEZ8/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1128 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOOER GE200 · 全效果图鉴｜9 模块 152 效果逐条详解</title>
+<meta name="description" content="MOOER GE200 综合效果器 9 个模块、152 个效果类型的逐条详解：原始单块/音箱出处、音色性格、上手建议、测评视频索引，附面板、信号链与实战配方。">
+<meta name="theme-color" content="#07080b">
+<meta property="og:type" content="article">
+<meta property="og:title" content="MOOER GE200 · 全效果图鉴｜9 模块 152 效果逐条详解">
+<meta property="og:description" content="55 个箱头前级、26 个 IR 箱体、152 个效果类型的原型出处、音色性格与调法，附测评视频与六条实战配方。">
+<style>
+/* ============================================================
+   MOOER GE200 · 全效果图鉴
+   设计语言：舞台暗场 + 琥珀色信号灯 + 单块金属质感
+   ============================================================ */
+:root{
+  --bg:#07080b;
+  --bg-2:#0a0c11;
+  --surface:rgba(255,255,255,.035);
+  --surface-2:rgba(255,255,255,.055);
+  --line:rgba(255,255,255,.085);
+  --line-soft:rgba(255,255,255,.05);
+  --ink:#ecebe6;
+  --ink-2:#c9c7c0;
+  --dim:#9ea3ad;
+  --dim-2:#7f8590;
+  --amber:#ff7a1a;
+  --amber-2:#ffb45e;
+  --amber-dim:rgba(255,122,26,.14);
+  --mono:ui-monospace,"SFMono-Regular","JetBrains Mono","Cascadia Mono",Consolas,"Liberation Mono",monospace;
+  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --r-sm:8px; --r:14px; --r-lg:22px;
+  --shadow:0 22px 60px -22px rgba(0,0,0,.85);
+  --maxw:1240px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:16px;line-height:1.72;letter-spacing:.01em;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+body.lock{overflow:hidden}
+::selection{background:rgba(255,122,26,.32);color:#fff}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img,svg{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:4px}
+
+/* ---------- 背景层 ---------- */
+.bg-layer{position:fixed;inset:0;z-index:-2;pointer-events:none;background:
+  radial-gradient(900px 620px at 78% -8%,rgba(255,122,26,.13),transparent 62%),
+  radial-gradient(760px 520px at 6% 12%,rgba(55,194,255,.07),transparent 60%),
+  radial-gradient(1000px 700px at 50% 108%,rgba(160,108,255,.07),transparent 60%),
+  linear-gradient(180deg,#07080b 0%,#07080b 40%,#080a0e 100%);
+}
+.bg-grid{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(closest-side at 50% 30%,#000 0%,transparent 85%);
+  -webkit-mask-image:radial-gradient(closest-side at 50% 30%,#000 0%,transparent 85%);
+}
+.grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.035;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");}
+
+/* ---------- 通用 ---------- */
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 30px}
+.mono{font-family:var(--mono);font-variant-ligatures:none}
+.kicker{font-family:var(--mono);font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim-2)}
+section{position:relative;padding:112px 0}
+.sec-head{display:grid;grid-template-columns:88px 1fr;gap:28px;align-items:start;margin-bottom:52px}
+.sec-no{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--amber);padding-top:14px}
+.sec-head h2{font-size:clamp(27px,3.4vw,42px);line-height:1.14;letter-spacing:-.025em;margin:0 0 14px;font-weight:650}
+.sec-sub{margin:0;max-width:64ch;color:var(--dim);font-size:15.5px}
+.sec-sub b{color:var(--ink-2);font-weight:600}
+.hr{height:1px;background:linear-gradient(90deg,var(--line),transparent);margin:0}
+
+/* ---------- 顶部导航 ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:80;height:60px;display:flex;align-items:center;
+  background:rgba(7,8,11,.62);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);
+  border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+.nav.solid{border-bottom-color:var(--line-soft);background:rgba(7,8,11,.86)}
+.nav-in{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 30px;display:flex;align-items:center;gap:26px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:650;letter-spacing:-.01em;white-space:nowrap}
+.brand-mark{width:26px;height:26px;border-radius:7px;background:linear-gradient(150deg,#ff9a4d,#ff5c00 60%,#b93b00);
+  box-shadow:0 0 18px rgba(255,110,20,.55),inset 0 1px 0 rgba(255,255,255,.4);position:relative;flex:none}
+.brand-mark::after{content:"";position:absolute;inset:6px 7px;border-radius:3px;
+  background:repeating-linear-gradient(90deg,rgba(0,0,0,.55) 0 2px,transparent 2px 5px)}
+.brand small{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:var(--dim-2);font-weight:400}
+.nav-links{display:flex;gap:2px;margin-left:auto}
+.nav-links a{font-size:13.5px;color:var(--dim);padding:7px 12px;border-radius:8px;transition:color .2s,background .2s}
+.nav-links a:hover{color:var(--ink);background:rgba(255,255,255,.05)}
+.nav-count{font-family:var(--mono);font-size:11.5px;color:var(--amber-2);border:1px solid rgba(255,122,26,.28);
+  background:rgba(255,122,26,.08);padding:5px 10px;border-radius:999px;white-space:nowrap}
+.nav-burger{display:none}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:90;background:linear-gradient(90deg,#ff5c00,#ffb45e);box-shadow:0 0 12px rgba(255,122,26,.8)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:120px 0 60px;overflow:hidden}
+.hero-wave{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:min(1600px,150vw);opacity:.5;pointer-events:none;z-index:0}
+.hero-wave path{fill:none;stroke-width:1.1}
+.hero-in{position:relative;z-index:1;width:100%;max-width:var(--maxw);margin:0 auto;padding:0 30px}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11.5px;letter-spacing:.2em;
+  color:var(--amber-2);border:1px solid rgba(255,122,26,.3);background:rgba(255,122,26,.07);padding:7px 14px;border-radius:999px;margin-bottom:34px}
+.hero-badge i{width:6px;height:6px;border-radius:50%;background:var(--amber);box-shadow:0 0 10px var(--amber);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}}
+.hero h1{margin:0;font-weight:700;letter-spacing:-.055em;line-height:.86;font-size:clamp(58px,12.4vw,168px)}
+.hero h1 .ge{display:block;font-family:var(--mono);font-weight:700;
+  background:linear-gradient(178deg,#fff 6%,#e6e3da 34%,#9a978e 62%,#5d5b55 92%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 14px 34px rgba(0,0,0,.6))}
+.hero h1 .sub{display:block;font-family:var(--mono);font-size:clamp(13px,1.5vw,19px);letter-spacing:.36em;
+  color:var(--amber);margin-top:22px;font-weight:400;text-transform:uppercase}
+.hero-lead{margin:34px 0 0;max-width:60ch;font-size:clamp(15px,1.35vw,17.5px);color:var(--ink-2);line-height:1.85}
+.hero-lead b{color:#fff;font-weight:600}
+.hero-specs{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;margin-top:58px;
+  border:1px solid var(--line-soft);border-radius:var(--r);overflow:hidden;background:var(--line-soft)}
+.spec{background:rgba(9,10,14,.72);padding:20px 18px 18px;backdrop-filter:blur(6px)}
+.spec b{display:block;font-family:var(--mono);font-size:clamp(22px,2.6vw,32px);font-weight:600;letter-spacing:-.02em;line-height:1;color:#fff}
+.spec b em{font-style:normal;font-size:.5em;color:var(--dim-2);margin-left:3px;letter-spacing:0}
+.spec span{display:block;margin-top:9px;font-size:11.5px;color:var(--dim-2);letter-spacing:.08em}
+.hero-scroll{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-family:var(--mono);font-size:10.5px;
+  letter-spacing:.3em;color:var(--dim-2);display:flex;flex-direction:column;align-items:center;gap:9px;z-index:2}
+.hero-scroll i{width:1px;height:34px;background:linear-gradient(var(--amber),transparent);animation:drop 2s infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ---------- 模块总览 ---------- */
+.mod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mod-card{position:relative;text-align:left;padding:24px 22px 22px;border-radius:var(--r);border:1px solid var(--line-soft);
+  background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.012));overflow:hidden;
+  transition:transform .35s cubic-bezier(.2,.7,.3,1),border-color .35s,background .35s;cursor:pointer}
+.mod-card::before{content:"";position:absolute;inset:0;border-radius:inherit;opacity:0;transition:opacity .35s;
+  background:radial-gradient(360px 200px at 20% 0%,var(--c),transparent 70%)}
+.mod-card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--c) 45%,transparent);background:rgba(255,255,255,.055)}
+.mod-card:hover::before{opacity:.14}
+.mod-card .mc-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;position:relative}
+.mod-card h3{font-family:var(--mono);font-size:17px;letter-spacing:.06em;margin:0;color:#fff;font-weight:600}
+.mod-card .mc-count{font-family:var(--mono);font-size:12px;color:var(--c);border:1px solid color-mix(in srgb,var(--c) 34%,transparent);
+  padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--c) 10%,transparent)}
+.mod-card .mc-sub{margin:3px 0 16px;font-size:12.5px;color:var(--dim-2);position:relative}
+.mod-card .mc-list{position:relative;font-family:var(--mono);font-size:11.5px;color:var(--dim);line-height:1.95;
+  display:flex;flex-wrap:wrap;gap:2px 8px;min-height:44px}
+.mod-card .mc-list span{opacity:.8}
+.mod-card .mc-bar{position:absolute;left:0;top:0;width:2px;height:100%;background:var(--c);opacity:.55}
+.mod-card .mc-arrow{position:absolute;right:20px;bottom:18px;color:var(--c);opacity:0;transform:translateX(-6px);transition:.3s}
+.mod-card:hover .mc-arrow{opacity:1;transform:none}
+
+/* ---------- 面板 ---------- */
+.panel-wrap{display:grid;grid-template-columns:1.06fr .94fr;gap:44px;align-items:start}
+.panel-fig{border-radius:var(--r-lg);border:1px solid var(--line);background:linear-gradient(180deg,#101319,#0a0c10);
+  padding:26px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.panel-fig::after{content:"";position:absolute;inset:0;background:radial-gradient(500px 240px at 50% -10%,rgba(255,122,26,.12),transparent 70%);pointer-events:none}
+.pedal{position:relative;border-radius:14px;background:linear-gradient(168deg,#1b1e25,#0e1014 55%,#14171d);
+  border:1px solid rgba(255,255,255,.08);padding:16px 16px 20px;box-shadow:0 26px 50px -26px #000,inset 0 1px 0 rgba(255,255,255,.09)}
+.pedal-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px}
+.pedal-brand{font-family:var(--mono);font-size:13px;letter-spacing:.18em;color:#fff}
+.pedal-brand em{font-style:normal;color:var(--dim-2);font-size:9.5px;letter-spacing:.2em;display:block;margin-top:2px}
+.pedal-screws{display:flex;gap:6px}
+.pedal-screws i{width:7px;height:7px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#6a6f7a,#2a2e36)}
+.pedal-screen{position:relative;border-radius:7px;border:1px solid rgba(255,255,255,.1);
+  background:linear-gradient(180deg,#1d2530,#121821);padding:9px;box-shadow:inset 0 0 26px rgba(55,194,255,.14)}
+.scr-row{display:flex;justify-content:space-between;font-family:var(--mono);font-size:8.5px;color:#7fd8ff;letter-spacing:.08em;opacity:.85}
+.scr-mid{display:flex;align-items:center;justify-content:space-between;margin:8px 0 6px;font-family:var(--mono)}
+.scr-p{font-size:20px;color:#d9f4ff;letter-spacing:.04em}
+.scr-name{font-size:10px;color:#eaf6ff;letter-spacing:.06em}
+.scr-foot{display:flex;justify-content:space-between;font-family:var(--mono);font-size:8px;color:#ffb45e;letter-spacing:.06em}
+.pedal-knobs{display:flex;align-items:center;gap:12px;margin-top:14px}
+.knob{width:44px;height:44px;border-radius:50%;flex:none;position:relative;
+  background:radial-gradient(circle at 34% 26%,#4a4f5a,#22252c 60%,#121419);
+  box-shadow:0 5px 12px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.16);display:grid;place-items:center}
+.knob::after{content:"";position:absolute;top:5px;left:50%;width:2px;height:13px;border-radius:2px;background:var(--amber);transform:translateX(-50%) rotate(var(--rot,-30deg));transform-origin:50% 17px;box-shadow:0 0 8px rgba(255,122,26,.7)}
+.knob span{position:absolute;bottom:-14px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:7.5px;color:var(--dim-2);letter-spacing:.08em}
+.pedal-btns{display:grid;grid-template-columns:repeat(9,1fr);gap:5px;margin-top:26px}
+.pedal-btns i{height:17px;border-radius:3px;background:#15181e;border:1px solid rgba(255,255,255,.07);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06);position:relative}
+.pedal-btns i::after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.16)}
+.pedal-btns i.on::after{background:var(--amber);box-shadow:0 0 8px var(--amber)}
+.pedal-fs{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:16px}
+.pedal-fs i{height:34px;border-radius:5px;background:linear-gradient(180deg,#2a2e36,#14161b);border:1px solid rgba(255,255,255,.08);
+  display:grid;place-items:center;font-family:var(--mono);font-size:7px;color:var(--dim-2);letter-spacing:.08em}
+.pedal-io{display:flex;justify-content:space-between;margin-top:16px;font-family:var(--mono);font-size:7.5px;color:var(--dim-2);letter-spacing:.06em}
+.panel-legend{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:1px;background:var(--line-soft);border-radius:var(--r);overflow:hidden}
+.panel-legend li{display:grid;grid-template-columns:26px 1fr;gap:12px;padding:13px 16px;background:#0a0c11;font-size:13.5px;color:var(--dim)}
+.panel-legend li b{color:var(--ink)}
+.panel-legend .n{font-family:var(--mono);font-size:11px;color:var(--amber);opacity:.8}
+.panel-side h3{font-size:15px;margin:0 0 12px;letter-spacing:.02em}
+.panel-side p{color:var(--dim);font-size:14.5px;margin:0 0 18px}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:6px 0 24px}
+.chain b{font-family:var(--mono);font-size:11px;padding:6px 10px;border-radius:6px;border:1px solid var(--line);background:rgba(255,255,255,.03);letter-spacing:.05em}
+.chain b+.chain b::before{content:"→";margin-right:7px;color:var(--dim-2)}
+.chain b.hot{border-color:rgba(255,122,26,.4);color:var(--amber-2);background:rgba(255,122,26,.08)}
+.scene{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:6px}
+.scene-card{border:1px solid var(--line-soft);border-radius:var(--r);padding:16px 17px;background:rgba(255,255,255,.02)}
+.scene-card h4{margin:0 0 6px;font-size:14px;display:flex;gap:8px;align-items:center}
+.scene-card h4 span{font-family:var(--mono);font-size:10px;color:var(--amber);border:1px solid rgba(255,122,26,.3);border-radius:4px;padding:1px 5px}
+.scene-card p{margin:0;font-size:13px;color:var(--dim);line-height:1.7}
+.scene-card em{font-style:normal;color:var(--ink-2)}
+﻿.preset-map{display:grid;gap:1px;background:var(--line-soft);border-radius:10px;overflow:hidden;margin-top:8px}
+.preset-map div{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:10px 13px;background:#0a0c11;font-size:12.5px;color:var(--dim);align-items:baseline}
+.preset-map b{font-family:var(--mono);font-size:11px;color:var(--amber-2);letter-spacing:.03em;font-weight:400}/* ---------- 功能区（硬件特性） ---------- */
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.feat-card{border:1px solid var(--line-soft);border-radius:var(--r);padding:22px 22px 20px;background:rgba(255,255,255,.022);position:relative;overflow:hidden;transition:border-color .3s,background .3s}
+.feat-card:hover{border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.04)}
+.feat-card .fc-ico{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;margin-bottom:14px;
+  background:rgba(255,122,26,.1);border:1px solid rgba(255,122,26,.24);color:var(--amber)}
+.feat-card h3{margin:0 0 8px;font-size:15.5px;letter-spacing:-.005em}
+.feat-card p{margin:0;font-size:13.5px;color:var(--dim);line-height:1.75}
+.feat-card code{font-family:var(--mono);font-size:11.5px;color:var(--amber-2);background:rgba(255,122,26,.09);padding:1px 5px;border-radius:4px}
+
+/* ---------- 效果库 ---------- */
+.lib-toolbar{position:sticky;top:60px;z-index:40;padding:14px 0 12px;margin-bottom:8px;
+  background:linear-gradient(180deg,rgba(7,8,11,.94) 55%,rgba(7,8,11,.72) 82%,transparent);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.lib-tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.search{position:relative;flex:1 1 320px;min-width:230px}
+.search input{width:100%;height:44px;border-radius:11px;border:1px solid var(--line);background:rgba(255,255,255,.045);
+  color:var(--ink);padding:0 44px 0 42px;font-size:14px;transition:border-color .2s,background .2s}
+.search input::placeholder{color:var(--dim-2)}
+.search input:focus{outline:none;border-color:rgba(255,122,26,.55);background:rgba(255,255,255,.06)}
+.search .si{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--dim-2);pointer-events:none}
+.search kbd{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:10px;
+  color:var(--dim-2);border:1px solid var(--line);border-radius:5px;padding:2px 6px;background:rgba(255,255,255,.04)}
+.lib-stat{font-family:var(--mono);font-size:11.5px;color:var(--dim-2);white-space:nowrap;letter-spacing:.06em}
+.lib-stat b{color:var(--amber-2);font-weight:600}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:4px 0 2px;margin-top:10px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{white-space:nowrap;font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;color:var(--dim);
+  padding:7px 13px;border-radius:8px;border:1px solid transparent;transition:.2s;display:flex;align-items:center;gap:7px}
+.tab:hover{color:var(--ink);background:rgba(255,255,255,.05)}
+.tab .t-dot{width:6px;height:6px;border-radius:50%;background:var(--c,#666);box-shadow:0 0 8px var(--c,transparent)}
+.tab .t-n{font-size:10px;color:var(--dim-2)}
+.tab.on{background:rgba(255,255,255,.07);border-color:var(--line);color:#fff}
+.tab.on .t-n{color:var(--amber-2)}
+
+.fx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:22px}
+.mod-guide{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:start;margin-top:16px;padding:16px 18px;
+  border:1px solid var(--line-soft);border-radius:12px;background:rgba(255,255,255,.022);transition:border-color .3s}
+.mod-guide .mg-k{font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--amber);padding-top:3px}
+.mod-guide .mg-k b{display:block;font-size:12px;letter-spacing:.06em;color:#fff;margin-top:6px;font-weight:600}
+.mod-guide p{margin:0;font-size:13.5px;color:var(--dim);line-height:1.78}
+.mod-guide p em{font-style:normal;color:var(--ink-2);font-weight:500}
+.fx-card{position:relative;display:flex;flex-direction:column;text-align:left;width:100%;padding:19px 18px 18px;border-radius:var(--r);border:1px solid var(--line-soft);
+  background:linear-gradient(168deg,rgba(255,255,255,.04),rgba(255,255,255,.012));
+  transition:transform .3s cubic-bezier(.2,.7,.3,1),border-color .3s,background .3s,box-shadow .3s;overflow:hidden;cursor:pointer}
+.fx-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--c);opacity:.45;transition:opacity .3s}
+.fx-card::after{content:"";position:absolute;inset:0;border-radius:inherit;opacity:0;transition:opacity .3s;
+  background:radial-gradient(320px 170px at 12% 0%,var(--c),transparent 72%)}
+.fx-card:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--c) 40%,transparent);box-shadow:0 16px 34px -20px #000}
+.fx-card:hover::before{opacity:1}
+.fx-card:hover::after{opacity:.1}
+.fx-card .f-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:11px;position:relative;z-index:1}
+.fx-card .f-idx{font-family:var(--mono);font-size:10.5px;color:var(--dim-2);letter-spacing:.1em}
+.fx-card .f-mod{font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;color:var(--c);
+  border:1px solid color-mix(in srgb,var(--c) 32%,transparent);background:color-mix(in srgb,var(--c) 9%,transparent);
+  padding:2px 7px;border-radius:4px;opacity:.9}
+.fx-card h3{margin:0 0 7px;font-family:var(--mono);font-size:16px;letter-spacing:.02em;color:#fff;font-weight:600;
+  position:relative;z-index:1;line-height:1.3}
+.fx-card .f-tag{margin:0 0 10px;font-size:13px;color:var(--ink-2);line-height:1.5;position:relative;z-index:1;min-height:39px;flex:1 0 auto}
+.fx-card .f-src{margin:0;padding-right:58px;font-size:11.5px;color:var(--dim-2);position:relative;z-index:1;
+  display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.fx-card .f-src b{color:var(--dim);font-weight:500}
+.fx-card .f-vid{position:absolute;right:14px;bottom:14px;z-index:1;font-family:var(--mono);font-size:9.5px;
+  color:var(--dim-2);display:flex;align-items:center;gap:4px;opacity:.75}
+.fx-card .f-vid svg{opacity:.7}
+.empty{text-align:center;padding:80px 20px;color:var(--dim)}
+.empty b{display:block;font-size:17px;color:var(--ink-2);margin-bottom:8px}
+.lib-more{display:flex;justify-content:center;margin-top:34px}
+
+/* 搜索高亮 */
+mark{background:rgba(255,122,26,.26);color:#ffd7b3;border-radius:2px;padding:0 1px}
+
+/* ---------- 模态 ---------- */
+.modal{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:34px 22px}
+.modal.open{display:flex}
+.modal-bg{position:absolute;inset:0;background:rgba(4,5,8,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);animation:fade .25s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.modal-card{position:relative;width:min(880px,100%);max-height:calc(100svh - 68px);overflow-y:auto;overscroll-behavior:contain;
+  border-radius:var(--r-lg);border:1px solid rgba(255,255,255,.12);background:linear-gradient(180deg,#101319,#0a0b0f 40%);
+  box-shadow:0 40px 120px -30px #000;animation:pop .32s cubic-bezier(.2,.8,.25,1)}
+@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
+.modal-card::-webkit-scrollbar{width:10px}
+.modal-card::-webkit-scrollbar-thumb{background:rgba(255,255,255,.12);border-radius:10px;border:3px solid transparent;background-clip:content-box}
+.m-head{padding:30px 34px 22px;border-bottom:1px solid var(--line-soft);position:relative;
+  background:radial-gradient(600px 200px at 8% 0%,color-mix(in srgb,var(--c) 18%,transparent),transparent 70%)}
+.m-close{position:absolute;right:18px;top:18px;width:34px;height:34px;border-radius:9px;border:1px solid var(--line);
+  display:grid;place-items:center;color:var(--dim);background:rgba(255,255,255,.03);transition:.2s;z-index:2}
+.m-close:hover{color:#fff;background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25)}
+.m-crumb{display:flex;align-items:center;gap:9px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--dim-2);margin-bottom:14px}
+.m-crumb .c{color:var(--c);border:1px solid color-mix(in srgb,var(--c) 34%,transparent);background:color-mix(in srgb,var(--c) 10%,transparent);padding:2px 8px;border-radius:4px}
+.m-title{margin:0;font-family:var(--mono);font-size:clamp(26px,4vw,36px);letter-spacing:-.01em;line-height:1.15;color:#fff;font-weight:650}
+.m-tag{margin:10px 0 0;font-size:15px;color:var(--ink-2);max-width:56ch}
+.m-body{padding:26px 34px 30px;display:grid;gap:24px}
+.m-quote{margin:0;padding:16px 18px;border-radius:11px;border:1px solid var(--line-soft);border-left:2px solid var(--c);
+  background:rgba(255,255,255,.026);display:grid;grid-template-columns:74px 1fr;gap:14px;align-items:start}
+.m-quote .ql{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--dim-2);padding-top:3px}
+.m-quote p{margin:0;font-size:14px;color:var(--ink-2)}
+.m-block h4{margin:0 0 9px;font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;color:var(--dim-2);text-transform:uppercase}
+.m-block p{margin:0;font-size:15px;line-height:1.82;color:var(--ink-2)}
+.m-two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.m-two .m-block p{font-size:14.5px}
+.m-knobs{display:flex;flex-wrap:wrap;gap:7px}
+.m-knobs span{font-family:var(--mono);font-size:11px;letter-spacing:.08em;padding:5px 10px;border-radius:6px;
+  border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--ink-2)}
+.m-vids{display:grid;gap:8px}
+.vid{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:10px;border:1px solid var(--line-soft);
+  background:rgba(255,255,255,.025);font-size:13.5px;color:var(--ink-2);transition:.2s}
+.vid:hover{background:rgba(255,255,255,.06);border-color:rgba(255,122,26,.35);color:#fff;transform:translateX(2px)}
+.vid .vi{width:30px;height:30px;flex:none;border-radius:8px;display:grid;place-items:center;font-family:var(--mono);
+  font-size:8px;letter-spacing:.04em;border:1px solid rgba(255,255,255,.12);color:#fff;background:rgba(255,255,255,.05)}
+.vid .vi.yt{background:rgba(255,0,0,.14);border-color:rgba(255,60,60,.3);color:#ff8b8b}
+.vid .vi.bili{background:rgba(0,174,236,.14);border-color:rgba(0,174,236,.32);color:#7fd8ff}
+.vid .vt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vid .vs{font-family:var(--mono);font-size:9.5px;color:var(--dim-2);letter-spacing:.08em}
+.m-searches{display:flex;gap:9px;flex-wrap:wrap}
+.m-searches a{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;padding:9px 14px;border-radius:9px;
+  border:1px solid var(--line);color:var(--dim);transition:.2s;display:flex;align-items:center;gap:7px}
+.m-searches a:hover{color:#fff;border-color:rgba(255,122,26,.45);background:rgba(255,122,26,.08)}
+.m-foot{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 34px 20px;border-top:1px solid var(--line-soft)}
+.m-nav{display:flex;gap:8px}
+.m-nav button{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--dim);border:1px solid var(--line);
+  padding:8px 13px;border-radius:8px;transition:.2s;display:flex;align-items:center;gap:7px}
+.m-nav button:hover{color:#fff;border-color:rgba(255,255,255,.24);background:rgba(255,255,255,.05)}
+.m-nav button:disabled{opacity:.3;cursor:default}
+.m-hint{font-family:var(--mono);font-size:10px;color:var(--dim-2);letter-spacing:.08em}
+
+/* ---------- 配方 ---------- */
+.recipe-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.recipe{border:1px solid var(--line-soft);border-radius:var(--r);padding:24px;background:linear-gradient(165deg,rgba(255,255,255,.045),rgba(255,255,255,.012));position:relative;overflow:hidden}
+.recipe .r-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px}
+.recipe h3{margin:0;font-size:18px;letter-spacing:-.01em}
+.recipe .r-idx{font-family:var(--mono);font-size:10.5px;color:var(--dim-2);letter-spacing:.14em}
+.recipe .r-for{font-size:12.5px;color:var(--amber-2);margin:0 0 16px;font-family:var(--mono);letter-spacing:.04em}
+.recipe ol{margin:0;padding:0;list-style:none;display:grid;gap:1px;background:var(--line-soft);border-radius:9px;overflow:hidden}
+.recipe li{display:grid;grid-template-columns:66px 1fr auto;gap:12px;align-items:center;padding:10px 13px;background:#0a0c11;font-size:12.5px}
+.recipe li .rm{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;color:var(--dim-2)}
+.recipe li .rn{font-family:var(--mono);font-size:12px;color:#fff;letter-spacing:.02em}
+.recipe li .rp{font-family:var(--mono);font-size:10px;color:var(--dim);text-align:right;letter-spacing:.02em}
+.recipe .r-note{margin:14px 0 0;font-size:12.5px;color:var(--dim);line-height:1.7}
+
+/* ---------- 附录 ---------- */
+.app-table{width:100%;border-collapse:collapse;font-size:13px}
+.app-table th{text-align:left;font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--dim-2);
+  font-weight:400;padding:0 12px 12px;border-bottom:1px solid var(--line)}
+.app-table td{padding:9px 12px;border-bottom:1px solid var(--line-soft);color:var(--dim);vertical-align:top}
+.app-table tr{cursor:pointer;transition:background .15s}
+.app-table tr:hover td{background:rgba(255,255,255,.035);color:var(--ink-2)}
+.app-table td.n{font-family:var(--mono);font-size:11.5px;color:#fff;white-space:nowrap}
+.app-table td.c{font-family:var(--mono);font-size:10.5px;color:var(--dim-2);white-space:nowrap;letter-spacing:.06em}
+.app-table td.o{font-size:12.5px}
+.app-scroll{max-height:620px;overflow:auto;border:1px solid var(--line-soft);border-radius:var(--r);padding:18px 8px 0}
+.app-scroll::-webkit-scrollbar{width:9px}
+.app-scroll::-webkit-scrollbar-thumb{background:rgba(255,255,255,.13);border-radius:9px;border:3px solid transparent;background-clip:content-box}
+.app-scroll thead th{position:sticky;top:0;background:#0a0c11;z-index:1;padding-top:4px}
+
+/* ---------- 页脚 ---------- */
+footer{padding:64px 0 50px;border-top:1px solid var(--line-soft);position:relative}
+.foot-grid{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;flex-wrap:wrap}
+.foot-note{max-width:60ch;font-size:12.5px;color:var(--dim-2);line-height:1.85}
+.foot-note b{color:var(--dim)}
+.foot-sig{font-family:var(--mono);font-size:11px;color:var(--dim-2);letter-spacing:.1em;line-height:2;text-align:right}
+
+/* ---------- 动效 ---------- */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .hero-badge i,.hero-scroll i{animation:none}
+  *{animation-duration:.001ms!important}
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1120px){
+  .hero-specs{grid-template-columns:repeat(3,1fr)}
+  .fx-grid{grid-template-columns:repeat(2,1fr)}
+  .mod-grid{grid-template-columns:repeat(2,1fr)}
+  .feat{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  .panel-wrap{grid-template-columns:1fr;gap:30px}
+  .recipe-grid{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .nav-burger{display:grid;place-items:center;width:38px;height:38px;border-radius:9px;border:1px solid var(--line);color:var(--ink);margin-left:auto}
+  .nav.open .nav-links{display:flex;position:fixed;top:60px;left:0;right:0;flex-direction:column;gap:2px;
+    background:rgba(8,9,13,.98);backdrop-filter:blur(20px);padding:10px 16px 18px;border-bottom:1px solid var(--line);box-shadow:0 24px 40px -20px #000}
+  .nav.open .nav-links a{padding:12px 10px;font-size:14.5px}
+  .nav.open .nav-burger{color:var(--amber);border-color:rgba(255,122,26,.5)}
+  .nav-count{margin-left:auto}
+  .sec-head{grid-template-columns:1fr;gap:10px}
+  .sec-no{padding-top:0}
+  section{padding:84px 0}
+  .m-two{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .wrap,.hero-in,.nav-in{padding:0 20px}
+  .hero{padding-top:104px}
+  .hero-specs{grid-template-columns:repeat(2,1fr);margin-top:40px}
+  .hero-badge{flex-wrap:wrap;justify-content:center;text-align:center;letter-spacing:.14em;font-size:10.5px;line-height:1.7;max-width:100%}
+  .tabs{flex-wrap:wrap;overflow:visible}
+  .spec{padding:16px 14px}
+  .fx-grid,.mod-grid,.feat{grid-template-columns:1fr}
+  .mod-guide{grid-template-columns:1fr;gap:8px}
+  .scene{grid-template-columns:1fr}
+  .lib-toolbar{top:56px}
+  .modal{padding:0}
+  .modal-card{max-height:100svh;border-radius:0}
+  .m-head,.m-body{padding-left:22px;padding-right:22px}
+  .m-foot{padding-left:22px;padding-right:22px;flex-direction:column;align-items:stretch}
+  .m-quote{grid-template-columns:1fr;gap:6px}
+  .app-table td.o{display:none}
+  .recipe li{grid-template-columns:56px 1fr;gap:8px}
+  .recipe li .rp{display:none}
+}
+/* ---------- 回到顶部 ---------- */
+.to-top{position:fixed;right:24px;bottom:24px;z-index:70;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);
+  background:rgba(12,14,19,.85);backdrop-filter:blur(10px);color:var(--dim);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{color:#fff;border-color:rgba(255,122,26,.5);background:rgba(255,122,26,.12)}
+@media (max-width:520px){ .nav-count{display:none} .brand small{display:none} .to-top{right:16px;bottom:16px;width:38px;height:38px} }
+</style>
+</head>
+<body>
+<div class="bg-layer"></div><div class="bg-grid"></div><div class="grain"></div>
+<div class="progress" id="progress"></div>﻿<nav class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top">
+      <span class="brand-mark"></span>
+      <span>GE200 全效果图鉴<small>MOOER · AMP MODELLING</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#overview">概览</a>
+      <a href="#panel">面板与连接</a>
+      <a href="#features">关键功能</a>
+      <a href="#library">效果库</a>
+      <a href="#recipes">实战配方</a>
+      <a href="#appendix">附录</a>
+    </div>
+    <span class="nav-count">152 EFFECTS</span>
+    <button class="nav-burger" id="burger" aria-label="打开目录" aria-expanded="false">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <svg class="hero-wave" viewBox="0 0 1600 420" aria-hidden="true">
+    <defs>
+      <linearGradient id="wg" x1="0" x2="1">
+        <stop offset="0" stop-color="#ff7a1a" stop-opacity="0"/>
+        <stop offset=".35" stop-color="#ff7a1a" stop-opacity=".55"/>
+        <stop offset=".6" stop-color="#ffb45e" stop-opacity=".75"/>
+        <stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <path d="M0 210 Q 80 210 120 210 T 190 180 T 250 236 T 310 150 T 370 268 T 430 190 T 490 210 T 560 205 T 620 170 T 680 250 T 740 195 T 800 210 T 900 210 T 980 185 T 1040 240 T 1100 160 T 1160 262 T 1220 196 T 1280 210 T 1360 210 T 1440 200 T 1520 220 T 1600 210" stroke="url(#wg)" stroke-width="1.6"/>
+    <path d="M0 250 Q 90 250 140 232 T 220 268 T 300 200 T 380 290 T 460 240 T 540 250 T 620 230 T 700 262 T 780 242 T 860 250 T 950 235 T 1030 270 T 1110 210 T 1190 286 T 1270 246 T 1350 250 T 1440 244 T 1600 250" stroke="url(#wg)" stroke-width="1" opacity=".55"/>
+    <path d="M0 172 Q 110 172 160 188 T 260 150 T 360 196 T 460 140 T 560 190 T 660 165 T 760 178 T 860 150 T 960 190 T 1060 160 T 1160 185 T 1260 152 T 1360 192 T 1460 166 T 1600 176" stroke="url(#wg)" stroke-width=".8" opacity=".35"/>
+  </svg>
+  <div class="hero-in">
+    <div class="hero-badge"><i></i> 9 MODULES · 152 EFFECT TYPES · 200 PRESETS</div>
+    <h1><span class="ge">GE200</span><span class="sub">Amp Modelling &amp; Multi Effects</span></h1>
+    <p class="hero-lead">
+      一块踩板，装下 <b>9 个效果模块、152 个效果类型、55 个真采样箱头前级、26 个 IR 箱体</b> 和 200 个预置。
+      这份图鉴把每个效果逐条拆开：<b>官方定义 → 原型设备 → 声音性格 → 适合谁 → 在 GE200 上怎么调</b>，
+      并附上可以点开看的测评视频。不是参数表复述，而是一份「知道自己在拧什么」的说明书。
+    </p>
+    <div class="hero-specs">
+      <div class="spec"><b data-count="9">0</b><span>效果模块</span></div>
+      <div class="spec"><b data-count="152">0</b><span>效果类型</span></div>
+      <div class="spec"><b data-count="55">0</b><span>箱头前级</span></div>
+      <div class="spec"><b data-count="26">0</b><span>箱体模拟</span></div>
+      <div class="spec"><b data-count="200">0</b><span>预置音色</span></div>
+      <div class="spec"><b data-count="52">0</b><em>s</em><span>LOOPER</span></div>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>SCROLL</span><i></i></div>
+</header>
+
+<section id="overview">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">01 / 概览</span>
+      <div>
+        <h2>它是一台「全覆盖」的综合效果器</h2>
+        <p class="sec-sub">GE200 的思路不是把某一个效果做到极致，而是让九个模块同时在场、顺序可改、任意组合。这也是它在这一价位最实用的地方。</p>
+      </div>
+    </div>
+
+    <div class="hero-specs" style="margin-top:0;margin-bottom:44px">
+      <div class="spec"><b>3.5<em>″</em></b><span>TFT 彩屏</span></div>
+      <div class="spec"><b>44.1<em>k</em></b><span>采样率 / 24bit</span></div>
+      <div class="spec"><b>98<em>dB</em></b><span>信噪比</span></div>
+      <div class="spec"><b>512</b><span>IR 采样点数</span></div>
+      <div class="spec"><b>40<em>+10</em></b><span>鼓机 / 节拍器</span></div>
+      <div class="spec"><b>1.4<em>kg</em></b><span>297×145×45mm</span></div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:start" class="reveal">
+      <div>
+        <p style="font-size:16.5px;color:var(--ink-2);margin-top:0">
+          九个模块是固定编制：<b style="color:#fff">FX/COMP（哇音·压缩）→ DS/OD（20 种过载失真）→ AMP（55 个前级）→ CAB（26 个箱体）→ NS（降噪）→ EQ → MOD（20 种调制）→ DELAY → REVERB</b>。
+          每个模块同时只能用一种类型，但模块本身可以随意开关、随意换序——这就是它跟「一堆单块串起来」最大的区别：
+          换音色不是换板子，而是换一个预置。
+        </p>
+        <p style="color:var(--dim);font-size:15px">
+          底层是 44.1kHz / 24bit、98dB 信噪比的建模引擎。55 个前级来自「智能逆向建模」，26 个箱体走 IR 路线且支持第三方 IR 导入（WAV，44.1kHz，24bit，512 点）。
+          固件 V2.0 重做了混响与调制模块的音质，加入单弦移调 MONO PITCH、延迟/混响尾音保持 TRAIL，以及 LOOPER 在效果链前后位置可切换。
+        </p>
+        <p style="color:var(--dim);font-size:15px;margin-bottom:0">
+          它最适合的场景很明确：<b style="color:var(--ink-2)">排练房、驻场、中小型演出、家里接声卡录音</b>。
+          如果你的需求是「一块板从清音到高增益全都有，并且能直接进 PA」，它成立；如果你要的是某个特定单块的 1:1 复刻，请对着卡片里的原型去找真块。
+        </p>
+      </div>
+      <div style="border:1px solid var(--line-soft);border-radius:var(--r);padding:24px;background:rgba(255,255,255,.02)">
+        <div class="kicker" style="margin-bottom:14px">九模块编制 / 类型数量</div>
+        <div id="modBars" style="display:grid;gap:11px"></div>
+        <p style="font-size:12.5px;color:var(--dim-2);margin:16px 0 0;line-height:1.7">
+          点击任意模块可直接跳到效果库对应分类。合计 <b style="color:var(--amber-2)">152</b> 种效果类型。
+        </p>
+      </div>
+    </div>
+
+    <div class="mod-grid" id="modGrid" style="margin-top:44px"></div>
+  </div>
+</section>
+
+<hr class="hr">
+
+<section id="panel">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">02 / 面板</span>
+      <div>
+        <h2>先认识面板，再谈音色</h2>
+        <p class="sec-sub">GE200 的操作逻辑是「一个编码器 + 九个模块键 + 一排功能键 + 四个踩钉」，绝大多数编辑都靠 VALUE 一个旋钮完成。</p>
+      </div>
+    </div>
+
+    <div class="panel-wrap">
+      <div class="reveal">
+        <figure class="panel-fig" style="margin:0">
+          <div class="pedal">
+            <div class="pedal-top">
+              <div class="pedal-brand">MOOER<em>GE200 · AMP MODELLING &amp; MULTI EFFECTS</em></div>
+              <div class="pedal-screws"><i></i><i></i><i></i></div>
+            </div>
+            <div class="pedal-screen">
+              <div class="scr-row"><span>PRESET</span><span>EXP2: BASS</span></div>
+              <div class="scr-mid"><span class="scr-p">P029</span><span class="scr-name">CRY WAH / AMP</span></div>
+              <div class="scr-foot"><span>EXP: CAB DISTANCE</span><span>VOL 100</span></div>
+            </div>
+            <div class="pedal-knobs">
+              <div class="knob" style="--rot:-40deg"><span>MASTER</span></div>
+              <div style="flex:1"></div>
+              <div class="knob" style="--rot:48deg"><span>VALUE</span></div>
+            </div>
+            <div class="pedal-btns">
+              <i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="pedal-fs"><i>▼ REVERSE</i><i>▲ HALF</i><i>CTRL/TAP</i><i>EXP</i></div>
+            <div class="pedal-io"><span>IN</span><span>OUT L</span><span>OUT R</span><span>AUX</span><span>EXP2</span><span>USB</span></div>
+          </div>
+          <figcaption style="font-family:var(--mono);font-size:10.5px;color:var(--dim-2);letter-spacing:.1em;margin-top:16px;text-align:center">
+            面板示意 · 按说明书「面板描述」章节绘制，非实物照片
+          </figcaption>
+        </figure>
+
+        <ul class="panel-legend">
+          <li><span class="n">01</span><span><b>3.5″ TFT 彩屏</b>　显示预置编号 / 名称、当前模块、参数值、效果链与踏板状态</span></li>
+          <li><span class="n">02</span><span><b>VALUE 编码器</b>　旋转选择、按下确认；模块内所有类型与参数都靠它</span></li>
+          <li><span class="n">03</span><span><b>MASTER 旋钮</b>　全局总输出，与预置音量、模块音量互相独立</span></li>
+          <li><span class="n">04</span><span><b>▼ / ▲ 踩钉</b>　切预置（长按 1 秒快速滚动）；LOOPER 模式下变 REVERSE / HALF SPEED</span></li>
+          <li><span class="n">05</span><span><b>CTRL/TAP 踩钉</b>　可定义为一组模块的总开关，或延迟 / 鼓机的打点设速</span></li>
+          <li><span class="n">06</span><span><b>九个模块键</b>　FX/COMP、DS/OD、AMP、CAB、NS、EQ、MOD、DELAY、REVERB，灯亮即开启</span></li>
+          <li><span class="n">07</span><span><b>PLAY / SYSTEM / SAVE / CHAIN / EXP / RHYTHM</b>　主界面、系统设置、存储、效果链、踏板、鼓机</span></li>
+          <li><span class="n">08</span><span><b>接口</b>　IN、OUT L(MONO)、OUT R、AUX IN、EXP2、耳机、USB-B、DC 9V</span></li>
+        </ul>
+      </div>
+
+      <div class="panel-side reveal">
+        <h3>默认信号链</h3>
+        <p>九个模块默认按下面的顺序串联。按下 CHAIN 可以任意拖动顺序，但改动要执行 SAVE 才会写进预置。</p>
+        <div class="chain">
+          <b>FX/COMP</b><b>DS/OD</b><b class="hot">AMP</b><b class="hot">CAB</b><b>NS</b><b>EQ</b><b>MOD</b><b>DELAY</b><b>REVERB</b>
+        </div>
+        <p style="font-size:13px;color:var(--dim-2);border-left:2px solid rgba(255,122,26,.35);padding-left:12px">
+          两个例外：当 <span class="mono" style="color:var(--amber-2)">CAB SIM THRU</span> 设为左右两声道只有一路带箱模时，CAB 会被强制放在链尾；
+          LOOPER 可以在 SYSTEM 里选 PRE（链首，录干声）或 POST（链尾，录处理后的声音）。
+        </p>
+
+        <h3 style="margin-top:34px">六种接法，六种声音</h3>
+        <p>同一台机器，接线不同，AMP / CAB 的开关也不同。搞错这一步，再好的前级也会糊。</p>
+        <div class="scene">
+          <div class="scene-card"><h4><span>01</span>进音箱 INPUT</h4><p>GE200 当前级效果器用。<em>关 AMP、关 CAB</em>，否则音箱前级会被叠两次。</p></div>
+          <div class="scene-card"><h4><span>02</span>进 RETURN / 后级</h4><p>当前级模拟用。<em>开 AMP、关 CAB</em>，让 GE200 直接推后级。</p></div>
+          <div class="scene-card"><h4><span>03</span>接音箱 FX LOOP</h4><p>只用周边（MOD/DELAY/REVERB）。前级音色交给音箱，唯一要注意的是 <em>电平与噪声</em>。</p></div>
+          <div class="scene-card"><h4><span>04</span>全频设备</h4><p>声卡、调音台、有源音箱、耳机。<em>AMP + CAB 全开</em>，这才是它最完整的声音。</p></div>
+          <div class="scene-card"><h4><span>05</span>现场混合输出</h4><p>左声道进音箱 RETURN 关箱模，右声道进调音台开箱模，两路同时用。<em>CAB SIM THRU 可分别设置</em>。</p></div>
+          <div class="scene-card"><h4><span>06</span>USB 录音</h4><p>当声卡用。左右输出可分别选 <em>DRY 干声</em> 或 <em>EFFECT 效果声</em>，方便后期 Re-amp。</p></div>
+        </div>
+
+        <h3 style="margin-top:34px">出厂 200 个预置，是按接法分好的</h3>
+        <p>很多人拿到手发现「清音很薄、失真很糊」，其实是预置的场合不对。厂方按接入方式分成四段：</p>
+        <div class="preset-map">
+          <div><b>P001 – P050</b><span>AMP + CAB 全开，接声卡 / 调音台 / 全频音箱</span></div>
+          <div><b>P051 – P100</b><span>只开 AMP，接吉他音箱的 RETURN 或后级</span></div>
+          <div><b>P101 – P150</b><span>AMP、CAB 全关，直接进音箱 INPUT</span></div>
+          <div><b>P151 – P200</b><span>空白位，留给你自己存</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="hr">
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">03 / 功能</span>
+      <div>
+        <h2>九个效果模块之外，真正决定好不好用的是这些</h2>
+        <p class="sec-sub">踏板、打点、循环、鼓机、尾音、箱模分路——这些「非效果」的功能，往往比多一个失真类型更能救场。</p>
+      </div>
+    </div>
+    <div class="feat" id="featGrid"></div>
+  </div>
+</section>
+
+<hr class="hr">
+
+<section id="library">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">04 / 效果库</span>
+      <div>
+        <h2>152 个效果，逐条拆开</h2>
+        <p class="sec-sub">点开任意卡片看完整档案：官方定义、原型设备、声音性格、适合谁、GE200 上的调法、测评视频。支持搜索与模块筛选。</p>
+      </div>
+    </div>
+
+    <div class="lib-toolbar">
+      <div class="lib-tools">
+        <label class="search">
+          <span class="si"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+          <input id="q" type="search" placeholder="搜索效果名、原型设备或音色关键词，如 808 / Mesa / 合唱" autocomplete="off" spellcheck="false">
+          <kbd>/</kbd>
+        </label>
+        <span class="lib-stat" id="stat">152 EFFECTS</span>
+      </div>
+      <div class="tabs" id="tabs"></div>
+    </div>
+
+    <div class="mod-guide" id="modGuide"></div>
+
+    <div class="fx-grid" id="grid"></div>
+    <div class="empty" id="empty" hidden><b>没有匹配的效果</b>换个关键词试试，或者点「全部」看完整清单。</div>
+  </div>
+</section>
+
+<hr class="hr">
+
+<section id="recipes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">05 / 配方</span>
+      <div>
+        <h2>六条能直接抄的链路</h2>
+        <p class="sec-sub">每条都写清模块选择、关键参数与它为什么这么排。GE200 每个模块同时只能用一种类型，所以六条链里同一个模块绝不会出现两次。参数是起点，不是终点——先从这些值开始，再按你的琴和手指去微调。</p>
+      </div>
+    </div>
+    <div class="recipe-grid" id="recipeGrid"></div>
+    <p style="font-family:var(--mono);font-size:11.5px;color:var(--dim-2);letter-spacing:.04em;margin:18px 0 0;line-height:1.9">
+      参数简写：G=GAIN　B=BASS　M=MID　T=TREBLE　P=PRES　MST=MASTER　FB=FEEDBACK　SUS=SUSTAIN　THRESH=THRESHOLD　数值范围 0–100
+    </p>
+  </div>
+</section>
+
+<hr class="hr">
+
+<section id="appendix">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">06 / 附录</span>
+      <div>
+        <h2>完整清单与编者注</h2>
+        <p class="sec-sub">152 条一行一条，点任意一行可打开对应详情。文末列出说明书中几处容易被忽略的细节与前后不一致的地方。</p>
+      </div>
+    </div>
+    <div class="app-scroll reveal">
+      <table class="app-table">
+        <thead><tr><th style="width:52px">#</th><th style="width:76px">模块</th><th style="width:170px">名称</th><th>原型 / 说明</th></tr></thead>
+        <tbody id="appBody"></tbody>
+      </table>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px" class="reveal">
+      <div>
+        <h3 style="font-size:14px;margin:0 0 8px">关于「基于」</h3>
+        <p style="font-size:13px;color:var(--dim);margin:0;line-height:1.8">说明书里的「基于 XX」是厂方对音色取向的说明，指的是建模参考对象，并非对原厂电路的精确复刻，也不代表得到原厂授权。要不要用真块，取决于你对那 5% 的在意程度。</p>
+      </div>
+      <div>
+        <h3 style="font-size:14px;margin:0 0 8px">说明书里的几处细节</h3>
+        <p style="font-size:13px;color:var(--dim);margin:0;line-height:1.8">① <span class="mono">E650 CL/DS</span> 与 <span class="mono">BLACKNIGHT CL/DS</span> 都取样自 ENGL 的 E650 平台，是全表唯一一组「同一台箱子、两组取样」，听起来接近是正常的，别以为是重复条目；② CAB 的 <span class="mono">US TWN 212</span> 文字写「112 箱体」，型号名却是 212——按 212 理解更合理；③ 性能概述写 152 个效果，编辑章节写 151 个，以这份清单的 152 为准。</p>
+      </div>
+      <div>
+        <h3 style="font-size:14px;margin:0 0 8px">两处容易踩的坑</h3>
+        <p style="font-size:13px;color:var(--dim);margin:0;line-height:1.8">① CAB 模块只吃 IR，不吃真实话筒——想换来「离箱远近」用 CAB 的 DISTANCE 或直接换第三方 IR；② V2.0 固件升级会清空用户数据，升级前务必用 MOOER STUDIO 备份，升级后旧预设的参数需要手动重调。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div class="foot-note">
+      <b>资料与出处</b><br>
+      效果清单、模块划分、参数与操作流程均取自《MOOER GE200 用户手册》（37 页中文版）；V2.0 固件更新内容参考魔耳官网公告。
+      各效果的「原型设备 / 声音性格 / 测评视频」来自公开网络资料与厂商页面，仅用于说明音色取向。
+      <br><br>
+      <b>商标声明</b>　文中出现的 Fender、Marshall、Mesa Boogie、Orange、Vox、Engl、Diezel、Soldano、Klon、Ibanez、Boss、ProCo、Fulltone、Xotic、Suhr、Dunlop、Electro-Harmonix 等名称与商标归各自公司所有。
+      <b>本页为非官方整理</b>，与魔耳公司无隶属关系。
+    </div>
+    <div class="foot-sig">
+      MOOER GE200 · 全效果图鉴<br>
+      9 MODULES / 152 EFFECTS<br>
+      BUILT AS A SINGLE HTML FILE
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="modal-bg" data-close></div>
+  <div class="modal-card" id="modalCard"></div>
+</div>
+<script>
+﻿/* ============================================================
+   GE200 全效果图鉴 · 交互层
+   ============================================================ */
+const DATA = {"modules":[{"id":"FX","name":"FX/COMP","sub":"哇音 / 压缩","count":8,"color":"#f5a524"},{"id":"DS","name":"DS/OD","sub":"过载 / 失真 / 法兹","count":20,"color":"#ef4b4b"},{"id":"AMP","name":"AMP","sub":"箱头前级模拟","count":55,"color":"#ff7a45"},{"id":"CAB","name":"CAB","sub":"箱体 / IR 模拟","count":26,"color":"#d4b483"},{"id":"NS","name":"NS","sub":"降噪","count":3,"color":"#5bd1d7"},{"id":"EQ","name":"EQ","sub":"均衡","count":4,"color":"#8bc34a"},{"id":"MOD","name":"MOD","sub":"调制 / 滤波 / 移调","count":20,"color":"#a06cff"},{"id":"DLY","name":"DELAY","sub":"延时","count":9,"color":"#37c2ff"},{"id":"RV","name":"REVERB","sub":"混响","count":7,"color":"#ff6fb5"}],"effects":[{"module":"FX","idx":1,"name":"CRY WAH","zh":"基于 DUNLOP GCB95 的哇音效果","origin":"Dunlop Cry Baby GCB95","tagline":"哇音界最通用的标准音","character":"纯模拟电感式哇音，靠 Fasel 电感做 LC 谐振，踏板扫过时一段中高频被窄带抬起、低频略削，音色明亮带鼻音、冲击感强。Q 值固定不可调，扫频约从 450Hz 到 2kHz 以上。只有一个脚踏开关，没有旋钮，全凭脚下行程控制，做大幅“哇—哇”切分时颗粒直白、个性最强。","bestFor":"摇滚、放克、蓝调里需要经典 Cry Baby 音色的乐手","tips":"放效果链最前，接失真之前哇音更干净；用 GE200 表情踏板控 Position，扫频练到跟节拍同步，踩到底留一点高频防发闷。","knobs":[],"videos":[{"title":"Dunlop GCB95 Crybaby Wah Pedal Review by Sweetwater","url":"https://www.youtube.com/watch?v=vKzXJt0dY34"},{"title":"Dunlop CryBaby GCB-95 Wah Pedal Review, Tutorial + Demo","url":"https://www.youtube.com/watch?v=xXwY7AcfdV4"},{"title":"Dunlop Cry Baby GCB-95 | Reverb Demo Video","url":"https://www.youtube.com/watch?v=Wgz8OOwrsuA"}]},{"module":"FX","idx":2,"name":"535 WAH","zh":"基于 DUNLOP Crybaby 535Q 的哇音效果","origin":"Dunlop Cry Baby 535Q Multi-Wah","tagline":"六档扫频可调 Q 的哇音","character":"在 Cry Baby 电感电路上加了六档 RANGE 选择器、可变 Q 和 BOOST 增益。低 Q 时扫频宽而柔，高 Q 时尖峰突出、鼻音重、放克味浓；BOOST 能在哇音响的同时推高电平做独奏。比 GCB95 适应面宽得多，但也更容易把 Q 和增益调过头，变成刺耳的“鸭叫”。","bestFor":"要在同一块哇音上兼顾放克、独奏与低音域的吉他手","tips":"RANGE 放中低档配合失真做节奏，Q 取 12 点偏左更自然；表情踏板行程设满，用踩到底的 BOOST 做乐句收尾。","knobs":["VOLUME","Q","BOOST","RANGE"],"videos":[{"title":"Everything You Need to Know about the Dunlop Cry Baby 535Q Multi Wah","url":"https://www.youtube.com/watch?v=KaubhWqp8iM"},{"title":"Dunlop 535Q Cry Baby Demo and Review","url":"https://www.youtube.com/watch?v=bGFYSYIUMBQ"},{"title":"Dunlop 535Q Cry Baby: The Most Versatile Wah Pedal?","url":"https://www.youtube.com/watch?v=Lq4knEBt3X0"}]},{"module":"FX","idx":3,"name":"AUTO WAH","zh":"基于 MOOER @WAH 的自动哇音效果","origin":"MOOER @Wah Digital Auto Wah","tagline":"一块顶四块的数字自动哇音","character":"数字多模式滤波：LP、BP、HP、SP、TALK 五种滤波形态，AUTO 模式按 SPEED 周期自动扫，TOUCH 模式随拨弦力度开合。RANGE 决定中心频点高低，MODE 同时改变混合比与起音。听感现代、边缘略硬，颗粒整齐划一，适合铺节奏而不抢旋律，TALK 档还能做出廉价说话盒的味道。","bestFor":"放克、迪斯科、Neo-soul 里需要稳定自动哇音的节奏吉他","tips":"放压缩之后、失真之前触发更均匀；AUTO 档用 SPEED 跟 BPM，TOUCH 档把 RANGE 压低一档避免高频啸叫。","knobs":["MODE","RANGE","SPEED/GAIN"],"videos":[{"title":"Mooer @Wah Digital Auto Wah (official)","url":"https://www.youtube.com/watch?v=CH1BFZPjdoY"},{"title":"Mooer @Wah - Review (Musiker TV)","url":"https://www.youtube.com/watch?v=yjBMbQ8whPE"},{"title":"Mooer @wah Demo - IPNaea","url":"https://www.youtube.com/watch?v=zDj4y1CJJ2Y"}]},{"module":"FX","idx":4,"name":"TALK WAH AH","zh":"基于 MOOER RedKid Talk wah 模拟人声 'AH' 哇音效果","origin":"MOOER RedKid Talk Wah","tagline":"踩出人声“啊”的说话哇音","character":"RedKid 不是普通哇音，而是用两组共振峰滤波器模拟人声元音，踏板压力改变的是元音过渡而非简单带通。AH 开口大、喉音厚，像对着麦克风唱“啊”，中频共鸣峰明显。纯直通、压力感应开关，底噪低；但必须脚踩住才保持音色，松脚即旁通，手感更像表情控制而非开关。","bestFor":"做说话盒式独奏、前奏点缀与电子嘻哈风味乐句","tips":"接失真之后、延迟混响之前更有人声感；用 GE200 表情踏板控元音位置，短句点踩比长踩自然。","knobs":[],"videos":[{"title":"MOOER REDKID Talk Wah (official)","url":"https://www.youtube.com/watch?v=C3sMI4nx0ww"},{"title":"MOOER RED KID TALKING WAH PEDAL DEMONSTRATION","url":"https://www.youtube.com/watch?v=fvO0a8inTmo"}]},{"module":"FX","idx":5,"name":"TALK WAH OH","zh":"基于 MOOER RedKid Talk wah 模拟人声 'OH' 哇音效果","origin":"MOOER RedKid Talk Wah","tagline":"圆润“哦”音的人声哇音","character":"同一 RedKid 平台的第二组元音：OH 的共振峰靠下、更圆，嘴唇收拢感强，比 AH 暗一档、尾音更“呜”。滤波 Q 比普通哇音高，扫过时元音形状变化明显，长音滑音特别像人声。同样是压力踏板式，脚离开立即旁通，两种音色靠上电时切换。","bestFor":"氛围、后摇与电子流行里需要人声化铺底的乐手","tips":"配长延迟或板式混响做铺底，输出别推太高；叠八度或和声时先降增益，免得共振峰被放大刺耳。","knobs":[],"videos":[{"title":"[世界最小のワウ?] MOOER REDKID Review","url":"https://www.youtube.com/watch?v=r77gMjx16Gw"},{"title":"Test Wah MOOER REDKID TALKING PEDAL","url":"https://www.youtube.com/watch?v=6vTCa4vv2Gk"}]},{"module":"FX","idx":6,"name":"TOUCH WAH","zh":"基于 MOOER Envelope 自动哇音效果器","origin":"MOOER Envelope Analog Auto Wah","tagline":"力度驱动的模拟包络哇音","character":"100% 模拟包络滤波，没有 LFO，靠拨弦瞬态打开滤波器、再按 DECAY 回落。SENSITIVITY 决定触发难易，Q 决定峰窄峰宽，TONE 整体搬移频段。响应快、带弹性：轻拨几乎不打开，重拨“哇”得很夸张。SENSITIVITY 归零时 TONE 变成固定频点静态滤波，可当半个 EQ 用。","bestFor":"放克扫弦、贝斯 slap 与需要力度表情的演奏","tips":"放失真前动态最灵敏；单线圈比双线圈好触发，先把 SENSITIVITY 调到刚好不误触，再用 DECAY 控制哇音尾巴。","knobs":["SENSITIVITY","Q","DECAY","TONE"],"videos":[{"title":"Mooer Envelope // Analogue Auto Wah Pedal — DEMO","url":"https://www.youtube.com/watch?v=_qKFBeDZCwI"},{"title":"Mooer Envelope - Bass Demo","url":"https://www.youtube.com/watch?v=oz-1K6SryY0"},{"title":"MOOER Envelope Filter Dynamic Auto Wah Featuring Fabio Moreira","url":"https://www.youtube.com/watch?v=88o13DJ8zno"}]},{"module":"FX","idx":7,"name":"YELLOW COMP","zh":"基于 MOOER YELLOW COMP 压缩效果器","origin":"MOOER Yellow Comp","tagline":"光电式温和压缩，几乎无染色","character":"光耦压缩加分立场效应管线路，起音软、释放自然，几乎不改原始瞬态，属于“听得出手感、听不出压缩”的类型。COMP 从轻微润色到乡村式紧实颗粒；EQ 是倾斜式，左旋加厚低频、右旋提亮高频。压缩量大时也不明显吃高频，推 VOLUME 可兼作清音推子。","bestFor":"清音、分解和弦、乡村与放克里要延音又不想丢动态","tips":"放效果链最前、紧接吉他；压缩量 10–11 点做常开的底色，再推 VOLUME 当清音推子用。","knobs":["VOLUME","EQ","COMP"],"videos":[{"title":"Mooer - Yellow Comp - IN DEPTH Demo","url":"https://www.youtube.com/watch?v=3RfhLJoWYFg"},{"title":"Mooer Yellow Comp | Reverb Demo Video","url":"https://www.youtube.com/watch?v=F9ZUNNHrQPo"},{"title":"Great or Garbage? | MOOER Yellow Comp","url":"https://www.youtube.com/watch?v=3Qt5nmOwB9g"}]},{"module":"FX","idx":8,"name":"BLUE COMP","zh":"基于 MOOER BLUE COMP 压缩效果器","origin":"MOOER Blue Comp","tagline":"紧实颗粒的模拟压缩","character":"模拟光电压缩，路线接近 Boss CS 系列，带 Normal／Treble 两模式与 ATTACK 控制：Normal 底噪低、延音长，Treble 强调高频延音，专治分解和弦被埋。相比 Yellow Comp 更“抓紧”，起音更有棱角，压缩感一听就知，能把失真连复段压成一排整齐的颗粒。","bestFor":"需要颗粒整齐的放克扫弦、乡村 Tele 与失真节奏","tips":"放失真前收紧低频、放失真后压平峰值都行；做金属节奏时 ATTACK 稍快、压缩中等，别把拨片冲击全吃掉。","knobs":["COMP","ATTACK","LEVEL"],"videos":[{"title":"Mooer Blue Comp Compressor Micro Pedal (official)","url":"https://www.youtube.com/watch?v=dnFUOttStoI"},{"title":"Mooer Blue Comp","url":"https://www.youtube.com/watch?v=x8AAJDnrCPQ"}]},{"module":"DS","idx":1,"name":"TUBE DR","zh":"基于 B.K. Butler Tubedrive 电子管过载效果器","origin":"B.K. Butler Tube Driver","tagline":"低屏压电子管，醇厚歌唱","character":"真管设计：12AX7 以低屏压、内部升压的方式工作在 9V 供电下，前级由运放推动，后接无源高/低音网络，属软削波而非硬切。增益跨度不大，从中频厚实的轻推到长音绵密的过载。低频偏松不紧，中频饱满温暖，高频顺滑不刺；压缩感明显，拨弦力道被吸住，适合拉长音。","bestFor":"布鲁斯与经典摇滚主音；Eric Johnson、Gilmour 式长音与推子用法","tips":"放在 AMP 模块之前当推子，DRIVE 拧到 9 至 11 点，靠 VOLUME 抬电平；别堆高增益，否则低频发闷。","knobs":["DRIVE","HI","LO","VOLUME"],"videos":[]},{"module":"DS","idx":2,"name":"808","zh":"基于 IBANEZ TS808 过载效果器","origin":"Ibanez TS808 Tube Screamer","tagline":"中频凸起的绿色过载","character":"经典运放过载：JRC4558 双运放做增益级，二极管在反馈回路里对称软削波，削波前先砍掉低频，故低频紧而不糊。TONE 只衰减高频，整体呈 700Hz 附近的中频凸起，增益上限不高，最大也只是密实的节奏失真。动态跟随手感好，是推子而非失真源。","bestFor":"布鲁斯、流行摇滚、Neo-soul；推电子管箱或当轻过载","tips":"DRIVE 常驻 0 至 3 当推子，LEVEL 抬 3 至 6dB 顶 AMP 前级；别用高增益档，会丢低频变薄。","knobs":["DRIVE","TONE","LEVEL"],"videos":[{"title":"给我弹爽了！为什么它是地球上最经典的过载之一？闲聊TS808 我在农村卖吉他 煎饺乐器 IBANEZ单块 依班娜","url":"https://www.bilibili.com/video/BV1gfsZ6LEUg/","dur":"19:56"},{"title":"Ibanez Tube Screamer Overdrive Pro TS808 - How it REALLY Sounds","url":"https://www.youtube.com/watch?v=1PW3Ts3r_Rs"}]},{"module":"DS","idx":3,"name":"PURE BOOST","zh":"基于 MOOER PURE BOOST 效果器","origin":"MOOER Pure Boost","tagline":"干净透明的 20dB 推子","character":"线性放大，没有削波级：低噪声运放做 20dB 以内的纯净增益，再串高/低两段搁架式均衡，各正负 15dB。它不改变波形，只把信号顶得更狠，音色性格取决于后级，推电子管前级会变厚变压缩。低频干净不浑，高频透明，触感与力度完全保留。","bestFor":"给已失真音色加厚度与延音；独奏提音量、清音加空气感","tips":"放链首或 AMP 前，VOLUME 只抬 3 至 6dB 最自然；推高增益音色先把 BASS 收 1 至 2 格防糊。","knobs":["VOLUME","BASS","TREBLE"],"videos":[{"title":"Mooer Pure Boost Micro Pedal (Official)","url":"https://www.youtube.com/watch?v=Em7qZIBU7pQ"},{"title":"MOOER Pure Boost Pedal Demo","url":"https://www.youtube.com/watch?v=wCtDGhN_CRI"}]},{"module":"DS","idx":4,"name":"FLEX BOOST","zh":"基于 MOOER FLEX BOOST 效果器","origin":"MOOER Flex Boost","tagline":"从推子到中增益过载","character":"仿 Xotic AC Booster 结构：运放增益级串联软削波，四钮含独立高低音，增益范围比 Pure Boost 宽得多，可当清推也可当独立过载。声音温暖圆润，中频略前但不夸张，高频带丝滑压缩，低频比 TS 类饱满。手感偏放大器式，回拨琴上音量能自然变干净。","bestFor":"摇滚与 fusion 的万能过载；单块板只带一块失真时","tips":"GAIN 10 点内当推子、2 点后当主失真；配英式中频 AMP 时 TREBLE 收到 11 点以下。","knobs":["VOLUME","GAIN","TREBLE","BASS"],"videos":[{"title":"Mooer Flex Boost pedal review","url":"https://www.youtube.com/watch?v=U-TBnQZAupM"},{"title":"MOOER Flex Boost (clone Xotic AC Booster)","url":"https://www.youtube.com/watch?v=EX4maD09zXU"}]},{"module":"DS","idx":5,"name":"DDRIVE","zh":"基于 BARBER Direct Drive 过载效果器","origin":"Barber Electronics Direct Drive","tagline":"放大器手感的透明过载","character":"Barber 招牌电路：运放多级增益串联二极管软削波，靠局部反馈与滤波把削波修得圆滑，听感不像二极管味。增益从轻微开毛到中高失真，低频结实收紧，中频平顺不尖叫，高频柔和不扎耳。触感极灵敏，拨弦力度与音量钮都能真实反映，属第二通道型过载。","bestFor":"布鲁斯、乡村、经典摇滚；要像音箱的过载而不是音墙","tips":"放链中段、AMP 之前，GAIN 11 点至 1 点最像音箱；用 VOLUME 配平音量，别用 GAIN 补响度。","knobs":["VOLUME","TONE","GAIN"],"videos":[]},{"module":"DS","idx":6,"name":"BLACKRAT","zh":"基于 ProCo Rat 失真效果器","origin":"ProCo RAT 2","tagline":"一颗老鼠，从过载到法兹","character":"LM308 运放配硅二极管对地硬削波，输出端再串可变低通 FILTER。硬削波带来方波般粗粝泛音，增益极大，从轻过载一路到近乎法兹的糊状饱和；低频被耦合电容收掉一部分，中频突出带鼻音。FILTER 顺时针是关高频，高增益时靠它压刺耳。动态偏硬，需靠琴上音量钮变干净。","bestFor":"垃圾摇滚、独立、后朋与 80 年代硬摇滚；Nirvana 式失真","tips":"DISTORTION 过 3 点会糊，建议 10 至 2 点；FILTER 至少 11 点，接 AMP 清音通道最像原机。","knobs":["DISTORTION","FILTER","VOLUME"],"videos":[{"title":"ProCo Rat 2 Distortion Pedal","url":"https://www.youtube.com/watch?v=_wt5L82jrnI"},{"title":"美产90年代Proco Rat2 失真单块效果器 /已售出留念","url":"https://www.bilibili.com/video/BV1jx4y1k72s/","dur":"1:12"}]},{"module":"DS","idx":7,"name":"GREY FAZE","zh":"基于 Dunlop Fuzz Face 法兹效果器","origin":"Dunlop Fuzz Face","tagline":"锗管法兹，回拨即清音","character":"两颗锗晶体管两级直接耦合，无运放无二极管：靠管子自身饱和与偏置漂移产生削波，输入阻抗很低，会与吉他拾音器互动。FUZZ 越大越毛糙、低频越肥厚，音符之间会打嗝；高频带颗粒但不刺。最迷人处是回拨吉他音量钮即变清音，触感随温度变化。","bestFor":"60 年代迷幻、Jimi Hendrix、复古布鲁斯摇滚","tips":"必须放链首紧接吉他，前面别加缓冲；FUZZ 拧满、用琴上音量控动态，配清音 AMP 最正。","knobs":["FUZZ","VOLUME"],"videos":[{"title":"FNC Fuzz Face Silicon BC108 硅管法茲非專業測試一下","url":"https://www.bilibili.com/video/BV1dgYte1ENy/","dur":"15:16"}]},{"module":"DS","idx":8,"name":"MUFFY","zh":"基于 EH Big Muff 法兹效果器","origin":"Electro-Harmonix Big Muff Pi","tagline":"绵密长音的法兹音墙","character":"四只晶体管级联放大，中间两级各有一对二极管在反馈回路削波，形成极长延音；末级是无源音调网络，在低通与高通之间做挖中频的混合，故中频凹陷、两头翘。增益巨大，失真细密如绒，音符互相黏连，压缩感极强，颗粒整齐而不脏。","bestFor":"Shoegaze、Stoner 与 90 年代另类摇滚的音墙","tips":"放链首或失真后皆可，TONE 放 12 点最平衡；配清音 AMP，别叠加其它失真防糊成一团。","knobs":["VOLUME","TONE","SUSTAIN"],"videos":[{"title":"重兽测评-EHX Ram's Head Big Muff Pi 法兹效果器","url":"https://www.bilibili.com/video/BV1S7411K7bK/","dur":"6:28"},{"title":"介绍这块元年大马夫Big Muff fuzz","url":"https://www.bilibili.com/video/BV1AfLEzSEzH/","dur":"0:43"}]},{"module":"DS","idx":9,"name":"MTL ZONE","zh":"基于 BOSS METAL ZONE 效果器","origin":"BOSS MT-2 Metal Zone","tagline":"带参量中频的金属失真","character":"两级增益加二极管削波，增益量极大；最特别的是三段均衡里 MIDDLE 为半参量，MID FREQ 可在 200Hz 至 5kHz 扫频，能把中频挖坑或顶出来。声音紧、颗粒硬，低频收得干净，靠中频扫频做出挖心或鼻音两种极端。高频偏刺，动态被强压缩，属音墙型失真。","bestFor":"90 年代死亡金属、金属核节奏；需要中频雕刻的现代金属","tips":"MID FREQ 扫到 500Hz 附近挖坑最金属；进 AMP 的 FX Return 或清音通道，DIST 别超 2 点。","knobs":["LEVEL","DIST","LOW","MID","MID FREQ","HIGH"],"videos":[{"title":"BOSS MT-2 Metal Zone Distortion | Reverb Demo Video","url":"https://www.youtube.com/watch?v=ihMARdquhqc"},{"title":"BOSS METALZONE - WORST DISTORTION PEDAL EVER?","url":"https://www.youtube.com/watch?v=nxRe99Tjlwg"}]},{"module":"DS","idx":10,"name":"MTL MASTER","zh":"基于 Digitech METAL MASTER 效果器","origin":"DigiTech Metal Master","tagline":"十种数字金属音色一旋钮","character":"纯数字建模失真（DigiTech Audio DNA），不是模拟电路：MORPH 旋钮在十种预设失真之间连续切换，从紧缩的现代金属到松散的复古高增益都有，后接 LOW/HIGH 两段搁架均衡。声音干净、噪声低、延音均匀，但触感比模拟块更平，缺少管子被推开的呼吸感。","bestFor":"居家录音与金属节奏；要多种高增益音色又不想带多块","tips":"在 GE200 里当成品失真用，MORPH 停在 3 至 5 档最实用；后接降噪，HIGH 别过 1 点防刺。","knobs":["LEVEL","LOW","HIGH","GAIN","MORPH"],"videos":[{"title":"Digitech Metal Master - Demo (No Talking)","url":"https://www.youtube.com/watch?v=W4WiEN3FhdE"},{"title":"Digitech X-Series Metal Master guitar distortion effects pedal demo","url":"https://www.youtube.com/watch?v=iRgCXFSd7MQ"}]},{"module":"DS","idx":11,"name":"OBSESSIVE DIST","zh":"基于 Fulltone OCD 失真效果器","origin":"Fulltone OCD Obsessive Compulsive Drive","tagline":"MOSFET 削波的音箱味","character":"以 MOSFET 作为削波元件的过载，配高输入阻抗与运放增益级，整体像把音箱前级推到临界。Drive 从轻推到饱满失真都在可用范围，HP/LP 拨档改变低频厚度与增益量。触感是它的招牌：拨弦力度直接决定失真度，收吉他音量能回到近乎清音。","bestFor":"经典摇滚、流行朋克、后摇；需要一块万能「音箱感」过载的乐手","tips":"放 AMP 前当推子：Gain 9~11 点、Volume 到 unity；配 J800 最像，LP 档低频多，412 箱体要收 Bass。","knobs":["VOLUME","DRIVE","TONE","HP/LP"],"videos":[{"title":"Fulltone OCD V2 Overdrive Pedal Demo（Pro Guitar Studio）","url":"https://www.youtube.com/watch?v=9P2aqSAUmWk"},{"title":"Fulltone OCD V1.7、V2 与 OCD GE 对比试听（That Pedal Show）","url":"https://www.youtube.com/watch?v=lYX8MJt4ulc"}]},{"module":"DS","idx":12,"name":"JIMMY OD","zh":"基于 Paul Cochrane Timmy OD 过载效果器","origin":"Paul Cochrane Timmy Overdrive","tagline":"透明到几乎听不出染色","character":"运放加二极管削波的透明过载，Bass 与 Treble 都是「只减不加」的被动衰减式音调，所以怎么拧都不会糊或刺。Gain 范围不大，胜在把音箱本身的性格放大：轻推给颗粒感，重推给绵密。动态极佳，拨弦力度与音量钮的变化全都写在音色里。","bestFor":"布鲁斯、乡村、独立摇滚；已有好音箱、只想加一层增益的乐手","tips":"当 booster 最合适，Gain 别过 12 点；先用 Treble 削数字味高频再补 Bass；配 AC30 类清音平台最见效。","knobs":["VOLUME","GAIN","BASS","TREBLE"],"videos":[{"title":"【Tubes&Tone】21世纪透明过载鼻祖 - Paul C. Timmy","url":"https://www.bilibili.com/video/BV1BX4y1V7XH/","dur":"12:51"}]},{"module":"DS","idx":13,"name":"FULL DRV","zh":"基于 Fulltone Fulldrive 2 过载效果器","origin":"Fulltone Full-Drive2 MOSFET","tagline":"过载加独立 Boost","character":"Tube Screamer 路线的双踩钉设计：主通道是带中频推举的过载，另一颗踩钉是独立可调的 Clean Boost，可单用也可叠加把前级推爆。Vintage/Flat/MOSFET 拨档改变削波方式与频响，Comp-Cut 打开后压缩感消失、动态更松。中频饱满，solo 时非常出得来。","bestFor":"布鲁斯摇滚、经典摇滚主音；想用一块踩钉直接抬音量的现场乐手","tips":"Boost 侧设 +3~6dB 做 solo 提升；主通道 Gain 压到 10 点内配 J800 最像；Comp-Cut 打开后低频变多。","knobs":["VOLUME","OVERDRIVE","TONE","BOOST"],"videos":[{"title":"Fulltone Full Drive 2 v2 实机试听（Regent Sounds）","url":"https://www.youtube.com/watch?v=51PP1-j5n0o"},{"title":"Full-Drive 2 V2 官方演示（Michael Fuller / Fulltone）","url":"https://www.youtube.com/watch?v=UzIv4aRMJX8"}]},{"module":"DS","idx":14,"name":"SHRED","zh":"基于 Marshall Shredmaster 失真效果器","origin":"Marshall Shredmaster","tagline":"英式高增益，中频可扫","character":"Marshall 九十年代「Master」系列的高增益型号，运放加二极管硬削波，Gain 要到后半段才真正进入失真区。最大特色是 Contour 旋钮，能在中频塌陷与中频凸起之间横扫，一个旋钮就从老派摇滚切到现代金属。低频厚、颗粒粗，压缩感明显，触感偏硬朗。","bestFor":"英式摇滚、垃圾摇滚、九十年代另类；Radiohead 式音墙制造者","tips":"Contour 别拧到底，10~11 点配 UK 箱头最像；Gain 过 2 点会糊，前面加 TIGHT 或 EQ 收低频。","knobs":["VOLUME","GAIN","BASS","CONTOUR","TREBLE"],"videos":[{"title":"Joe Edelmann带来Marshall Shredmaster和其复刻和Oxford Drive的音色对比测评","url":"https://www.bilibili.com/video/BV19N4y1p7uy/","dur":"4:40"}]},{"module":"DS","idx":15,"name":"BeeBee PRE","zh":"基于 Xotic BB Preamp 过载激励效果器","origin":"Xotic BB Preamp","tagline":"两级主动 EQ 的暖过载","character":"运放架构的「前级式」过载，Gain 从几乎纯净的推子一路到饱和失真，靠多级增益与柔软削波衔接。Bass、Treble 是主动式提升/衰减，能大幅改形状而不至于变刺。音色偏厚、带轻微压缩的黏性，中频略前，很适合把清音通道推成过载通道。","bestFor":"流行、fusion、教会乐手；清音平台想要一块万能过载的人","tips":"18V 供电更通透；放 AMP 前当推子，Gain 9 点、Volume 到 unity；Bass 别超 1 点，配高增益箱头会浑。","knobs":["VOLUME","GAIN","BASS","TREBLE"],"videos":[{"title":"Xotic BB Preamp V1.5 过载/助推演示（ChrisPedalDemos）","url":"https://www.youtube.com/watch?v=pfQMy9xHYKE"},{"title":"BB Preamp v1.5 配 Vox AC15 试听（TL Toneworks）","url":"https://www.youtube.com/watch?v=p0vIRhM_xo4"}]},{"module":"DS","idx":16,"name":"BeeBee +","zh":"基于 Xotic BB Plus 过载失真效果器","origin":"Xotic BB Plus","tagline":"两块 BB 装一箱，可切可串","character":"把两套独立的 BB Preamp 电路塞进一个外壳：A、B 通道各有 Volume、Gain、Bass、Treble，可单独踩出，也能让 A 串进 B 做两级堆叠。单通道是厚实温暖的过载，串起来接近高增益失真的密度，同时保留主动 EQ 的塑形余地。动态介于压缩与开放之间。","bestFor":"现场需要一块顶两块、从节奏到主音全覆盖的乐手","tips":"A 通道做节奏、B 通道加 Gain 当主音；串接时压低 A 的 Volume，避免二次过载糊成一团。","knobs":["VOLUME","GAIN","BASS","TREBLE"],"videos":[]},{"module":"DS","idx":17,"name":"RIET","zh":"基于 Suhr Riot 失真效果器","origin":"Suhr Riot Distortion","tagline":"小体积高增益，箱体感强","character":"为清音平台设计的高增益失真，内部多级运放增益加削波，声音像箱头已经被推到饱和。Tone 只做高频收放，核心在 Voicing 三段拨档：不同档改中频结构与增益量，从饱满摇滚节奏到紧凑主音。压缩感强但不糊，低音弦有力度，触感偏整齐。","bestFor":"硬摇滚、现代金属节奏与主音；清音 combo 想直接变高增益的人","tips":"只进清音通道或 IR 前，别叠在已有失真上；Voicing 中档最通用；Tone 过 1 点会刺。","knobs":["DIST","LEVEL","TONE","VOICING"],"videos":[{"title":"Suhr Riot Distortion! Amp-like distortion as it should be（Sasha Ivantic）","url":"https://www.youtube.com/watch?v=2TnTj1kvnyo"},{"title":"Suhr Riot - INSANE Amounts of Gain in a Tiny Pedal（John Nathan Cordy）","url":"https://www.youtube.com/watch?v=BcPB4LUXp4A"},{"title":"Guthrie Govan 试 Suhr Riot Distortion（The Music Zoo）","url":"https://www.youtube.com/watch?v=a7BmTPlTqjM"}]},{"module":"DS","idx":18,"name":"TIGHT DS","zh":"基于 Amptweaker TightRock 失真效果器","origin":"Amptweaker TightRock","tagline":"带 Tight 低切的高增益","character":"Amptweaker 的摇滚型高增益失真，Gain 结构偏「紧」：前置的 Tight 把进入削波级的低频切掉，让低音弦快速、颗粒清晰不糊。三段 EQ 与 Fat/Tight 拨档进一步改低频量与松紧，另带可调噪声门。音色现代干净，压缩感强，适合密集节奏。","bestFor":"现代摇滚、金属节奏、djent 前身；要紧凑低频的录音与现场","tips":"Tight 开大配降弦吉他最见效；Gain 别拧满，用前级 EQ 补；噪声门先关小，否则尾音被切断。","knobs":["GAIN","TONE","VOLUME","TIGHT"],"videos":[{"title":"Amptweaker Tight Rock 评测（Guitar Player Magazine）","url":"https://www.youtube.com/watch?v=yjtPn58h1no"},{"title":"Amptweaker Tight Rock Jr（Mike Hermans）","url":"https://www.youtube.com/watch?v=BMKxbufNHXU"}]},{"module":"DS","idx":19,"name":"FULL DS","zh":"基于 Fulltone GT-500 失真效果器","origin":"Fulltone GT-500","tagline":"纯 FET 两级失真加助推","character":"整块不用运放、不用削波二极管，全靠 9 颗 FET 与 2 颗 MOSFET 逐级放大到失真，动态与音箱感很强。失真侧带电感式中频（内部真有一颗 wah 电感）加 Bass/Treble，能大幅改中频形状；助推侧是独立过载通道。中间 Series 拨档可切换两者先后。","bestFor":"经典摇滚、硬摇滚；喜欢把两块单块串起来折腾的乐手","tips":"先决定 Series 方向：Boost 在前更脏、在后更响；收吉他音量能明显变清音，练动态很好用。","knobs":["VOLUME","DISTORTION","BASS","MID","TREBLE","OVERDRIVE"],"videos":[]},{"module":"DS","idx":20,"name":"GOLD CLON","zh":"基于 Klon Centaur gold 过载效果器","origin":"Klon Centaur Professional Overdrive","tagline":"电荷泵升压的人马过载","character":"最著名的透明过载：内部电荷泵把 9V 抬到约 18V 提高 headroom，双联电位器在加 Gain 时同步混入更多清音，所以低频与拨弦手感始终保留；1N34A 锗二极管做软削波，中频在 800Hz 附近隆起，高频带一点玻璃质感。Gain 极小，靠把音箱推过临界点。","bestFor":"布鲁斯、摇滚、session 乐手；把它当 always-on 推子的人","tips":"Gain 几乎不开才是正确用法；放失真后做润色、放最前当 buffer；Treble 收一点压高频。","knobs":["GAIN","TREBLE","OUTPUT"],"videos":[{"title":"60元成本做一台Klon Centuar人马过载效果器，乐器公司研发工程师，关于klon二极管之谜，专业级无脑补碎碎念","url":"https://www.bilibili.com/video/BV12SNq6wEZ8/","dur":"1:45"}]},{"module":"AMP","idx":1,"name":"65 US DX","zh":"基于 Fender 65 Deluxe Reverb 音箱前级部分","origin":"Fender '65 Deluxe Reverb（Blackface，单通道）","tagline":"22瓦黑脸甜清音","character":"黑脸 Deluxe Reverb：22W，两只 6V6 配 GZ34 胆整流，单通道两级 12AX7，只有音量与高低音。胆整流带来压缩感，头顶空间大却不死板，低频松而不肥，中频略靠后，高频丝绒般亮。音量过四开始自然破音，颗粒粗朴带回弹，手感偏软。","bestFor":"布鲁斯、乡村、复古摇滚；Bon Jovi、John Mayer 式甜失真","tips":"GAIN 3-4 清音、5-6 微破；BASS 收防轰，TREBLE 4-5，PRES 不过 5。配 1x12 黑脸 CAB。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[{"title":"Fender '68 Custom Deluxe Reverb vs '65 Deluxe Reverb reissue","url":"https://www.bilibili.com/video/BV1Js411F7PD/","dur":"2:59"}]},{"module":"AMP","idx":2,"name":"65 US TW","zh":"基于 Fender 65 Twin Reverb 音箱前级部分","origin":"Fender '65 Twin Reverb（Blackface，单通道）","tagline":"85瓦的清音地板","character":"黑脸 Twin Reverb：85W，四只 6L6GC 推 2×12，晶体管整流，故低频极紧、瞬态快、几乎不压缩。单通道仅两级 12AX7，靠 Bright 开关调明暗。清音头顶空间巨大，中频平直略薄，高频通透如玻璃；要它破音得把音量拧满，实为著名干净平台，手感硬朗。","bestFor":"乡村、爵士、放克与需要巨大清音平台的场合","tips":"GAIN 2-3 当地基，BASS 3、MID 5、TREBLE 5-6，PRES 到 6。CAB 选 2x12，不必加推子。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[{"title":"【手机直录】听听fender 65 twin reverb的清音","url":"https://www.bilibili.com/video/BV1gZ4y1A7K1/","dur":"1:06"}]},{"module":"AMP","idx":3,"name":"59 US BASS","zh":"基于 Fender 59 Bassman 音箱前级部分","origin":"Fender '59 Bassman（5F6-A，Normal/Bright 双通道）","tagline":"四只十寸的鼻祖","character":"59 年 5F6-A Bassman：45W，两只 5881 配 GZ34 胆整流，推 4×10 开背箱，Normal 与 Bright 两通道共四级 12AX7，无主音量。低频弹、下潜不深却有弹簧感，中频厚实带鼻音，高频顺滑。音量过五就自然过载，颗粒粗、咬字清楚，是 Marshall 的原型。","bestFor":"布鲁斯、摇滚根源、六十年代英伦入侵；Buddy Guy 音色","tips":"GAIN 4-6 走布鲁斯破音，BASS 4、MID 6 补厚，TREBLE 4，PRES 3-4。CAB 配 4x10 风格。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":4,"name":"US SONIC","zh":"基于 Fender Super Sonic 音箱前级部分","origin":"Fender Super-Sonic 60（Vintage/Burn 双通道）","tagline":"Fender 也会咬人","character":"Super-Sonic 60：60W，两只 6L6GC 推 1×12，晶体管整流，双通道。Vintage 走黑脸清音，甜美开阔；Burn 再叠两级增益带独立 EQ，中频前推、低频收紧，饱和后仍留弦轮廓。清音软、失真紧，是套着 Fender 外壳的现代箱。","bestFor":"流行摇滚、现代布鲁斯、单机走清音到失真","tips":"Vintage GAIN 3-4 当清音，Burn GAIN 6 起。BASS 4-5、MID 5、TREBLE 5。CAB 用 1x12。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":5,"name":"US BLUES CL","zh":"基于 Fender Blues Deluxe 音箱前级部分的清音通道","origin":"Fender Blues Deluxe（Clean 清音通道）","tagline":"40瓦的美式甜清音","character":"Blues Deluxe：40W，两只 6L6 推 1×12 开背箱，晶体管整流，Clean 与 Drive 共用高低音。Clean 为两级 12AX7，清音比黑脸更厚暖：低频有肉、中频饱满靠前、高频收一点，属圆润美式。余量大，音量到五才轻微破，适合当平台。","bestFor":"布鲁斯、灵魂乐、流行摇滚的清音底座；SRV 式平台","tips":"GAIN 2-4 保清音，BASS 4、MID 5 补暖，TREBLE 4-5，PRES 4。配 1x12 开背 CAB 加 OD。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":6,"name":"US BLUES OD","zh":"基于 Fender Blues Deluxe 音箱前级部分的过载通道","origin":"Fender Blues Deluxe（Drive 过载通道）","tagline":"一脚踩进布鲁斯过载","character":"Blues Deluxe 的 Drive 通道：Clean 前级后再串一级 12AX7，共用 EQ 与主音量。过载偏膏状，中低频厚、颗粒圆滑不刺，高频柔化、低频略松。增益从轻度过载到中高失真，再上去会糊、压缩大，属老派布鲁斯过载；手感宽容。","bestFor":"布鲁斯过载、复古摇滚节奏、七十年代硬摇滚","tips":"GAIN 4-6 最像原箱，过 7 会糊；BASS 3-4，MID 6 提咬字，TREBLE 4。配 1x12 CAB。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":7,"name":"J800","zh":"基于 Marshall JCM800 音箱前级部分","origin":"Marshall JCM800 2203（单通道，带主音量）","tagline":"80年代摇滚标准答案","character":"JCM800 2203：100W，四只 EL34 推 4×12，晶体管整流，单通道带主音量，前级三级 12AX7 直接削波，靠 GAIN 与 MASTER 配比。低频紧实有弹性，中频略凹而咬字锋利，高频带砂纸颗粒。增益从 AC/DC 式 crunch 到八十年代重金属，手感直接。","bestFor":"硬摇滚与八十年代重金属；Slash、Zakk Wylde 式 riff","tips":"GAIN 5-7 走 crunch，8 以上配 OD 做金属；BASS 4、MID 6、TREBLE 5-6，PRES 5。配 4x12。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[{"title":"【天线吉他实验室】我的必备箱头JCM800 2203的个人使用经验分享，定义经典80年代重型摇滚的传奇Marshall音色","url":"https://www.bilibili.com/video/BV1zZ4y157cH/","dur":"8:06"},{"title":"4台marshall电子管箱头盲听大比拼/JMP1959/JCM800/JCM2000/JVM410/ORIGIN EFFECTS/Quad cortex","url":"https://www.bilibili.com/video/BV1vw411c72N/","dur":"7:34"}]},{"module":"AMP","idx":8,"name":"J900","zh":"基于 Marshall JCM900 音箱前级部分","origin":"Marshall JCM900 4100 Dual Reverb（双通道）","tagline":"更凶更干的900","character":"JCM900 4100 Dual Reverb：100W，四只 EL34，晶体管整流，Clean 与 Overdrive 双通道加弹簧混响，前级靠二极管削波辅助增益。比 800 更现代：低频紧硬、中频平、高频亮利，增益更大更均匀。手感偏硬、压缩强，细腻度不如纯管削波。","bestFor":"九十年代硬摇滚、流行金属、朋克；需稳定高增益现场","tips":"GAIN 6-7 就足，别硬推；BASS 4、MID 5、TREBLE 5，PRES 4-5 压高频。配 4x12 V30。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":9,"name":"PLX 100","zh":"基于 Marshall Plexi 100 音箱前级部分","origin":"Marshall 1959 Super Lead 100（Plexi，无主音量）","tagline":"没有主音量的野兽","character":"1959 Super Lead Plexi：100W，四只 EL34，早期 GZ34 胆整流，Bright 与 Normal 两通道共四级 12AX7，无主音量，只能拧大音量破音。清音中频饱满带木头味、低频宽松；过六进入经典 plexi 过载，颗粒大、高频带金属光泽，手感极有弹性。","bestFor":"六十至七十年代硬摇滚；Hendrix、Page、早期 AC/DC","tips":"GAIN 6-8 才出味，BASS 3-4 防糊、MID 7、TREBLE 5，PRES 5-6。CAB 选 4x12 绿背。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[{"title":"4台marshall电子管箱头盲听大比拼/JMP1959/JCM800/JCM2000/JVM410/ORIGIN EFFECTS/Quad cortex","url":"https://www.bilibili.com/video/BV1vw411c72N/","dur":"7:34"}]},{"module":"AMP","idx":10,"name":"E650 CL","zh":"基于 Engl E650 音箱前级部分的清音通道","origin":"ENGL E650 Ritchie Blackmore Signature 100（Clean 通道）","tagline":"德式干净，冷而宽","character":"ENGL E650：100W，四只 6L6GC 配四只 ECC83，源自 Savage 架构，分 Clean/Crunch/Soft Lead/Heavy Lead，带 Bright 与 Contour。6L6 让清音更宽：低频紧深、中频平冷、高频透亮无 Fender 的甜。","bestFor":"硬摇滚与金属清音段落、极干净的分解和弦","tips":"GAIN 2-3 保干净，BASS 5、MID 5、TREBLE 5-6，PRES 5。配 2x12 或 4x12 现代 CAB，别配绿背。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":11,"name":"E650 DS","zh":"基于 Engl E650 音箱前级部分的失真通道","origin":"ENGL E650 Ritchie Blackmore Signature 100（Lead 通道）","tagline":"德式高增益的锋利","character":"E650 的 Lead 侧：四只 ECC83 叠出多级增益，配 Lo/Hi Gain、Contour 塑形与 Lead Presence。6L6 让低频紧实、下潜快，中频被 Contour 推到咬人位置，高频锐利带金属砂。增益从经典摇滚覆盖到现代金属，音符分离度高，手感偏硬精准。","bestFor":"新古典金属、硬摇滚 solo；Blackmore 式快速乐句","tips":"GAIN 5-7，Contour 别全推；BASS 4、MID 6、TREBLE 5，PRES 4-5。配 V30 4x12 加 TS。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":12,"name":"POWERBELL CL","zh":"基于 Engl E645 音箱前级部分的清音通道","origin":"ENGL Powerball E645（Clean 通道）","tagline":"为金属准备的干净底","character":"ENGL Powerball E645：100W，四只 6L6GC 加四只 ECC83，四段（Clean/Crunch/Lead1/Lead2），带 Bright、Bottom 与 Depth Punch。Clean 异常干净有弹性，低频深而不松、中频略凹、高频清楚。","bestFor":"现代金属清音、氛围分解和弦、djent 与 progressive","tips":"GAIN 2-3，BASS 5-6 加深度、MID 4-5、TREBLE 5，PRES 5。配 4x12 V30，低频别推太满。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":13,"name":"POWERBELL DS","zh":"基于 Engl E645 音箱前级部分的失真通道","origin":"ENGL Powerball E645（Lead 1 / Lead 2 通道）","tagline":"低频怪兽，金属标配","character":"Powerball 的 Lead 1/2：增益级数更多更密，配 Middle Voiced 与 Depth Punch 塑形。低频极大且结实、下潜极深，中频刻意留凹槽让降弦 riff 有空隙，高频锐、attack 极快。覆盖现代硬摇滚到极端金属，饱和极高仍保分离；手感硬。","bestFor":"现代金属、金属核、djent、降弦 riff 与极端金属","tips":"GAIN 6-7 已饱和，MID 4 留凹槽、BASS 5、TREBLE 5-6，PRES 4。配 V30 4x12，加 TS808 收紧。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":14,"name":"BLACKNIGHT CL","zh":"基于 Engl E650 Blackmore 签名款音箱前级清音通道","origin":"ENGL Ritchie Blackmore Signature E650（，Blacknight 清音通道）","tagline":"黑马签名款的亮清音","character":"Blacknight 取样自 ENGL Blackmore 签名款，即 E650 平台：6L6 声底配四只 ECC83，取 Clean 侧并带 Bright。与 E650 CL 同源，但取样更靠前级轻推：清音更亮、拨片攻击更强，低频略收、中频更靠前。头顶空间大、压缩少，适合当干净画布。","bestFor":"硬摇滚清音、八十年代金属分解、需明亮 attack 的 funk","tips":"GAIN 3 起，TREBLE 5-6 提 attack，BASS 4、MID 5，PRES 5。配 4x12 或 2x12，前面加压缩。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":15,"name":"BLACKNIGHT DS","zh":"基于 Engl E650 Blackmore 签名款音箱前级失真通道","origin":"ENGL Ritchie Blackmore Signature E650（，Blacknight 失真通道）","tagline":"深紫乐队的锋利失真","character":"Blacknight 失真侧：在 Blackmore 平台 Lead 结构上再推增益，取样偏向 Heavy Lead 加 Bright 开启。低频紧、中频带明显鼻腔推挤、高频锐利有金属光泽，音符头特别清楚。增益比 E650 DS 更凶，饱和后仍留弦轮廓；手感紧而略欠圆润。","bestFor":"八十年代重金属与新古典速弹；Rainbow、Deep Purple","tips":"GAIN 5-7，MID 6 推鼻腔感，TREBLE 5、BASS 4，PRES 4。配 V30 4x12，加 delay 做 solo。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":16,"name":"MARKIII CL","zh":"基于 Mesa Boogie MARK III 音箱前级部分的清音通道","origin":"Mesa Boogie Mark III（R1 清音通道，Simul-Class）","tagline":"加州清音，肥而圆","character":"Mesa Boogie Mark III：Simul-Class 输出（常见 2×6L6 加 2×EL34，约 75-85W），R1/R2/R3 三通道，可选五段图示 EQ。R1 清音以肥圆温暖著称：低频厚而不散、中频饱满、高频顺滑略暗，头顶空间不如 Fender 大但更有肉，手感柔和。","bestFor":"融合爵士、布鲁斯、八十年代流行金属清音；Santana","tips":"GAIN 3-4，BASS 3-4 防糊、MID 5-6、TREBLE 5，PRES 5。配 1x12 开背 CAB，EQ 拉低 80Hz。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":17,"name":"MARKIII DS","zh":"基于 Mesa Boogie MARK III 音箱前级部分的失真通道","origin":"Mesa Boogie Mark III（R3 Lead 通道）","tagline":"Santana 的歌唱失真","character":"Mark III 的 R3 Lead：前级多级增益叠加，可配五段图示 EQ 塑形。失真以歌唱性闻名：中频厚且突出、低频紧、高频圆润不刺，延音长、颗粒连成片，solo 时像内置压缩一样顺滑。增益从中增益布鲁斯覆盖到高增益金属，手感偏软，很吃揉弦。","bestFor":"融合爵士摇滚 solo、拉丁摇滚；Santana 与 Petrucci","tips":"GAIN 6-7 最像原机，MID 7 推歌唱感，BASS 4、TREBLE 5，PRES 5。配 EVM 风格 1x12，加压缩。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":18,"name":"MARKV CL","zh":"基于 Mesa Boogie MARK V 音箱前级部分的清音通道","origin":"Mesa Boogie Mark V（Ch1：Clean / Fat / Tweed）","tagline":"九种模式的全能清音","character":"Mark V：90W，四只 6L6 走 Simul-Class（可换 EL34），三通道九模式，Ch1 分 Clean、Fat、Tweed。清音比 Mark III 更通透：低频干净、中频平直、高频更开，解析力提升。Fat 加厚低频与增益，Tweed 模拟老 Fender 的松软压缩。","bestFor":"全能清音平台、融合与流行、需极高解析的分解和弦","tips":"Clean 模式 GAIN 3，Fat 模式 GAIN 4；BASS 4、MID 5、TREBLE 5，PRES 5。配 2x12。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[{"title":"“美式夹心！”-铁人测评Mesa Boogie Mark V 25/ LoneStar","url":"https://www.bilibili.com/video/BV1t4411p7VB/","dur":"20:47"}]},{"module":"AMP","idx":19,"name":"MARKV DS","zh":"基于 Mesa Boogie MARK V 音箱前级部分的失真通道","origin":"Mesa Boogie Mark V（Ch3：IIC+ / Mark IV / Extreme）","tagline":"IIC+ 到 Extreme","character":"Mark V 的 Ch3 含 IIC+、Mark IV、Extreme 三模式，四只 6L6 输出。IIC+ 是八十年代金属圣杯：中频紧实带哇感、低频极紧、高频锐利有颗粒；Mark IV 更厚更饱和，Extreme 把低频与增益推满。attack 极快，配五段 EQ 可做勺形。","bestFor":"前卫金属、现代金属节奏与 solo；Dream Theater 音色","tips":"GAIN 6-7，MID 5-6 保咬字、BASS 3-4 防浑，TREBLE 5-6，PRES 4。配 V30 4x12，加 TS 收紧。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":20,"name":"TRI REC CL","zh":"基于 Mesa Boogie Triple Rectifier 的清音通道","origin":"Mesa Boogie Triple Rectifier（Ch1 Clean / Pushed）","tagline":"150瓦的美式大干净","character":"Triple Rectifier：150W，六只 6L6，硅二极管整流而非胆整流，三通道，Ch1 为 Clean 与 Pushed。清音极宽大、头顶空间惊人：低频深而干净、中频平、高频明亮通透，几乎不压缩。Pushed 加一点前级增益做毛边，功率巨大让它始终从容。","bestFor":"另类摇滚、后摇、需巨大清音墙的现场；氛围音色","tips":"GAIN 2-3，BASS 4-5 别贪、MID 5、TREBLE 5，PRES 5。配 4x12 V30，音量开大有惊喜。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":21,"name":"TRI REC DS","zh":"基于 Mesa Boogie Triple Rectifier 的失真通道","origin":"Mesa Boogie Triple Rectifier（Ch3：Raw / Vintage / Modern）","tagline":"现代金属的一堵墙","character":"Triple Rectifier 的 Ch3 含 Raw、Vintage、Modern，六只 6L6 提供 150W 余量，硅整流让低频硬且快。Modern 是招牌：低频厚如墙、中频深深凹陷、高频带砂砾，增益极高且饱和，刷弦有推土机感。手感硬、压缩大，多轨叠加极占空间。","bestFor":"金属核、后硬核、现代金属节奏；Korn、Lamb of God","tips":"GAIN 6-7 足够，BASS 3 减浑、MID 3-4 留凹槽、TREBLE 5，PRES 4。配 V30 4x12，加 TS 收紧。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[{"title":"80s流行金属上古神器/ADA mp1电子管机架前级/Mesa双整流/peavey6505/MARSHALL JCM2000","url":"https://www.bilibili.com/video/BV1jw411e7y7/","dur":"13:21"}]},{"module":"AMP","idx":22,"name":"ROCK VRB CL","zh":"基于 Orange Rockerverb 音箱前级部分的清音通道","origin":"Orange Rockerverb 100 MKIII（Clean 通道）","tagline":"橘子味的厚清音","character":"Orange Rockerverb 100：100W，四只 EL34 推 4×12，晶体管整流，Clean 与 Dirty 双通道加弹簧混响，前级四只 ECC83。清音是英式厚而暗：低频丰满带木头味、中频浓稠靠前、高频收得早且圆润。头顶空间中等，音量推大会提前破音，手感黏。","bestFor":"复古摇滚、stoner、doom、英伦摇滚；QOTSA 式音色","tips":"GAIN 4-5 得微破清音，BASS 5、MID 6、TREBLE 4，PRES 3-4。配 4x12 V30 或绿背，前面加 fuzz。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":23,"name":"ROCK VRB DS","zh":"基于 Orange Rockerverb 音箱前级部分的失真通道","origin":"Orange Rockerverb 100 MKIII（Dirty 通道）","tagline":"橙皮厚墙式中高增益","character":"4×ECC83 加 2×ECC81 前级，2×EL34 后级 50W，可切 25W。失真通道增益级多，中频厚实前凸，低频松而有体积，高频圆钝不刺；从经典摇滚到现代金属都有余量，手感发黏、延音长，拨弦力度仍能分辨。","bestFor":"石人摇滚、现代金属、Queens of the Stone Age 式厚音墙","tips":"GAIN 10–11 点已足，BASS 不超 11 点防糊，MID 12–1 点，TREBLE 11 点；配 CITRUS 412。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":24,"name":"CITRUS 30","zh":"基于 Orange AD30 音箱前级部分","origin":"Orange AD30（单通道前级）","tagline":"EL84 奶油英式失真","character":"30W、4×EL84 后级配 GZ34 胆整流，前级两级增益、不靠堆叠。清音圆润带鼻音，中频靠前，低频不紧但有弹性，高频柔和带绒感；音量推大后进入饱满过载，压缩自然，靠手上力度控制脏度。","bestFor":"英式摇滚、蓝调摇滚、Oasis 式刷弦","tips":"GAIN 过 12 点才脏，BASS 10–11 点、MID 1 点、TREBLE 11–12 点；配 CITRUS 212，前加 TS。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[{"title":"【Tubes&Tone】复古英国声 Orange AD30","url":"https://www.bilibili.com/video/BV1UP4y187za/","dur":"9:04"}]},{"module":"AMP","idx":25,"name":"CITRUS 50","zh":"基于 Orange OR50 音箱前级部分","origin":"Orange OR50（单通道前级）","tagline":"粗粝复古英式咆哮","character":"50W、2×EL34、晶体整流，单通道、增益结构简单直接。中低频厚而毛糙，高频带颗粒感的咬，清音头不算大但冲击强；轻推到浓密失真过渡自然，手感硬朗，音量与拨弦力度反馈明显。","bestFor":"复古硬摇滚、石人摇滚、Led Zeppelin 式粗节奏","tips":"GAIN 12 点最像原箱，BASS 11 点、MID 1 点、TREBLE 12 点、PRES 略降；配 CITRUS 412。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":26,"name":"SLOW 100 CR","zh":"基于 Soldano SLO-100 音箱前级部分的 Crunch 通道","origin":"Soldano SLO-100（Crunch 通道）","tagline":"改装 Plexi 式脆响","character":"100W、4×6L6 后级，前级多级 12AX7 级联，音调网络置于增益级之后以保住高频。Crunch 增益适中，中频集中、低频紧实、高频开阔带亮泽；手感直接，拨弦细节清楚，像被改装过的 Plexi 节奏声。","bestFor":"80 年代硬摇滚、Van Halen 式节奏与独奏","tips":"GAIN 10–12 点做节奏，BASS 12 点、MID 1 点、TREBLE 12 点；配 SLOW 412，前加清推可提紧度。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":27,"name":"SLOW 100 DS","zh":"基于 Soldano SLO-100 音箱前级部分的失真通道","origin":"Soldano SLO-100（Overdrive 通道）","tagline":"丝滑高增益的传奇","character":"同样 4×6L6、100W，Overdrive 通道比 Crunch 多两级增益，饱和高却保住音符分离。中频饱满前凸，低频紧而有弹性，高频顺滑不刺；手感会唱、延音长，失真结构细密，是九十年代高增益的参照。","bestFor":"高增益独奏、硬摇滚与融合、Steve Vai 式延音","tips":"GAIN 11–1 点，BASS 11 点防浑、MID 12–1 点、TREBLE 11 点、PRES 12 点；配 SLOW 412。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":28,"name":"DR.ZEE 18 JR","zh":"基于 DR.Z Maz18 Jr 音箱前级部分","origin":"Dr. Z Maz 18 Jr（MAZ 18 NR 单通道前级）","tagline":"EL84 灵动咬字","character":"18W、2×EL84 阴极偏压、5AR4 胆整流。前级增益不高，清音透亮有弹性，中频略凹、低频紧凑不肥，高频带 EL84 的甜亮；推大后进入带咬的过载，动态范围宽，靠拨弦与音量控制脏度。","bestFor":"乡村、蓝调、独立摇滚、Brad Paisley 式清亮","tips":"GAIN 12 点内清音，过 2 点才失真；BASS 11 点、MID 12 点、TREBLE 11–12 点；配 DR.ZEE 112。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":29,"name":"DR.ZEE RECK","zh":"基于 DR.Z Z-Wreck 音箱前级部分","origin":"Dr. Z Z-Wreck（单通道前级）","tagline":"Wreck 式爆裂感应","character":"30W 级、4×EL84 后级、5AR4 整流，3×12AX7 前级。清音通透有空气感，中频饱满、低频结实，高频亮而不刺；增益上升极快，12 点后迅速进入浓烈过载，对拨弦力度与琴上音量极其敏感。","bestFor":"蓝调摇滚、独立摇滚、Trainwreck 爱好者","tips":"GAIN 从 10 点试起，变化极敏感；BASS 11 点、MID 12 点、TREBLE 11 点；配 DR.ZEE 212，慎加推子。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":30,"name":"JET 100H CL","zh":"基于 Jet City JCA100H 音箱前级部分的清音通道","origin":"Jet City JCA100H（Clean 通道）","tagline":"Soldano 血统平价清音","character":"100W、4×6L6 后级，Soldano 设计的双通道电路。清音 headroom 大，低频干净紧实，中频平直略暖，高频明亮不刺；高音量下仍不易破音，适合当单块平台，手感偏硬朗、反应快。","bestFor":"单块平台、摇滚清音、预算有限的现场","tips":"GAIN 9–11 点保干净，BASS 12 点、MID 12 点、TREBLE 12 点；配 1960 412，前接失真块很合适。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":31,"name":"JET 100H OD","zh":"基于 Jet City JCA100H 音箱前级部分的过载通道","origin":"Jet City JCA100H（Overdrive 通道）","tagline":"平价 SLO 式高增益","character":"与清音共用 4×6L6 后级和音调网络，过载通道多一级增益。中频突出、低频紧实，高频带细颗粒，失真密度接近 SLO 但更直接、少些丝滑；GAIN 覆盖经典摇滚到 Thrash 的范围。","bestFor":"金属、硬摇滚、预算型高增益录音室","tips":"GAIN 11–1 点，BASS 11 点、MID 1 点、TREBLE 12 点；配 SLOW 412 或 1960 412，降噪必开。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":32,"name":"JAZZ 120","zh":"基于 Roland JC-120 音箱前级部分","origin":"Roland JC-120 Jazz Chorus（前级）","tagline":"晶体管水晶冷清音","character":"120W 全晶体管、原箱 2×12，没有胆机压缩。前级极干净，低频紧、下潜一般，中频平直略前，高频冷亮带玻璃感；几乎不自然过载，失真交给踏板，手感瞬时、忠实反映演奏。","bestFor":"爵士、后摇、New Wave、Andy Summers 式合唱清音","tips":"GAIN 压低，BASS 12 点、MID 12 点、TREBLE 11–12 点防刺；配 JAZZ 212，后接 CHORUS。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":33,"name":"UK30 CL","zh":"基于 Vox AC30 音箱前级部分清音设置","origin":"Vox AC30（Top Boost 清音设置）","tagline":"英式钟声 EL84 清音","character":"30W、4×EL84、GZ34 胆整流，Top Boost 通道带独立高、低频。清音通透带钟声泛音，中频略凹、低频不肥，高频亮而有咬；音量过半后自然压缩，进入甜美的边缘过载，手感弹性十足。","bestFor":"英伦入侵、The Beatles 与 Queen 式清音刷弦","tips":"GAIN 10–11 点，BASS 11 点、MID 12 点、TREBLE 11 点（过高会刺）；配 UK 212。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[{"title":"【4K】见证小编渣技术 - 用过载推一把前级开满的 VOX AC10C1, AC15C1, AC30C2 CVR限量版 - PRS CE24","url":"https://www.bilibili.com/video/BV1o6421f7UN/","dur":"1:44"}]},{"module":"AMP","idx":34,"name":"UK30 OD","zh":"基于 Vox AC30 音箱前级部分过载设置","origin":"Vox AC30（过载设置）","tagline":"钟声过载的英伦咬","character":"同为 4×EL84 后级，前级推得更深。过载时中频转饱满、低频略松，高频仍保 chime 但带刺；压缩感强，音符彼此交融，适合和弦刷奏；GAIN 过高会糊，要靠 TREBLE 与音量拉开层次。","bestFor":"英伦摇滚、Britpop、R.E.M. 式 jangle 过载","tips":"GAIN 1–2 点，BASS 10–11 点、MID 1 点、TREBLE 11 点；配 UK 212，前面可加清推。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[{"title":"【4K】见证小编渣技术 - 用过载推一把前级开满的 VOX AC10C1, AC15C1, AC30C2 CVR限量版 - PRS CE24","url":"https://www.bilibili.com/video/BV1o6421f7UN/","dur":"1:44"}]},{"module":"AMP","idx":35,"name":"HWT 103","zh":"基于 Hiwatt DR-103 音箱前级部分","origin":"Hiwatt DR-103 Custom 100（前级）","tagline":"铁塔般的干净冲击","character":"100W、4×EL34、晶体整流配 Partridge 变压器，双通道 Normal/Brilliant。清音 headroom 极大，低频紧实有力，中频平直，高频清晰不刺；几乎不压缩，冲击感强，是 The Who 式巨响的根基。","bestFor":"经典摇滚、The Who 与 Pink Floyd 式大动态清音","tips":"GAIN 压低，BASS 12 点、MID 12 点、TREBLE 12 点；配 HWT 412，靠音量与推子做脏度。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":36,"name":"PV 5050 CL","zh":"基于 Peavey 5150 音箱前级部分的清音通道","origin":"Peavey 5150（Rhythm 通道清音设置）","tagline":"硬朗直接的美式清音","character":"120W、4×6L6 后级、晶体整流，前级多级 12AX7 级联。清音 headroom 大但声音偏硬，低频紧、中频平，高频清晰偏亮；不像 Fender 那样柔，颗粒分明，推大后带轻微粗糙。","bestFor":"现代摇滚清音、金属清音段、单块平台","tips":"GAIN 9–10 点保干净，BASS 11 点、MID 12 点、TREBLE 11 点；配 PV 5050 412，可加压缩。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":37,"name":"PV 5050 DS","zh":"基于 Peavey 5150 音箱前级部分的失真通道","origin":"Peavey 5150（Lead 通道）","tagline":"Brown Sound 标尺","character":"同为 120W、4×6L6 后级，Lead 通道五级增益级联，带 resonance 与 presence。低频紧而猛，中频凹出金属勺形，高频锐利；增益极大仍保音符边界，手感快速、压迫感强，是现代金属的参照。","bestFor":"金属核、Thrash、Machine Head 式现代金属节奏","tips":"GAIN 11–1 点已够，BASS 11 点、MID 10 点、TREBLE 12 点、PRES 12 点；配 PV 5050 412。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":38,"name":"REGAL TONE CL","zh":"基于 Tone King Falcon 音箱前级部分的 Rhythm 通道","origin":"Tone King Falcon（Rhythm 通道，12W 1×10）","tagline":"黑面式温润小清音","character":"12W、6V6 后级、1×10 箱体，内置衰减。Rhythm 为黑面风格：清音温暖圆润，低频略松、中频自然，高频柔顺不刺；headroom 小，音量一大就进入边缘破音，手感软而有弹性。","bestFor":"复古流行、乡村、小音量录音室清音","tips":"GAIN 10 点内最干净，BASS 12 点、MID 12 点、TREBLE 11 点；配 REGAL TONE 110，借衰减开大。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":39,"name":"REGAL TONE Od1","zh":"基于 Tone King Falcon 音箱前级部分的 Tweed 通道","origin":"Tone King Falcon（Tweed 通道）","tagline":"Tweed 中频的粗布脏","character":"同一 12W、6V6 后级，Tweed 档改变前级音调与增益结构。中频明显凸起，低频收紧，高频带纸盆般的粗糙；增益中等，破音颗粒大而松，像老 Fender 被推爆，手感直接、少有压缩。","bestFor":"芝加哥蓝调、复古摇滚、Neil Young 式粗粒","tips":"GAIN 12–2 点，BASS 11 点、MID 1 点、TREBLE 11 点；配 REGAL TONE 110，少加推子留原味。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":40,"name":"REGAL TONE Od2","zh":"基于 Tone King Falcon 音箱前级部分的 Lead 通道","origin":"Tone King Falcon（Lead 通道）","tagline":"小箱体的大增益歌唱","character":"Lead 档在 Tweed 基础上再提增益与中高频。失真饱满绵密，中频靠前、低频紧，高频亮而不刺；虽只有 12W，压缩与延音却足，手感会唱，适合把独奏推到最前。","bestFor":"蓝调摇滚独奏、经典摇滚主音音色与连奏","tips":"GAIN 1–3 点，BASS 11 点、MID 12 点、TREBLE 11 点；配 REGAL TONE 110，后接少量延时。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":41,"name":"CAROL CL","zh":"基于 Two Rock Coral 音箱前级部分的清音通道","origin":"Two-Rock Coral（清音通道，50W 版）","tagline":"贵族级黑面清音","character":"50W、2×6L6，双通道共享 EQ、级联增益结构，另有 100W 版。清音通透细腻，低频饱满带回弹，中频平顺，高频华丽有空气感；headroom 大，手感灵敏，音量与拨弦层次分明。","bestFor":"融合爵士、蓝调、John Mayer 式清音","tips":"GAIN 10 点内，BASS 12 点、MID 12 点、TREBLE 11–12 点；配 TWO STONES 212，后接板式混响。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":42,"name":"CAROL OD","zh":"基于 Two Rock Coral 音箱前级部分的过载通道","origin":"Two-Rock Coral（过载通道）","tagline":"由清音延伸的绵密过载","character":"过载是清音通道的级联延伸，而非独立 Lead 通道。中频厚而不挤，低频保持紧实，高频圆润；增益中等偏多，失真细密、动态保留好，收小琴上音量即可回到清音，两通道衔接自然。","bestFor":"蓝调摇滚、融合独奏、Dumble 式歌唱音色","tips":"GAIN 12–2 点，BASS 11 点、MID 12 点、TREBLE 11 点；配 TWO STONES 212，可叠清推。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":43,"name":"CARDEFF","zh":"基于 Two Rock Cardiff 音箱前级部分","origin":"Two-Rock Cardiff（15W 单通道前级）","tagline":"英式 chime 厚中频","character":"15W、2×EL84 后级、2×12AX7 前级，单通道，原机只有 Low/Hi EQ、Volume 与 Contour。兼具英式 chime 与 Two-Rock 的厚中频、结实低频；从清音到中等过载，压缩比一般 EL84 箱少，手感干净利落。","bestFor":"英式流行、独立摇滚、小音量录音室","tips":"GAIN 11–1 点，BASS 11–12 点、TREBLE 11–12 点、PRES 居中；配 CARDEFF 112，高频宜收。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":44,"name":"EV 5050 CL","zh":"基于 EVH 5150 音箱前级部分的清音通道","origin":"EVH 5150III（Clean 通道）","tagline":"动态极大的清音","character":"50W 或 100W、6L6 后级，三通道 Clean/Crunch/Lead。清音通道干净通透，低频紧、中频平直略前、高频明亮；headroom 很大，几乎不自然过载，是金属乐队少见的好清音平台。","bestFor":"现代摇滚清音、金属乐队清音段、单块平台","tips":"GAIN 9–11 点，BASS 12 点、MID 12 点、TREBLE 11 点；配 EV 5050 412，可加压缩与合唱。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[{"title":"高增益头下的极致Clean音色Fender Super Reverb vs EVH 5150 III EL34 2x12 Combo  Clean Tones","url":"https://www.bilibili.com/video/BV1B9XcYgERS/","dur":"6:10"}]},{"module":"AMP","idx":45,"name":"EV 5050 DS","zh":"基于 EVH 5150 音箱前级部分的失真通道","origin":"EVH 5150III（Lead 通道）","tagline":"现代高增益的精准利刃","character":"6L6 后级给出紧实低频，Lead 通道增益极高却保音符分离。中频可调范围大，高频锐利带嘶，低频快速受控；手感极快、压缩明显，适合高速闷音与复杂和弦，也扛得住独奏。","bestFor":"现代金属、Djent、Van Halen 后期音色","tips":"GAIN 11–1 点，BASS 11 点、MID 10–11 点、TREBLE 12 点、PRES 12 点；配 EV 5050 412。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":46,"name":"HT CLUB CL","zh":"基于 Blackstar HT Stage 100 音箱前级部分的清音通道","origin":"Blackstar HT Stage 100（HT Venue 系列 100W 箱头，清音通道）","tagline":"英式清音的通透底子","character":"Blackstar HT Stage 100 的清音通道：100W、4 支 EL34 后级，前级带 ISF 旋钮，可在英式厚实与美式通透之间无级过渡。清音本身干净利落，中频饱满不刺，高频有玻璃感但收得住，动态余量大。它是综合效果器里难得的干净平台，推吃力时也只是轻微压缩，不会突然变硬。","bestFor":"干净平台、清音扫弦、过载与延时前的底音","tips":"GAIN 保持 9–11 点，用 MST 提音量；CAB 选 US TWN 212 或 1960 412；想更亮把 PRES 推到 1 点。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":47,"name":"HT CLUB DS","zh":"基于 Blackstar HT Stage 100 音箱前级部分的失真通道","origin":"Blackstar HT Stage 100（HT Venue 系列 100W 箱头，OD1/OD2 失真通道）","tagline":"厚壁高增益的英式失真","character":"HT Stage 100 的失真通道由两级增益叠加，比清音通道厚一档：中低频密实，颗粒偏现代英式，音符之间有黏性，适合长音与和弦重击。ISF 往美式拧会收紧低频、突出 2–4kHz 的切割感；往英式拧则更肥更暖。整体压缩适中，不像美式高增益那样糊，收吉他音量能明显减失真。","bestFor":"硬摇滚节奏、主音 solo、需要颗粒感的英式高增益","tips":"GE200 里 GAIN 别顶满，11–1 点已足够；CAB 用 1960 412 或 HT 412；MID 拉半格防糊。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":48,"name":"HUGEN CL","zh":"基于 Diezel Hagen 音箱前级部分的清音通道","origin":"Diezel Hagen 清音通道（Ch1 Clean，100W / 6×12AX7 四通道箱头）","tagline":"德系旗舰的聚焦清音","character":"Diezel Hagen 是 100W、6 支 12AX7 前级的四通道德系旗舰，清音通道以「紧、聚焦」著称：低频收得干净不拖尾，中频有木质厚度，高频延伸顺滑不刺。它不是 Fender 那种松软水波清音，而是能在高音量下保持形状的固态清音，分解和弦时每个音的轮廓都清楚。Deep 旋钮加强低频耦合。","bestFor":"大音量清音、分解和弦、现代金属的干净前奏","tips":"GAIN 压低换最大 headroom；配 GAS STATION 412（G12K-100）最像原厂；PRES 略降更耐听。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":49,"name":"HUGEN OD","zh":"基于 Diezel Hagen 音箱前级部分的过载通道","origin":"Diezel Hagen Crunch 通道（Ch2 Crunch）","tagline":"crunch 与现代失真之间","character":"Hagen 的 Crunch 通道覆盖经典摇滚到现代摇滚：GAIN 在低位是硬边 crunch，往上一格就变成厚墙节奏。与清音通道相比，它把中频往前推、低频收紧，音符起音有「咬」的质感，松弦时仍保留空气感。它的过载不是削波堆出来的糊，而是分层叠加，吉他音量旋钮在这一档特别有效。","bestFor":"经典摇滚节奏、蓝调摇滚、轻度过载的主音","tips":"GAIN 10–12 点当 crunch，再串 DS 模块推；CAB 选 1960 412，DISTANCE 稍大更开。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":50,"name":"HUGEN DS","zh":"基于 Diezel Hagen 音箱前级部分的失真通道","origin":"Diezel Hagen Mega / Lead 通道（Ch3–Ch4，100W 高增益）","tagline":"现代高增益的德式重锤","character":"Hagen 的 Mega 与 Lead 通道是这台机器的招牌：极高增益下依然保持音符分离度，低把位重和弦不糊成一团，低频紧实、中频有拳感、高频带一点干燥的砂纸质感。压缩自然，长音不啸叫，五度和弦的拍频清楚。它比 Herbert 更生猛开放，手感稍松，适合降弦与 progressive 金属。","bestFor":"现代金属节奏、降弦 riff、需要清晰度的高增益 solo","tips":"GAIN 12–2 点就够凶；MID 别低于 11 点；CAB 配 REC 412 或 GAS STATION 412。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":51,"name":"KOCHE OD","zh":"基于 Koch Powertone 音箱前级部分的过载通道","origin":"Koch Powertone（荷兰手工 EL34 箱头，过载通道）","tagline":"荷兰手工的弹性过载","character":"Koch Powertone 是荷兰小厂手工头，EL34 后级、50/100W 可切，声音带着欧陆改良 Marshall 的味道：过载通道颗粒偏圆，中频厚而不顶，低频有弹性，推弦时能听出管子被压住的呼吸感。增益范围比外观看起来大，从轻度过载到硬摇滚都能覆盖，但对手上拾音器很敏感，单线圈会更清透。","bestFor":"蓝调、经典摇滚、需要手感反馈的中增益","tips":"GAIN 从 10 点慢慢加；CAB 试 DR.ZEE 212 换掉英式味；PRES 略降更暖。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":52,"name":"KOCHE DS","zh":"基于 Koch Powertone 音箱前级部分的失真通道","origin":"Koch Powertone（荷兰手工 EL34 箱头，失真 / Lead 通道）","tagline":"厚而不糊的欧陆失真","character":"Powertone 的失真档把过载通道的中频再往前推一步：增益更高、压缩更紧，却保留了 EL34 带毛边的谐波，不是美式高增益那种塑料光滑。低频比英式箱头更收，适合快速连击与泛音；高频偏亮，TREBLE 过 1 点容易刺，MID 稍微拉起来反而更顺。整体听感介于 80 年代硬摇滚与现代摇滚之间。","bestFor":"80 年代硬摇滚、主音、需要咬字感的失真节奏","tips":"TREBLE 收到 11 点、MID 1 点最平衡；CAB 搭 EAGLE P412 补低频。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":53,"name":"ACOUSTIC 1","zh":"原声吉他音色模拟 1","origin":"GE200 内置原声吉他前级模拟 1（压电拾音器取向，非真实音箱复刻）","tagline":"压电脆亮的木吉他底音","character":"这不是真实音箱的复刻，而是 GE200 自带的木吉他前级模拟：模拟压电拾音器直接进台的信号链，把 Piezo 那种过于清楚的高频与硬边修圆，同时补上木箱共鸣的低中频，削掉电吉他式的 2–3kHz 尖刺。三档中这一档最中性，保留指弹的指甲细节与弦噪，听起来像隔了一点距离的琴身，而不是贴脸的拾音器。","bestFor":"指弹、分解和弦、把电箱琴直接送进 PA","tips":"接木吉他时 CAB 选 ACOUSTIC 112 或关掉；GAIN 别超 10 点，避免压电信号过载。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":54,"name":"ACOUSTIC 2","zh":"原声吉他音色模拟 2","origin":"GE200 内置原声吉他前级模拟 2（暖厚取向，非真实音箱复刻）","tagline":"更暖更厚的木箱共鸣","character":"第二档在原声模拟上加了明显的低频与低中频：声音变暖变厚，琴身箱音更多，高频的金属感被柔化。适合薄声的旅行琴、小箱体或压电输出偏亮的琴——它把 100–300Hz 补起来，让扫弦不再像纸片，同时保留足够弦细节，不至于变成闷住的木桶声，更像在安静房间里弹一把开声多年的全单。","bestFor":"扫弦伴奏、薄声木吉他、录音时少加 EQ","tips":"GAIN 10 点、BASS 12 点起；与 ACOUSTIC 1 来回切，选更贴琴身的那档。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"AMP","idx":55,"name":"ACOUSTIC 3","zh":"原声吉他音色模拟 3","origin":"GE200 内置原声吉他前级模拟 3（明亮现代取向，非真实音箱复刻）","tagline":"明亮现代的木吉他取向","character":"第三档把重心移到高频与临场感：弦的金属光泽、泛音与指甲触弦的嗒声都被强调，低频相对收紧，整体更亮更现代。它接近尼龙弦或现代指弹录音里那种贴脸的清晰度，也适合需要穿透混音的木吉他节奏。缺点是容易放大压电的 quack 味，配薄琴时要把 TREBLE 收一点，或用 MID 做补偿。","bestFor":"现代指弹、需要穿透混音的木吉他节奏","tips":"TREBLE 收 1 点、MID 加半格压 quack；CAB 用 ACOUSTIC 112 或直接关 CAB。","knobs":["GAIN","BASS","MID","TREBLE","PRES","MST"],"videos":[]},{"module":"CAB","idx":1,"name":"US DLX 112","zh":"基于 Fender Deluxe Reverb 112 箱体","origin":"Fender Deluxe Reverb 1x12 箱体（'65 Reissue，Jensen C12K 单元）","tagline":"美式小箱的松软清音","character":"Deluxe Reverb 的 1x12 开放背板箱体，原厂 Jensen C12K 陶瓷单元：低频松而不紧，中频略后退，高频明亮带圆润。开放背板让声音散得开，指向性不尖，近场收音有箱体空气感，适合清音与轻过载。","bestFor":"清音、轻过载、复古美式摇滚与蓝调","tips":"搭 HT CLUB CL 或 KOCHE OD；DISTANCE 拉到 40% 模拟近场；开 CAB SIM THRU 可接真箱。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":2,"name":"US TWN 212","zh":"基于 Fender Twin Reverb 212 箱体","origin":"Fender Twin Reverb 2x12 箱体（Jensen C12K ×2，开放背板）","tagline":"巨型清音的钢感","character":"Twin Reverb 的 2x12 开放背板箱体，两只 Jensen C12K 并联：headroom 极大，低频紧实，中频干净，高频通透带钢感。双喇叭耦合让声音更宽更有墙感，同时保留开放背板扩散，失真下略硬。","bestFor":"大动态清音、踏板平台、乡村与爵士","tips":"推失真类 AMP 时 BASS 减一点防浑；DISTANCE 30–50% 最自然；与 US DLX 对比选宽度。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":3,"name":"US BASS 410","zh":"基于 Fender Bassman 410 箱体","origin":"Fender Bassman 4x10 箱体（Jensen P10R 铝镍钴单元）","tagline":"四只十寸的鼻音冲击","character":"Bassman 的 4x10 开放背板箱体，四只 Jensen P10R 铝镍钴单元：中频突出、低频紧、高频亮而薄，冲击感强，压缩来得早。十寸单元让起音更快、指向性比 12 寸集中，扫弦带鼻音味。天生适合布鲁斯与摇滚节奏，过大增益会显刺。","bestFor":"布鲁斯、摇滚节奏、需要中频穿透的分解","tips":"配 KOCHE OD 或 HT CLUB DS；MID 略降防鼻音；DISTANCE 拉近些更贴脸。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":4,"name":"SONIC 112","zh":"基于 Fender Super Sonic 112 箱体","origin":"Fender Super-Sonic 1x12 箱体（12 寸陶瓷单元，开放背板）","tagline":"现代美式的高增益清音","character":"Super-Sonic 的 1x12 开放背板箱体，12 寸陶瓷单元：比 Deluxe 更现代，低频更紧，中高频更前，失真下不容易发散。它把美式清音的亮度与现代高增益的收紧结合，适合清音与失真快速切换。","bestFor":"流行摇滚、现代清音、单块效果器平台","tips":"搭 HUGEN OD 做厚节奏；DISTANCE 40% 起步；想更亮可换 US TWN 212 对比。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":5,"name":"BLUES 112","zh":"基于 Fender Blues Deluxe 112 箱体","origin":"Fender Blues Deluxe 1x12 箱体（Fender Special Design by Eminence 单元）","tagline":"热蓝调的厚中频","character":"Blues Deluxe 的 1x12 开放背板箱体，Fender Special Design（Eminence 代工）陶瓷单元：中频厚、低频偏多，高频比 Deluxe 暗一档，过载时特别肥。清音略浑但耐听，失真下颗粒圆肩。","bestFor":"布鲁斯、南方摇滚、温暖的过载节奏","tips":"配 KOCHE OD 最贴；BASS 减一点防糊；DISTANCE 30% 保留箱体厚度。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":6,"name":"1960 412","zh":"基于 Marshall 1960A 412 箱体","origin":"Marshall 1960A 4x12 箱体（Celestion G12T-75 ×4，斜角密闭）","tagline":"英式大箱的招牌墙","character":"Marshall 1960A 是斜角 4x12 密闭箱体，四只 Celestion G12T-75：低频量大、中频凹陷、高频有颗粒，形成经典挖中频的英式墙声。密闭结构让低频紧实有推力，斜角上排让指向性略向上。","bestFor":"硬摇滚、金属节奏、需要低频推力的高增益","tips":"配 HUGEN DS 或 HT CLUB DS；MID 加半格补凹陷；DISTANCE 20–40% 保留冲击。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":7,"name":"EAGLE P412","zh":"基于 Engl Pro XXL 412 箱体","origin":"Engl Pro XXL 4x12 箱体（E412XXL，Celestion Vintage 30 ×4）","tagline":"超大容积的现代金属箱","character":"Engl Pro XXL（E412XXL）是超大容积密闭 4x12，四只英产 Celestion Vintage 30，240W：低频比标准 412 更肥、下潜更深，中频紧、高频顺。它把 V30 的颗粒放大成现代金属的标准音色。","bestFor":"现代金属、降弦节奏、需要低频体量的高增益","tips":"配 HUGEN DS 最对味；BASS 别推太多防轰鸣；DISTANCE 25% 保紧实。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":8,"name":"EAGLE S412","zh":"基于 Engl Vintage XXL 412 箱体","origin":"Engl Vintage XXL 4x12 箱体（Celestion Vintage 30 ×4，密闭）","tagline":"复古取向的 V30 大箱","character":"Engl Vintage XXL 412 装四只 Celestion Vintage 30，调校偏复古：低频比 Pro XXL 收一点，中频更靠前，高频略柔，像 70–80 年代摇滚录音里的 412。密闭厚箱板给出紧实冲击，失真下中频不糊。","bestFor":"经典摇滚、老派金属、需要中频穿透的失真","tips":"配 KOCHE DS 或 HUGEN OD；TREBLE 收半格；与 EAGLE P412 对比选紧或肥。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":9,"name":"MARK 112","zh":"基于 Mesa Boogie Mark 112 箱体","origin":"Mesa Boogie Mark 1x12 箱体（Closed Back，Celestion C90）","tagline":"密闭小箱的紧凑中频","character":"Mesa Mark 系列的 1x12 密闭箱体，Celestion C90（Black Shadow）：低频紧、量不大但下潜够，中频密实，高频比 V30 平顺。密闭结构让 1x12 也有拳感，指向性强，近场收音聚焦，空间感略小。","bestFor":"Mark 系失真、紧凑节奏、小音量录音","tips":"配 HUGEN DS 偏干，加一点 RV；DISTANCE 30%；接真箱时注意阻抗。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":10,"name":"REC 412","zh":"基于 Mesa Boogie Rectifier 412 箱体","origin":"Mesa Boogie Rectifier 4x12 箱体（Standard/Traditional，Vintage 30 ×4，240W）","tagline":"低频轰击的美式大箱","character":"Mesa Rectifier 412 是超大容积密闭箱，四只 Celestion Vintage 30，240W：低频厚重、下潜深，中频颗粒粗，高频偏暗但有力。它是 90 年代后美式高增益的标杆，低频容易盖住贝斯。","bestFor":"现代美式高增益、重节奏、drop 调弦","tips":"配 HUGEN DS；BASS 减 1–2 格防浑；DISTANCE 20% 保留低频冲击。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":11,"name":"CITRUS 412","zh":"基于 Orange PC412 箱体","origin":"Orange PPC412 4x12 箱体（Celestion Vintage 30 ×4，18 层桦木密闭）","tagline":"厚板密闭的橙味中频","character":"Orange PPC412 用 18 层桦木厚板与密闭结构，四只 Celestion Vintage 30：中频极厚，低频紧而有体积，高频比 Marshall 暗，毛边多。厚板让箱体几乎不共振，是 stoner 与厚重复古摇滚的经典选择。","bestFor":"stoner、厚重复古摇滚、sludge 与 doom","tips":"配 HT CLUB DS 或 KOCHE DS；TREBLE 可加半格；DISTANCE 30% 保留厚度。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":12,"name":"CITRUS 212","zh":"基于 Orange PC212 箱体","origin":"Orange PPC212 2x12 箱体（Celestion Vintage 30 ×2，密闭）","tagline":"小一号的橙味厚声","character":"PPC212 是 PPC412 的 2x12 密闭版本，两只 Celestion Vintage 30、120W：保留厚中频与紧低频，但体积小、低频少一档，声音更聚焦、更易在混音里摆位。指向性比 412 集中，适合中小型演出。","bestFor":"中小型演出、厚声中频、录音摆位灵活","tips":"配 KOCHE OD；BASS 可略加补体积；与 CITRUS 412 对比选轻便或体量。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":13,"name":"SLOW 412","zh":"基于 Soldano SLO 412 箱体","origin":"Soldano 4x12 箱体（Classic Straight/Slant，波罗的海桦木密闭）","tagline":"高增益的桦木直给","character":"Soldano 的 4x12 密闭箱体，波罗的海桦木、前障板厚实：低频紧、起音快，中频直给不甜，高频带干爽颗粒。它不像 Marshall 挖中频，也不像 Mesa 肥，配合 SLO 类失真能得到著名的液态主音。","bestFor":"高增益主音、清晰的重节奏、80 年代 shred","tips":"配 HUGEN DS 或 HT CLUB DS；MID 保持 12 点；DISTANCE 25% 保清晰。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":14,"name":"DR.ZEE 112","zh":"基于 DR.Z Maz 112 箱体","origin":"Dr. Z 1x12 箱体（Maz 系列配套，桦木开放背板）","tagline":"手工小箱的木质呼吸","character":"Dr. Z 的 1x12 开放背板箱体，桦木结构、单元选配偏英式：低频松而不散，中频有木质暖意，高频圆润不刺。开放背板让声音在房间里散开，近场收音能收到背板反射的空气感，适合低增益清音与轻过载。","bestFor":"低增益清音、轻过载、室内录音与练习","tips":"配 HT CLUB CL 或 KOCHE OD；DISTANCE 拉到 20% 更贴；增益大时换 MARK 112。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":15,"name":"DR.ZEE 212","zh":"基于 DR.Z Z-Wreck 212 箱体","origin":"Dr. Z Z-Wreck 2x12 箱体（12 寸英式陶瓷单元 ×2，开放背板）","tagline":"双喇叭的空气感","character":"Z-Wreck 配套的 2x12 开放背板箱体：两只 12 寸英式陶瓷单元，低频比 1x12 更松更宽，中频带木质暖调，高频顺滑。开放背板加双喇叭让声音有明显呼吸与房间感，适合 clean 到 crunch 的复古音色。","bestFor":"复古 clean、crunch、需要空间感的录音","tips":"配 KOCHE OD 最像原厂搭配；BASS 减一点防散；DISTANCE 40% 取空气感。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":16,"name":"JAZZ 212","zh":"基于 Roland JC120 212 箱体","origin":"Roland JC-120 Jazz Chorus 2x12 箱体（Roland 原厂单元 ×2）","tagline":"晶体管的玻璃清音","character":"JC-120 的 2x12 箱体配 Roland 原厂单元：几乎没有压缩与染色，低频干净、中频平直、高频通透偏亮，是玻璃感清音的代表。它不会随音量 breakup，指向性宽，立体声合唱时声场极大。","bestFor":"清音、chorus 音色、80 年代流行与 fusion","tips":"配 ACOUSTIC 或清音 AMP；GAIN 压低；与 MOD 里的 CHORUS 一起用最经典。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":17,"name":"UK 212","zh":"基于 Vox AC30 212 箱体","origin":"Vox AC30 2x12 箱体（Celestion Alnico Blue ×2，开放背板）","tagline":"蓝喇叭的钟声","character":"AC30 的 2x12 开放背板箱体，两只 Celestion Alnico Blue 铝镍钴单元：中高频有独特钟声与咬感，低频不多但弹性好，压缩自然，推大音量时甜美地压缩。瞬态极快，是英式 chime 的源头。","bestFor":"英式 chime、beat 摇滚、清音到 crunch","tips":"配 HT CLUB CL 或 KOCHE OD；TREBLE 别过 1 点；DISTANCE 40% 取开放感。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":18,"name":"HWT 412","zh":"基于 Hiwatt AP412 箱体","origin":"Hiwatt AP412 4x12 箱体（Fane Purpleback ×4，密闭）","tagline":"巨大清音的石墙","character":"Hiwatt 的 4x12 密闭箱体，四只 Fane Purpleback：headroom 巨大、低频紧实有力、中频平直不甜、高频干净利落。它几乎没有自己的味道，是放大器的诚实镜子，经典摇滚的现场墙声就来自这里。","bestFor":"大音量清音、复古摇滚节奏、pedal platform","tips":"配 HT CLUB CL；GAIN 低、MST 高；DISTANCE 25% 保紧实。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":19,"name":"PV 5050 412","zh":"基于 Peavey 5150 412 箱体","origin":"Peavey 5150 4x12 箱体（Peavey Sheffield 1200 ×4，密闭）","tagline":"九十年代的重型直拳","character":"Peavey 5150 的 4x12 密闭箱体，四只 Peavey Sheffield 1200：低频量大、中频有硬边、高频偏亮，颗粒粗而直接，是 90 年代 nu-metal 的标准声音。密闭结构给出紧实推背感，高频略刺、低频容易浑。","bestFor":"90 年代重型、drop 调弦、粗颗粒节奏","tips":"配 HUGEN DS 或 HT CLUB DS；BASS 减一格、TREBLE 收半格；DISTANCE 20%。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":20,"name":"REGAL TONE 110","zh":"基于 Tone King Falcon 110 箱体","origin":"Tone King Falcon 1x10 箱体（10 寸单元，开放背板）","tagline":"十寸小箱的复古咬字","character":"Tone King Falcon 的 1x10 开放背板箱体：小口径单元让中频突出、起音快，低频量少但紧，高频带复古纸盆质感。它适合低功率下的清音与轻过载，breakup 来得早，做高增益会显箱体太小。","bestFor":"复古清音、轻过载、卧室与小场地录音","tips":"配 HT CLUB CL、GAIN 压低；BASS 减一点防薄；与 DR.ZEE 112 对比选咬字或厚度。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":21,"name":"TWO STONES 212","zh":"基于 Two Rock 212 箱体","origin":"Two-Rock 2x12 箱体（厚板桦木密闭，12 寸陶瓷单元 ×2）","tagline":"boutique 的丝绸失真","character":"Two-Rock 的 2x12 密闭箱体，厚板桦木、单元调校偏平滑：低频紧实、中频圆润、高频柔顺不刺，声音有明显丝绸质感。失真下依然保持音符分离与尾音衰减自然，是 boutique clean 的经典搭配。","bestFor":"boutique clean、Dumble 风格过载、fusion","tips":"配 HT CLUB CL 或 KOCHE OD；TREBLE 保持 12 点；DISTANCE 30% 取平滑。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":22,"name":"CARDEFF 112","zh":"基于 Two Rock 112 箱体","origin":"Two-Rock 1x12 箱体（密闭，12 寸陶瓷单元）","tagline":"小体积的平滑中频","character":"Two-Rock 的 1x12 密闭箱体：低频比 2x12 少一档但更聚焦，中频圆润、高频柔顺，声音干净不张扬。它特别适合小音量下的 boutique clean 与轻过载，近场收音能得到紧凑、易混音的音色。","bestFor":"小音量 clean、录音、室内练习","tips":"配 HT CLUB CL；BASS 可略加补体量；与 TWO STONES 212 对比选聚焦或宽度。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":23,"name":"EV 5050 412","zh":"基于 EVH 5150 412 箱体","origin":"EVH 5150III 4x12 箱体（Celestion G12EVH ×4，密闭）","tagline":"现代高增益的清晰推背","character":"EVH 5150III 的 4x12 密闭箱体，四只 Celestion G12EVH：低频紧而有推力，中频颗粒清晰，高频比 Sheffield 版本顺、少刺，整体更现代。它保留 5150 式攻击性，但把粗糙边缘磨平。","bestFor":"现代金属、硬摇滚、需要清晰度的高增益","tips":"配 HUGEN DS 最搭；BASS 不用大减；DISTANCE 25% 保攻击性。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":24,"name":"HT 412","zh":"基于 Blackstar HTV 412 箱体","origin":"Blackstar HTV 412 4x12 箱体（12 寸陶瓷单元 ×4，密闭）","tagline":"英式大箱的均衡版","character":"Blackstar HTV 412 是密闭 4x12，四只 12 寸陶瓷单元：调校比 1960 更均衡，中频没那么凹，低频紧实、高频顺滑，属于什么都能干的现代英式大箱，清音到高增益通吃。","bestFor":"全能英式音色、摇滚与金属通用、现场","tips":"与 HT CLUB CL/DS 同厂最协调；MID 保持 12 点；DISTANCE 30%。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":25,"name":"GAS STATION 412","zh":"基于 Diezel Hagen 412 箱体","origin":"Diezel 412FK 4x12 箱体（前装密闭，Celestion G12K-100 ×4）","tagline":"前装大箱的现代低频","character":"Diezel 412FK 是前装式密闭 4x12，四只 Celestion G12K-100、多层桦木：低频极其厚实、下潜深，中频硬朗，高频收敛不刺。前装结构让声音更直接、更有冲击，是 Diezel 高增益的官方答案。","bestFor":"Diezel 高增益、现代金属、需要巨大低频","tips":"与 HUGEN DS 是原厂组合；BASS 减一格防盖贝斯；DISTANCE 20% 保冲击。","knobs":["DISTANCE"],"videos":[]},{"module":"CAB","idx":26,"name":"ACOUSTIC 112","zh":"模拟原声吉他音箱 12 寸喇叭箱体","origin":"原声吉他音箱 1x12 箱体（全频单元，开放背板）","tagline":"木吉他的全频箱体","character":"原声吉他音箱的 1x12 开放背板箱体，单元偏全频、少染色：低频不夸张、中频自然、高频延伸到 10kHz 以上，能还原弦的泛音与琴身共鸣。它不削中频也不做低频隆起，声音更平，适合把木吉他送进 PA。","bestFor":"木吉他、压电拾音器、直接进 PA 或录音","tips":"配 ACOUSTIC 1–3；DISTANCE 50% 取自然；电吉他失真别用这个 CAB。","knobs":["DISTANCE"],"videos":[]},{"module":"NS","idx":1,"name":"NOISE KILLER","zh":"基于 MOOER NOISE KILLER 降噪效果器（适合在失真类效果后使用）","origin":"MOOER Noise Killer","tagline":"失真后的硬/软双模降噪","character":"模拟噪声门，THRESHOLD 定起控电平，DECAY 决定门关断快慢，另有 Hard／Soft 两种动作模式：Hard 断得干脆、Soft 收得平滑。放高增益之后能把嘶声一刀切掉，代价是尾音被截、轻奏可能被吞。门限只需略高于底噪，DECAY 太短会听到“咔”的断口。","bestFor":"高增益失真、长串单块链里需要干净静音的乐手","tips":"必须放失真或前级之后；先把 THRESHOLD 开到刚好静音再回退一点，DECAY 留一成到两成保住尾音。","knobs":["THRESHOLD","DECAY"],"videos":[{"title":"The MOOER Noise Killer Pedal Demo and Review","url":"https://www.youtube.com/watch?v=TMW4DLeRP-g"},{"title":"Northwest Guitars: Mooer Noise Killer","url":"https://www.youtube.com/watch?v=xAP3M71Dx_Y"}]},{"module":"NS","idx":2,"name":"INTEL REDUCER","zh":"MOOER 智能降噪（适合在失真类效果前使用）","origin":"MOOER Intelligent Noise Reduction","tagline":"会看信号的智能降噪","character":"GE200 机内的智能降噪算法，不是固定门限的硬门，而是持续分析输入的频谱与包络，区分底噪和正在衰减的乐句，让音尾自然收拢而不是被切断。它的强项在失真之前：先把吉他本身与线材的底噪压掉，再交给失真放大干净信号，切尾与误判比传统门小得多。","bestFor":"单线圈、高增益前级之前，想要安静又不切尾音","tips":"放效果链最前端、失真之前；门限只开到压得住底噪，别追求绝对静音，否则弱拨会被当成噪声吃掉。","knobs":["THRESHOLD"],"videos":[]},{"module":"NS","idx":3,"name":"NOISE GATE","zh":"MOOER 手动噪音门（适合在失真类效果后使用）","origin":"MOOER Digital Noise Gate","tagline":"手动门限的数字噪音门","character":"数字硬门：超过阈值立即开、低于阈值按设定时间关，动作干脆、没有模拟门的拖尾，也不做频谱判断，所以设置直白可预测。适合失真之后做“一停就死静”的效果；代价是门限以上的杂音（例如手离弦的余噪）会一起放行，尾音短促、略带机械感。","bestFor":"停手就要绝对安静的金属节奏与舞台演出","tips":"接在失真之后；阈值调到比反馈啸叫略高，起音别设太慢，否则重击的第一下会被削掉。","knobs":["THRESHOLD","DECAY"],"videos":[]},{"module":"EQ","idx":1,"name":"MOOER G","zh":"5 段吉他均衡模块，每段提供 ±12dB 增益范围","origin":"MOOER Graphic G","tagline":"5 段图示均衡，塑形主力","character":"复刻自家 Graphic G 迷你图示均衡：100Hz、250Hz、630Hz、1.6kHz、4kHz 五段，原块每段 ±18dB，GE200 内收在 ±12dB。段落固定、Q 偏宽，属整体造型：250–630Hz 管琴体厚薄，1.6kHz 管穿透力，4kHz 调毛刺，带总 LEVEL 可推音量。","bestFor":"演出中快速修整体平衡、给不同琴做统一音色","tips":"放失真后、空间效果前做整体修形；先只动 250Hz 与 1.6kHz，4kHz 每次不超过 2dB，免得现场刺耳。","knobs":["100HZ","250HZ","630HZ","1.6KHZ","4KHZ","LEVEL"],"videos":[{"title":"Mooer Graphic G 5-Band Guitar Equalizer Micro Pedal (official)","url":"https://www.youtube.com/watch?v=rsJXQ4doaxQ"},{"title":"Micro Review - Mooer Graphic G Equalizer Pedal","url":"https://www.youtube.com/watch?v=8ZAemqxcMic"}]},{"module":"EQ","idx":2,"name":"MOOER HM","zh":"5 段吉他均衡模块，每段提供 ±12dB 增益范围","origin":"MOOER Graphic 系列 5 段图示均衡（GE200 的 HM 档）","tagline":"5 段图示，频点更偏低频","character":"说明书把它和 MOOER G 并列写作「5 段吉他均衡、每段 ±12dB」，两者的差别在频点分布：G 是常规吉他频段，HM 的重心明显更低。作为参照，魔耳自家 5 段贝斯图示均衡 Graphic B 的频点是 62.5Hz / 125Hz / 500Hz / 1kHz / 4kHz——低频段压得更低，适合给降弦和厚底留出修形位置。低频拉太多整体会靠后，独奏时记得回收。","bestFor":"降弦、七弦八弦与需要中低频托底的重型音色","tips":"给低频腾位置时用它，独奏把 500Hz 附近回加 1 至 2 格；要精准切某个共振频点时，换 CUSTOM EQ 更直接。","knobs":["62.5HZ","125HZ","500HZ","1KHZ","4KHZ","LEVEL"],"videos":[{"title":"Mooer Graphic B 5-Band Bass Equalizer Micro Pedal (official)","url":"https://www.youtube.com/watch?v=w8pQZkUapok"},{"title":"Mooer Audio Graphic B - Ant Hill Music","url":"https://www.youtube.com/watch?v=mlDQMy-NnO0"}]},{"module":"EQ","idx":3,"name":"MOOER G-6","zh":"6 段吉他均衡模块，每段提供 ±12dB 增益范围","origin":"MOOER G-6 Graphic EQ","tagline":"6 段图示，频段更细的均衡","character":"GE200 机内的 6 段吉他图示均衡，比 MOOER G 多切一段，频段划分更细，做中频凹陷或双峰时更容易对准。每段 ±12dB，相邻段仍有交叠，仍是宽 Q 的图示式设计：做大形状（低频收紧、中频挖坑、加空气感）比做窄带修补更合适，连续大幅调整会互相牵制。","bestFor":"需要精细雕中频的金属节奏与清音塑形","tips":"放失真后修中频：先挖 400–800Hz 去浑浊，再小幅抬 2–3kHz 增清晰，总电平抬高别超 3dB 免得后级过载。","knobs":["100HZ","250HZ","500HZ","1KHZ","2KHZ","4KHZ"],"videos":[]},{"module":"EQ","idx":4,"name":"CUSTOM EQ","zh":"3 段可定义频点均衡模块，每段提供 ±12dB 增益范围","origin":"MOOER CUSTOM EQ","tagline":"三段参数均衡，指哪打哪","character":"3 段参数均衡，每段频点自定、增益 ±12dB，等于把图示均衡换成可移动的钟形曲线：Q 偏宽、增益受限，但能精确对准某个共振点，比如琴体 200Hz 的箱音、3kHz 的刺耳点。比固定段落灵活，也更考判断力，挖错位置会留下空洞、动态发虚。","bestFor":"有明确频点问题要修的音箱、IR 与录音场景","tips":"放链路末端做最后修形；先用增益扫频找到啸叫点，再回拉 2–3dB，只做减法通常比加法好听。","knobs":["LOW FREQ","LOW GAIN","MID FREQ","MID GAIN","HIGH FREQ","HIGH GAIN"],"videos":[]},{"module":"MOD","idx":1,"name":"PHASER","zh":"流动的移相音色","origin":"MOOER 自研算法（对应 EHX Small Stone / MXR Phase 90 类四级 JFET 模拟移相）","tagline":"四级移相的流动涡流","character":"四级全通滤波器串联，LFO 周期推移陷波频点，与干声叠加出缓慢扫过的“哇”感。RATE 低时是 Small Stone 的呼吸感，3–5Hz 进入旋转涡流；DEPTH 决定陷波深浅，FEEDBACK 稍加会让峰谷更尖、更有口水味。清音分解与放克扫弦最能体现它的流动性。","bestFor":"70 年代迷幻与放克清音，Gilmour、Van Halen 的慢速扫频","tips":"放前级前更细腻，放延时后更宽；配表情踏板控 RATE 可做手动扫频，DEPTH 别超 70% 以免清音发虚。","knobs":["RATE","DEPTH","FEEDBACK","MIX"],"videos":[{"title":"David Gilmour-s phaser tones with MXR Phase 90","url":"https://www.bilibili.com/video/BV1EV411y7xu/","dur":"8:25"},{"title":"来自上世纪的经典梦幻吉他音色MXR Phase90|PO Vlog｜电吉他效果器通通电系列试听+讲解V1.2","url":"https://www.bilibili.com/video/BV1KD4y1G74t/","dur":"4:01"}]},{"module":"MOD","idx":2,"name":"STEP PHASER","zh":"基于方波的移相音色","origin":"MOOER 自研算法（对应 Boss PH-3 的 Step 模式与 EQD 阶梯移相类电路）","tagline":"方波驱动的阶梯移相","character":"用方波或采样保持信号驱动全通滤波器，中心频率在几个离散频点间硬跳而非平滑扫过，产生“机器台阶”式的音高错觉。RATE 决定每级停留时长，STEPS 决定台阶数量，DEPTH 控制跳跃跨度。慢速有大跳的电子感，快速则接近机械抖动式的颤音。","bestFor":"电子、后摇与实验摇滚的机械律动，Tame Impala 式段落","tips":"接在失真后做节奏切片最出彩；RATE 与歌曲 BPM 对齐，阶梯感才不显凌乱，慎用于和弦铺底。","knobs":["RATE","DEPTH","STEPS","MIX"],"videos":[{"title":"GE系列综合效果器GE200 14分钟无伴奏演示各类音色试听！","url":"https://www.bilibili.com/video/BV1ix4y137dw/","dur":"15:43"},{"title":"FLAMMA FS05 多类型调制合集单块官方中文版演示~","url":"https://www.bilibili.com/video/BV1Nt4y1Y7q4/","dur":"8:48"}]},{"module":"MOD","idx":3,"name":"FAT PHASER","zh":"突出低频的移相音色","origin":"MOOER 自研算法（对应 MXR Phase 90 Script 与低频加厚的改良移相电路）","tagline":"低频加厚的肥厚移相","character":"在常规四级移相上抬高低频支路、加深陷波，扫频落在 200–800Hz 的吉他厚度区，声音更肥更黏。RATE 慢速适合铺底，DEPTH 大时低频被呼吸般推拉；FEEDBACK 高会带出明显共振峰。单线圈吉他用来补厚度效果最直接，双线圈则要收一点 DEPTH。","bestFor":"单线圈补厚的放克节奏与 90 年代另类摇滚清音","tips":"放在过载之前能保住低频厚度；与压缩同开时注意低频叠加，MIX 保持 50% 附近最自然。","knobs":["RATE","DEPTH","FEEDBACK","MIX"],"videos":[{"title":"来自上世纪的经典梦幻吉他音色MXR Phase90|PO Vlog｜电吉他效果器通通电系列试听+讲解V1.2","url":"https://www.bilibili.com/video/BV1KD4y1G74t/","dur":"4:01"}]},{"module":"MOD","idx":4,"name":"FLANGER","zh":"飘忽的镶边音色","origin":"MOOER 自研算法（对应 EHX Electric Mistress / MXR M117 类 BBD 镶边）","tagline":"BBD 短延时的飘忽镶边","character":"1–10ms 短延时被 LFO 调制，与干声梳状叠加形成喷气式“嗖”声。RATE 慢是 Electric Mistress 的飘忽合唱味，中速进入经典喷气扫频；DEPTH 越大梳齿移动越宽，FEEDBACK 过 50% 便哨音自激。MIX 压到一半最接近老式 BBD 听感。","bestFor":"80 年代流行金属清音与喷气扫频，Van Halen 式段落","tips":"放前级前更复古，放延时后更宽；高 FEEDBACK 时务必降 MIX，否则哨音会盖过演奏。","knobs":["RATE","DEPTH","FEEDBACK","MIX"],"videos":[{"title":"SUPRO | 1309 FLANGER 镶边效果器","url":"https://www.bilibili.com/video/BV1Zh4y1Z7dy/","dur":"0:31"}]},{"module":"MOD","idx":5,"name":"JET-FLANGER","zh":"更加强烈的镶边音色","origin":"MOOER 自研算法（对应 A/DA Flanger、Boss BF-2 类高强度镶边）","tagline":"猛烈深邃的喷气镶边","character":"延时范围更宽、反馈更深，梳状滤波的峰谷更尖锐，扫频带出飞机起飞般的巨大气流声。RATE 慢速像 A/DA 的深海呼吸，快速接近金属切割；FEEDBACK 拉高会自激成啸叫，DEPTH 全开配失真可做“喷气墙”。整体音量偏大，注意后级余量。","bestFor":"后摇与盯鞋的失真音墙，Smashing Pumpkins 式气流","tips":"放在失真之后才有喷射感；先降 MIX 再加 FEEDBACK，避免啸叫，现场建议用 CTRL 一键开关。","knobs":["RATE","DEPTH","FEEDBACK","MIX"],"videos":[{"title":"SUPRO | 1309 FLANGER 镶边效果器","url":"https://www.bilibili.com/video/BV1dj411z7Fr/","dur":"2:36"},{"title":"SUPRO | 1309 FLANGER 镶边效果器","url":"https://www.bilibili.com/video/BV1Zh4y1Z7dy/","dur":"0:31"}]},{"module":"MOD","idx":6,"name":"TREMOLO","zh":"信号音量产生周期性变化的效果","origin":"MOOER 自研算法（对应 Boss TR-2 与 Fender 管箱 Bias 颤音）","tagline":"周期起伏的音量颤音","character":"LFO 直接调制增益，音量按正弦或方波周期起伏。RATE 20 以下像老式管箱的缓慢呼吸，4–6Hz 是经典冲浪颤音，8Hz 以上进入机械感；DEPTH 决定从轻微律动到全断音。波形偏方波时切得更硬，偏三角时更柔和。","bestFor":"冲浪摇滚与 60 年代清音，Crimson and Clover 式律动","tips":"放在延时与混响之前更干净；用 CTRL 踩钉控 RATE 可做加速收尾，DEPTH 100% 时注意与音量踏板冲突。","knobs":["RATE","DEPTH","WAVE","MIX"],"videos":[{"title":"Tremolo 颤音效果器到底怎么用？JHS 带你了解(Keeley Zoma, BOSS TR-2, Z-Vex Seek Trem, DeArmond)","url":"https://www.bilibili.com/video/BV1B9nt6aEVX/","dur":"11:19"},{"title":"FLAMMA FS05 多类型调制合集单块官方中文版演示~","url":"https://www.bilibili.com/video/BV1Nt4y1Y7q4/","dur":"8:48"}]},{"module":"MOD","idx":7,"name":"STUTTER","zh":"周期性断音效果","origin":"MOOER 自研算法（对应 Coppersound Telegraph 类断音切片与门控切片效果）","tagline":"周期切分的断音节奏","character":"用门控或短采样循环把信号切成等长片段，形成打碟式“咔哒”断音。RATE 决定每秒切片数，与 60–120BPM 的八分、十六分对齐最实用；DEPTH 或占空比控制通断比例，长通短断接近 Tremolo，短通长断像机枪。数字门控没有爆音，但切点没对齐会显得凌乱。","bestFor":"电子、djent 与氛围段落里的节奏切片与渐变过门","tips":"接在失真后最明显；RATE 与鼓机 BPM 同步，或用 CTRL 做瞬间切片，长音铺底时慎开。","knobs":["RATE","DEPTH","DUTY","MIX"],"videos":[{"title":"GE系列综合效果器GE200 14分钟无伴奏演示各类音色试听！","url":"https://www.bilibili.com/video/BV1ix4y137dw/","dur":"15:43"},{"title":"FLAMMA FS05 多类型调制合集单块官方中文版演示~","url":"https://www.bilibili.com/video/BV1Nt4y1Y7q4/","dur":"8:48"}]},{"module":"MOD","idx":8,"name":"VIBRATO","zh":"音高产生周期变化的效果","origin":"MOOER 自研算法（对应 Boss VB-2 与 Magnatone 管箱音高颤音）","tagline":"纯音高起伏的颤音","character":"调制短延时时间而非音量，因此只有音高在周期摆动，没有音量起伏，听感像手动摇把。RATE 5Hz 附近最像人声颤音，1–2Hz 是缓慢走音感；DEPTH 小时是细微摇晃，大时能听出接近半音的偏离。全湿时定位会略飘，适合独奏尾音。","bestFor":"复古摇滚清音与蓝调尾音，Magnatone 音箱的味道","tips":"放在失真前更像摇把，放在延时后更飘；DEPTH 建议 30% 起步，太高会让人觉得琴没调准。","knobs":["RATE","DEPTH","MIX"],"videos":[{"title":"GE系列综合效果器GE200 14分钟无伴奏演示各类音色试听！","url":"https://www.bilibili.com/video/BV1ix4y137dw/","dur":"15:43"}]},{"module":"MOD","idx":9,"name":"POLY PITCH","zh":"支持复弦使用的移调效果，可通过表情踏板设置控制音高的变化","origin":"MOOER 自研算法（对应 DigiTech Whammy 与 Boss PS-6 复音移调）","tagline":"复音移调加表情踏板","character":"数字复音算法对整块和弦实时重采样，输出保留和弦结构，可移调 ±12 或加减八度。SHIFT 决定音程，MIX 压到 50% 以下更像和声而非替代；接表情踏板后可做 Whammy 式实时俯冲。大跨度快速扫弦时会有轻微颗粒感与几毫秒延迟。","bestFor":"整和弦移调与和声，Whammy 式 solo 与现场降调","tips":"放链首、失真前最准；EXP 分配 SHIFT 做俯冲，降调时把 MIX 拉满，和声用法保持 30–50%。","knobs":["SHIFT","MIX","TONE","MODE"],"videos":[{"title":"【Whammy DT深度试听】既能Dive Bomb，还能一键Drop降弦？","url":"https://www.bilibili.com/video/BV1hkWR6iENw/","dur":"1:55"},{"title":"Tender Octaver MKⅡ精准八度单块效果器无伴奏试听！","url":"https://www.bilibili.com/video/BV1oY411G7yr/","dur":"5:00"}]},{"module":"MOD","idx":10,"name":"DETUNE","zh":"基于原音的细微音高变化效果","origin":"MOOER 自研算法（对应 Eventide MicroPitch 类微失谐加厚）","tagline":"微失谐的双轨加厚","character":"把原音左右各偏移几音分（约 ±5–15 cents），不做整音程移调，靠微小拍频把单轨变成“双轨”。DEPTH 控制失谐量与两轨分离度，MIX 50% 时最宽；超过 30 cents 会明显走音。是叠录吉他和清音铺底的隐形厚度工具，几乎听不出效果本身。","bestFor":"双轨叠录感的清音铺底与 80 年代宽合唱墙","tips":"放在压缩之后、延时之前；立体声输出时左右分离更宽，单声道下 DEPTH 别过 20%。","knobs":["DEPTH","RATE","MIX","WIDTH"],"videos":[{"title":"GE系列综合效果器GE200 14分钟无伴奏演示各类音色试听！","url":"https://www.bilibili.com/video/BV1ix4y137dw/","dur":"15:43"}]},{"module":"MOD","idx":11,"name":"ROTARY","zh":"模拟回旋喇叭转动的音色","origin":"MOOER 自研算法（对应 Leslie 122 与 Boss RT-2 回旋喇叭模拟）","tagline":"回旋喇叭的旋转声场","character":"模拟高低两个转子的 Doppler 与振幅调制：低频转子慢（约 0.8Hz）、高频转子快（约 6Hz），交叉淡化产生空间旋转。SLOW/FAST 切换是灵魂，慢速像 Leslie 合唱，快速进入风琴涡流。DEPTH 大时声像摆动明显，单声道会损失一半效果。","bestFor":"风琴摇滚与蓝调过载，Beatles、Clapton 式 Leslie","tips":"放失真后才有喇叭感；立体声输出必开，用 CTRL 切 SLOW/FAST 做段落对比最像真 Leslie。","knobs":["RATE","DEPTH","SLOW/FAST","MIX"],"videos":[{"title":"转来转去的故事——BOSS RT-2","url":"https://www.bilibili.com/video/BV11ignzyERm/","dur":"19:07"},{"title":"新品发布 | 复古又新潮的 RT-2 旋转音箱效果器","url":"https://www.bilibili.com/video/BV1VugAzgEcH/","dur":"6:55"}]},{"module":"MOD","idx":12,"name":"ANA-CHORUS","zh":"具有优秀空间感的合唱音色","origin":"MOOER 自研算法（对应 Boss CE-2 与 EHX Small Clone 类 BBD 合唱）","tagline":"BBD 模拟味的温暖合唱","character":"单路 BBD 短延时由三角波调制，只做一次和声复制，音色温润不夸张。RATE 慢是 CE-2 的经典清音晃动，DEPTH 小像轻微 doubling，大则接近 Small Clone 的水波；MIX 保持 40–60% 最自然，过高会让清音发虚、低频变薄。","bestFor":"80 年代清音与抒情分解，CE-2 经典 shimmer 质感","tips":"放延时之前、失真之后最经典；与 DETUNE 二选一即可，两个同开低频会糊。","knobs":["RATE","DEPTH","MIX","TONE"],"videos":[{"title":"「岳岳欲试」可能是世界上最好听的合唱效果器了！Boss CE-2","url":"https://www.bilibili.com/video/BV1fm411f7oh/","dur":"6:08"}]},{"module":"MOD","idx":13,"name":"TRI-CHORUS","zh":"更为明显的多重合唱音色","origin":"MOOER 自研算法（对应 TC Electronic SCF 与 Eventide TriceraChorus 三相合唱）","tagline":"三路相位错开宽合唱","character":"三路延时用相位错开 120° 的 LFO 分别调制，形成比单路更宽更密的合唱墙，左右声像铺开。RATE 慢速是 80 年代抒情清音的招牌，DEPTH 大时像多把吉他齐奏；三路叠加会抬高整体音量并让低频略浑，建议配高通。","bestFor":"80 年代抒情金属清音与宽立体声分解和弦","tips":"立体声输出效果翻倍；放延时前，MIX 60% 左右，低频浑时先加一点 HIGH PASS。","knobs":["RATE","DEPTH","MIX","WIDTH"],"videos":[{"title":"「岳岳欲试」可能是世界上最好听的合唱效果器了！Boss CE-2","url":"https://www.bilibili.com/video/BV1fm411f7oh/","dur":"6:08"}]},{"module":"MOD","idx":14,"name":"RING MOD","zh":"该效果产生铃音般的音色","origin":"MOOER 自研算法（对应 EHX Ring Thing 与 Moog 类环形调制）","tagline":"金属铃音环形调制","character":"输入信号与内部载波相乘，输出和频与差频，产生铃铛般非谐波的金属音。FREQ 决定载波：几十 Hz 是震动的嗡鸣，几百 Hz 是铃声，1kHz 以上变成尖锐变频噪声。MIX 50% 时保留原始音高轮廓最可用，全湿时几乎听不出原音。","bestFor":"实验摇滚与科幻音效，Muse、Radiohead 式段落","tips":"放在失真前做和声、放在延时后做音效；用 EXP 控 FREQ 可做扫频，MIX 从 30% 慢推更音乐化。","knobs":["FREQ","DEPTH","RATE","MIX"],"videos":[{"title":"GE系列综合效果器GE200 14分钟无伴奏演示各类音色试听！","url":"https://www.bilibili.com/video/BV1ix4y137dw/","dur":"15:43"}]},{"module":"MOD","idx":15,"name":"Q-FILTER","zh":"调制滤波效果","origin":"MOOER 自研算法（对应 EHX Q-Tron 与 Mu-Tron III 包络滤波）","tagline":"跟手劲走的调制滤波","character":"带共振峰的低通滤波，中心频率随输入包络或 LFO 移动，形成“哇”与“啊”的元音感。Q/RES 越高峰越尖，越接近 Mu-Tron 的唱腔；SENS 决定起振力度，轻拨可能不打开。包络模式比 LFO 模式更音乐化，配合断奏放克最像经典哇音。","bestFor":"放克节奏与贝斯 wah，P-Funk 式律动与断奏","tips":"放链首、压缩之前最灵敏；SENS 按琴的输出调，单线圈要加大，LFO 模式适合铺底扫频。","knobs":["SENS","Q","RATE","MIX"],"videos":[{"title":"CKK Q Cat Envelope Filter, demo by Pete Thorn","url":"https://www.bilibili.com/video/BV19J41167RH/","dur":"5:41"}]},{"module":"MOD","idx":16,"name":"HIGH PASS","zh":"突出高频的调制滤波效果","origin":"MOOER 自研算法（对应 Moogerfooger MF-101 高通调制滤波类电路）","tagline":"切低频的明亮调制滤波","character":"只让高频通过并对其调制，低频被削掉，声音变薄变亮，像电话或老收音机。CUTOFF 抬到 1kHz 以上只剩“嘶嘶”空气感，LFO 扫动时高频像风一样开合。与失真前后搭配可做 Lo-fi 无线电独奏，单独用在清音上会显得单薄。","bestFor":"Lo-fi 无线电独奏与前奏音效，盯鞋的撕裂高频","tips":"放在失真之后做“破喇叭”最像；CUTOFF 别超过 2kHz，配混响尾巴能补回空间。","knobs":["CUTOFF","RES","RATE","MIX"],"videos":[{"title":"免费效果器| BPB Dirty Filter","url":"https://www.bilibili.com/video/BV121W3z9Eos/","dur":"5:55"}]},{"module":"MOD","idx":17,"name":"LOW PASS","zh":"突出低频的调制滤波效果","origin":"MOOER 自研算法（对应 Mu-Tron 与 Moog 阶梯低通调制滤波）","tagline":"切高频的闷厚调制滤波","character":"高频被滚降，只留中低频的厚实部分，截止频率被 LFO 或包络推动，形成“闷—开”的呼吸。CUTOFF 低时像隔墙听箱体，RES 高时在截止点出现哨音共鸣；与法兹搭配是经典迷幻摇滚配置。全湿时适合做前奏铺底与段落过渡。","bestFor":"迷幻摇滚与法兹搭配的闷厚呼吸，前奏铺底","tips":"放在法兹之后是经典迷幻配置；RES 高时降 MIX 防哨音，用 EXP 控 CUTOFF 做手扫。","knobs":["CUTOFF","RES","RATE","MIX"],"videos":[{"title":"免费效果器| BPB Dirty Filter","url":"https://www.bilibili.com/video/BV121W3z9Eos/","dur":"5:55"}]},{"module":"MOD","idx":18,"name":"SLOW GEAR","zh":"慢发音效果","origin":"MOOER 自研算法（对应 Boss SG-1 Slow Gear 与 MOOER Slow Engine）","tagline":"抹掉音头的慢起音","character":"用包络跟随的门限放大器把每个音的起音斜坡化，拨弦瞬间没有音头，音量在几十到几百毫秒内淡入，像小提琴运弓或踏板钢弦乐。SENS 决定触发门槛，ATTACK 决定淡入长度；连奏不会重新触发，断奏才重新起音。适合无头音的铺底与和声。","bestFor":"氛围与后摇的弦乐铺底，无头音的 Pad 和声","tips":"必须放在链首、失真之前；SENS 调到轻拨刚好触发，ATTACK 太长会吃掉节奏。","knobs":["SENS","ATTACK","MIX"],"videos":[]},{"module":"MOD","idx":19,"name":"LOFI","zh":"将采样效果","origin":"MOOER 自研算法（对应 Mooer Lofi Machine 与 ZVEX Lo-Fi Junky 降采样）","tagline":"降采样与降位深破碎","character":"降低采样率与位深，加上可选低通与抖动，把吉他变成 8-bit 游戏机或老录音机的质感。BITS 越低颗粒越粗，SAMPLE RATE 降下来会带混叠的金属味；加一点 WOW 抖动会有磁带跑调的怀旧感。放失真前更脏，放后面更像后期处理。","bestFor":"Lo-fi hiphop、电子与 8-bit 音色，复古磁带质感","tips":"放在失真前做脏、放延时后做“老唱片”；BITS 8 以下配清音最有游戏机味。","knobs":["BITS","SAMPLE RATE","TONE","MIX"],"videos":[{"title":"冷门的效果温暖的音色ZVEX Lo-Fi Junky Vexter低保真颤音合唱电吉他效果器","url":"https://www.bilibili.com/video/BV1PhhyzfE3W/","dur":"10:20"},{"title":"GE系列综合效果器GE200 14分钟无伴奏演示各类音色试听！","url":"https://www.bilibili.com/video/BV1ix4y137dw/","dur":"15:43"}]},{"module":"MOD","idx":20,"name":"MONO PITCH","zh":"支持单弦使用的移调效果，可通过表情踏板设置控制音高的变化，相比复弦移调效果更稳定以及精度更高","origin":"MOOER 自研算法（对应 Boss PS-6 与 DigiTech Drop 单音移调）","tagline":"单弦移调更稳更准","character":"单音基频跟踪算法，只对单弦单音移调，延迟低、音准稳，不像复音算法在和弦上发糊。SHIFT 可做 ±12 或降八度当贝斯线，表情踏板能实时滑音；但双音与和弦会跟踪失败产生跳音。适合单音 riff 与 solo 的八度叠加。","bestFor":"单音 riff 的八度叠加与降调，djent 与金属节奏","tips":"放链首最准，降八度做贝斯线时 MIX 100%；避免和弦与双音，EXP 控 SHIFT 做滑音。","knobs":["SHIFT","MIX","TONE","MODE"],"videos":[{"title":"GE系列综合效果器GE200 14分钟无伴奏演示各类音色试听！","url":"https://www.bilibili.com/video/BV1ix4y137dw/","dur":"15:43"}]},{"module":"DLY","idx":1,"name":"DIGITAL","zh":"基础的数字延迟，每一次都清晰重复弹奏的信号","origin":"Boss DD-3 数字延迟（1986）","tagline":"干净利落的标准数字回声","character":"纯数字采样存储：信号经 A/D 写入内存再读出，不添加任何染色，重复音与原始信号同亮度。DD-3 提供 12.5–800ms 三档时间，回授可推到自激振荡。GE200 版重复次数增加时高频几乎不衰减，只在极高 FEEDBACK 时略显堆积，因此节奏对位极其精确。","bestFor":"流行后摇的节奏对点，如 U2 的精准拍点回声","tips":"TIME 按 8 分音符对齐，FEEDBACK 25–35%，MIX 25%；TRAIL 开防断音，放在 REVERB 前。","knobs":["TIME","FEEDBACK","MIX","TONE","SUB-D","TRAIL"],"videos":[{"title":"https://www.youtube.com/watch?v=vHFbY21HEvo","url":"https://www.youtube.com/watch?v=vHFbY21HEvo"},{"title":"https://www.youtube.com/watch?v=FXWalEoSw9o","url":"https://www.youtube.com/watch?v=FXWalEoSw9o"},{"title":"https://www.youtube.com/watch?v=0Xy5yakhu7s","url":"https://www.youtube.com/watch?v=0Xy5yakhu7s"}]},{"module":"DLY","idx":2,"name":"ANALOG","zh":"用数字技术重现了模拟电路延迟温暖柔和的特色","origin":"MXR Carbon Copy M169（BBD 模拟延迟）","tagline":"温暖发暗的 BBD 模拟回声","character":"用数字算法复刻 BBD 电荷耦合延迟线：每级采样保持都吃掉一点高频，并引入时钟噪声与轻微失真，所以第一次重复就已变暗，之后逐次更糊更暖，尾音像化开的墨。GE200 保留这种高频递减与轻微漂移，短时间时还会带一点合唱味。","bestFor":"蓝调爵士与复古摇滚，如 Gilmour 的温暖底噪","tips":"TIME 300–450ms、FEEDBACK 35–45%，MIX 30%；TONE 略降让尾音更暗，长尾时开 TRAIL。","knobs":["TIME","FEEDBACK","MIX","TONE","MOD"],"videos":[{"title":"https://www.youtube.com/watch?v=HGWzAXY_Z_4","url":"https://www.youtube.com/watch?v=HGWzAXY_Z_4"},{"title":"https://www.youtube.com/watch?v=rVCovrBHs68","url":"https://www.youtube.com/watch?v=rVCovrBHs68"},{"title":"https://www.youtube.com/watch?v=HG0dn5jblCk","url":"https://www.youtube.com/watch?v=HG0dn5jblCk"}]},{"module":"DLY","idx":3,"name":"DYNAMIC","zh":"数字动态延迟，在停止演奏的间隙清楚地显现效果音","origin":"TC Electronic 2290 Dynamic Digital Delay（Ducking）","tagline":"停手才浮现的躲闪回声","character":"内置包络检测的 ducking 延迟：演奏时自动压低效果音量，音符间隙才把延迟推回，快句不被糊住，慢句与停顿处又浮出空间。2290 当年正是靠这一手成为录音室标配。GE200 版阈值与恢复速度固定，效果声本身仍是干净的数字味。","bestFor":"密集扫弦与人声化主音，如 The Police 的留白","tips":"TIME 300–500ms、FEEDBACK 30–40%，MIX 可到 40% 也不糊；SUB-D 打附点，TRAIL 开。","knobs":["TIME","FEEDBACK","MIX","TONE","SUB-D","TRAIL"],"videos":[{"title":"https://www.youtube.com/watch?v=ve-tpdyXnjA","url":"https://www.youtube.com/watch?v=ve-tpdyXnjA"},{"title":"https://www.youtube.com/watch?v=2kWj83V1tvc","url":"https://www.youtube.com/watch?v=2kWj83V1tvc"},{"title":"https://www.youtube.com/watch?v=awfyPgfzqfQ","url":"https://www.youtube.com/watch?v=awfyPgfzqfQ"}]},{"module":"DLY","idx":4,"name":"REAL","zh":"重现了真实空间的回声音色","origin":"Yamaha SPX90 Early Reflection（真实空间反射算法）","tagline":"像房间墙壁回来的回声","character":"不做单一重复，而是模拟真实空间的早期反射群：几条不等间隔、不等强度的回声叠在一起，频响随距离自然变暗，密度高而不成周期。听感像在一个具体房间里弹琴，比纯数字延迟更有形，又不像混响那样拖泥带水。","bestFor":"原声吉他、氛围流行的清音分解，如 Radiohead","tips":"TIME 80–160ms、FEEDBACK 20% 以内防糊，MIX 25%；TRAIL 开，可当短混响用。","knobs":["TIME","FEEDBACK","MIX","TONE","SUB-D"],"videos":[]},{"module":"DLY","idx":5,"name":"TAPE","zh":"模拟经典的磁带延迟平滑的音色","origin":"Roland RE-201 Space Echo / Boss RE-20","tagline":"带抖动与损耗的磁带回声","character":"模拟磁头录放循环：走带不匀造成音高抖动，每次重复经磁带与磁头损耗而高频递减、低频变厚，还叠加嘶声与轻微压缩。RE-201 的多磁头还会产生不等间隔的多重回声。GE200 把抖动与高频衰减写进算法，长 FEEDBACK 时尾音明显发糊。","bestFor":"迷幻、dub 与复古摇滚，如 Pink Floyd 的漂移回声","tips":"TIME 350–500ms、FEEDBACK 40–55%，MIX 30%；TONE 降到一半，开 TRAIL。","knobs":["TIME","FEEDBACK","MIX","TONE","MOD","TRAIL"],"videos":[{"title":"https://www.youtube.com/watch?v=HPXA1Uq_4fs","url":"https://www.youtube.com/watch?v=HPXA1Uq_4fs"},{"title":"https://www.youtube.com/watch?v=Si4hLjs-mqI","url":"https://www.youtube.com/watch?v=Si4hLjs-mqI"},{"title":"https://www.youtube.com/watch?v=mMY_ttiRBqc","url":"https://www.youtube.com/watch?v=mMY_ttiRBqc"}]},{"module":"DLY","idx":6,"name":"MOD","zh":"在延迟效果上添加合唱效果","origin":"Electro-Harmonix Deluxe Memory Man（BBD 加合唱调制）","tagline":"会游动的合唱味延迟","character":"在延迟线上叠一路低频振荡调制延迟时间，每次重复的音高便轻微起伏，像磁带抖动的合唱感。DMM 用 BBD 加调制，尾音温暖又彼此错开，形成宽阔的立体声幻觉。GE200 版速率偏慢，重复多时层层散开，能把单音铺成一片。","bestFor":"后摇与 shoegaze 氛围主音，如 Slowdive","tips":"TIME 400–600ms、FEEDBACK 45%，MIX 35%；SUB-D 取 4 分，TRAIL 开。","knobs":["TIME","FEEDBACK","MIX","MOD","TONE","TRAIL"],"videos":[{"title":"https://www.youtube.com/watch?v=f8f5OvT5CTw","url":"https://www.youtube.com/watch?v=f8f5OvT5CTw"},{"title":"https://www.youtube.com/watch?v=2CRPhGP2bI8","url":"https://www.youtube.com/watch?v=2CRPhGP2bI8"},{"title":"https://www.youtube.com/watch?v=URXNc8jTyiI","url":"https://www.youtube.com/watch?v=URXNc8jTyiI"}]},{"module":"DLY","idx":7,"name":"REVERSE","zh":"反向的延迟效果音音色","origin":"Danelectro Back Talk Reverse Delay","tagline":"倒着来的反向回声","character":"把输入缓冲整段反向播放：音头被削掉，音量由弱渐强，在原始音符之前先出现一段上扬的吸入声。Back Talk 用数字缓冲实现，反向片段边界带明显门限。GE200 的反向段长度由 TIME 决定，长音进短音出最戏剧化，多次叠加会转成旋转感。","bestFor":"shoegaze 前奏铺陈，如 My Bloody Valentine","tips":"TIME 400–800ms、FEEDBACK 20–30%，MIX 40%；切块感强，务必开 TRAIL。","knobs":["TIME","FEEDBACK","MIX","TONE","TRAIL"],"videos":[{"title":"https://www.youtube.com/watch?v=NXjcUfpPv8k","url":"https://www.youtube.com/watch?v=NXjcUfpPv8k"},{"title":"https://www.youtube.com/watch?v=cqV1-MfzL3A","url":"https://www.youtube.com/watch?v=cqV1-MfzL3A"},{"title":"https://www.youtube.com/watch?v=Lc1zvoU6tmg","url":"https://www.youtube.com/watch?v=Lc1zvoU6tmg"}]},{"module":"DLY","idx":8,"name":"DUAL DELAY","zh":"具有两个独立延时时间的效果","origin":"MOOER Ocean Machine（Devin Townsend 双延迟）","tagline":"两条独立时间并行的回声","character":"两条完全独立的延迟线各有时间、回授与音量：可一条做 8 分附点、一条做 4 分，形成交叉节奏；也可一条短 slap、一条长尾做层次。两路相加时相位固定、不会互相吞掉，密度明显高于单线延迟，节奏关系更复杂。","bestFor":"前卫金属与氛围节奏织体，如 Devin Townsend","tips":"两条设 380ms 与 570ms，MIX 各 20–25%，FEEDBACK 30%；TRAIL 开，串 REVERB 前。","knobs":["TIME1","TIME2","FEEDBACK","MIX","TONE"],"videos":[{"title":"https://www.youtube.com/watch?v=X1EtskdGUy8","url":"https://www.youtube.com/watch?v=X1EtskdGUy8"},{"title":"https://www.youtube.com/watch?v=Rh51cXVxLu0","url":"https://www.youtube.com/watch?v=Rh51cXVxLu0"}]},{"module":"DLY","idx":9,"name":"PINGPONG","zh":"极具空间感的左右声道乒乓延时效果","origin":"Strymon DIG V2（Ping-Pong 立体声延迟）","tagline":"左右来回弹跳的立体声回声","character":"单声道输入被分到左右两条延迟线，第一下进左、第二下进右，交替弹跳，中间空档由另一侧填满，同参数下听感比单声道更宽更快。DIG 还把两次重复做成一明一暗的 80 年代数字味。GE200 需立体声输出才听得出左右分离。","bestFor":"80 年代流行与宽广清音，如 The Police","tips":"TIME 300–400ms、FEEDBACK 30%、MIX 30%；需双输出接立体声，TRAIL 开。","knobs":["TIME","FEEDBACK","MIX","TONE","SUB-D","TRAIL"],"videos":[{"title":"https://www.youtube.com/watch?v=soy2TDg2pYg","url":"https://www.youtube.com/watch?v=soy2TDg2pYg"},{"title":"https://www.youtube.com/watch?v=ek2gP-drpQk","url":"https://www.youtube.com/watch?v=ek2gP-drpQk"}]},{"module":"RV","idx":1,"name":"ROOM","zh":"重现了较小空间的房间混响音色","origin":"Lexicon 224 数字混响（Room 程序）","tagline":"小房间的自然短混响","character":"早期反射密集、衰减快，衰减时间约 0.4–1.0 秒，预延迟几乎为零，中高频略亮。听感是把乐器放进一个具体的小房间，能听出墙面距离却不觉得加了效果；密度高、尾巴短，因此几乎不占频谱，也不拖慢乐句。","bestFor":"爵士放克与唱作人清音，如 Norah Jones","tips":"MIX 15–25% 保持贴脸，DECAY 约 0.6s，PRE-DELAY 近零；放 DELAY 后，TRAIL 开。","knobs":["DECAY","PRE-DELAY","MIX","TONE","DAMPING"],"videos":[{"title":"https://www.youtube.com/watch?v=ihLLeSNIUo8","url":"https://www.youtube.com/watch?v=ihLLeSNIUo8"},{"title":"https://www.youtube.com/watch?v=qB74yQoRUr0","url":"https://www.youtube.com/watch?v=qB74yQoRUr0"}]},{"module":"RV","idx":2,"name":"HALL","zh":"重现了较大空间的大厅混响，拥有丰富的漫反射和较长的衰减时间","origin":"Lexicon 480L（Hall 程序）","tagline":"漫反射绵长的大厅混响","character":"延迟网络更长、扩散更充分，衰减 1.8–4 秒，预延迟 20–40ms，高频在尾部渐被吸收而变暗。480L 的 Hall 是 80 年代唱片混响模板：尾音平滑、密度高、没有离散反射，音符之间自然连成一片，湿声可以推得很高。","bestFor":"后摇氛围与电影感主音，如 Sigur Rós","tips":"MIX 30–40%、DECAY 2.5s 起，PRE-DELAY 30ms 保清晰；放 DELAY 后，TRAIL 开。","knobs":["DECAY","PRE-DELAY","MIX","TONE","DAMPING"],"videos":[{"title":"https://www.youtube.com/watch?v=pfqxTr6XydQ","url":"https://www.youtube.com/watch?v=pfqxTr6XydQ"},{"title":"https://www.youtube.com/watch?v=1k6Lr-7gptU","url":"https://www.youtube.com/watch?v=1k6Lr-7gptU"}]},{"module":"RV","idx":3,"name":"CHURCH","zh":"更大空间的教堂混响，拥有更长的衰减时间","origin":"TC Electronic Hall of Fame 2（Church 模式）","tagline":"石砌大教堂的长尾混响","character":"比 HALL 更长的衰减（3–8 秒）与更慢的建立时间，早期反射稀疏、方向感弱，中低频堆出管风琴式的厚度，高频被石材吸走而偏暗。音符停下后尾音仍在空间里翻滚，密度高但颗粒粗，细节容易被盖住。","bestFor":"圣咏与后摇氛围段落，如 Sigur Rós 的长音","tips":"DECAY 4s 以上、MIX 35%，PRE-DELAY 40ms 防字头糊；DELAY 的 MIX 要降。","knobs":["DECAY","PRE-DELAY","MIX","TONE","DAMPING"],"videos":[{"title":"https://www.youtube.com/watch?v=_F-H1fTtdLg","url":"https://www.youtube.com/watch?v=_F-H1fTtdLg"},{"title":"https://www.youtube.com/watch?v=PnVLqwmNIuU","url":"https://www.youtube.com/watch?v=PnVLqwmNIuU"}]},{"module":"RV","idx":4,"name":"PLATE","zh":"模拟了明亮的金属板混响效果","origin":"EMT 140 板式混响（1957）","tagline":"明亮密集的金属板混响","character":"EMT 用一块悬挂钢板加电磁驱动与拾音器做混响：没有房间模式，反射极密，衰减 1–5 秒可调，频响明亮带金属光泽，预延迟几乎为零。听感直接、亮而有板味，人声与吉他都能穿透混音，却不会糊住中频。","bestFor":"摇滚人声与 70 年代吉他，如 Led Zeppelin","tips":"MIX 25–35%、DECAY 1.5–2s，TONE 偏亮；PRE-DELAY 20ms，放 DELAY 后。","knobs":["DECAY","PRE-DELAY","MIX","TONE","DAMPING"],"videos":[{"title":"https://www.youtube.com/watch?v=EyS8ONOMwP0","url":"https://www.youtube.com/watch?v=EyS8ONOMwP0"},{"title":"https://www.youtube.com/watch?v=ucKIPWdUNUg","url":"https://www.youtube.com/watch?v=ucKIPWdUNUg"},{"title":"https://www.youtube.com/watch?v=yQ4p1r7GM5o","url":"https://www.youtube.com/watch?v=yQ4p1r7GM5o"}]},{"module":"RV","idx":5,"name":"SPRING","zh":"模拟复古的弹簧混响效果","origin":"Fender 6G15 弹簧混响（1961）","tagline":"弹簧抖动的复古冲浪混响","character":"信号经弹簧线圈的扭转波传播，再由拾音器拾回：频响带明显梳状滤波与金属啵声，敲击音箱还能听到弹簧碰撞的轰鸣。衰减 1.5–3 秒，高频亮而薄、低频被切掉，密度低但辨识度极高，一听就是 60 年代。","bestFor":"冲浪摇滚与乡村复古，如 Dick Dale 的弹簧","tips":"MIX 30–40% 才有弹簧味，DECAY 中等、TONE 略亮；别接大失真后，TRAIL 可关。","knobs":["DECAY","MIX","TONE","DWELL","PRE-DELAY"],"videos":[{"title":"https://www.youtube.com/watch?v=GX5EhRCWJOs","url":"https://www.youtube.com/watch?v=GX5EhRCWJOs"},{"title":"https://www.youtube.com/watch?v=HCsU-FxO-6c","url":"https://www.youtube.com/watch?v=HCsU-FxO-6c"},{"title":"https://www.youtube.com/watch?v=sU7VplT9ZWw","url":"https://www.youtube.com/watch?v=sU7VplT9ZWw"}]},{"module":"RV","idx":6,"name":"MOD","zh":"在混响效果音种加入了合唱，以获得细节丰富的混响效果","origin":"Boss RV-5 Modulate 模式","tagline":"带合唱起伏的混响","character":"在混响的延迟线路上加合唱式调制，尾音的反射被缓慢推拉，产生音高微漂与左右游移，混响不再静止而像在呼吸。RV-5 的 Modulate 是千禧年最流行的一档：衰减 2–3 秒，密度高、偏亮，湿声比干声更抢耳。","bestFor":"shoegaze 与 dream pop，如 Cocteau Twins","tips":"MIX 35–45% 才听得出起伏，DECAY 2–3s；放 DELAY 后，TRAIL 开。","knobs":["DECAY","PRE-DELAY","MIX","MOD","TONE"],"videos":[{"title":"https://www.youtube.com/watch?v=HVt2Yd0L3Z0","url":"https://www.youtube.com/watch?v=HVt2Yd0L3Z0"},{"title":"https://www.youtube.com/watch?v=LjtBHRT95ig","url":"https://www.youtube.com/watch?v=LjtBHRT95ig"},{"title":"https://www.youtube.com/watch?v=_zINNNEi1ZA","url":"https://www.youtube.com/watch?v=_zINNNEi1ZA"}]},{"module":"RV","idx":7,"name":"CAVE","zh":"重现了洞穴内不规则表面漫反射的混响效果","origin":"MOOER R7（Cave 洞穴混响）","tagline":"不规则石壁的洞穴混响","character":"模拟洞穴内凹凸不平的岩壁：反射路径长短不一、扩散不规则，早期反射稀疏而离散，衰减 2–5 秒且尾部带颗粒感，低频厚重、高频被岩石吸掉。比 HALL 更脏更有形状，能听见回声在洞里拐弯，空间边界模糊。","bestFor":"黑金属与 dark ambient，如 Burzum 的地下感","tips":"DECAY 3s、MIX 35%，PRE-DELAY 30ms 保字头；TONE 压低做潮湿感，TRAIL 开。","knobs":["DECAY","PRE-DELAY","MIX","TONE","DAMPING"],"videos":[{"title":"https://www.youtube.com/watch?v=QSkoPsKDjAQ","url":"https://www.youtube.com/watch?v=QSkoPsKDjAQ"},{"title":"https://www.youtube.com/watch?v=b9PyfKDBDG8","url":"https://www.youtube.com/watch?v=b9PyfKDBDG8"}]}]};
+
+const MODMAP = {};
+DATA.modules.forEach(m => MODMAP[m.id] = m);
+const INDEX = {};
+DATA.effects.forEach((e, i) => { e._i = i; INDEX[e.module + ':' + e.name] = i; });
+const TOTAL_VID = DATA.effects.reduce((a, e) => a + (e.videos || []).length, 0);
+
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+/* ---------- 搜索词与链接 ---------- */
+const biliSearch = q => 'https://search.bilibili.com/all?keyword=' + encodeURIComponent(q);
+const ytSearch = q => 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q);
+function queries(e) {
+  const o = (e.origin || '').replace(/^基于\s*/, '').replace(/^(MOOER|Mooer)\s+/, '');
+  return {
+    bili: [o + ' 测评', e.name + ' 效果器'],
+    yt: [o + ' review', e.name + ' mooer ge200']
+  };
+}
+
+/* ---------- 概览：模块条形 ---------- */
+function renderModBars() {
+  const max = Math.max(...DATA.modules.map(m => m.count));
+  $('#modBars').innerHTML = DATA.modules.map(m => `
+    <button class="modbar" data-jump="${m.id}" style="--c:${m.color};display:grid;grid-template-columns:96px 1fr 34px;gap:12px;align-items:center;text-align:left">
+      <span style="font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;color:var(--ink-2)">${esc(m.name)}</span>
+      <span style="height:5px;border-radius:4px;background:rgba(255,255,255,.07);overflow:hidden"><i style="display:block;height:100%;width:${(m.count / max * 100).toFixed(1)}%;background:linear-gradient(90deg,${m.color},${m.color}88);box-shadow:0 0 10px ${m.color}66"></i></span>
+      <span style="font-family:var(--mono);font-size:11px;color:${m.color};text-align:right">${m.count}</span>
+    </button>`).join('');
+  $$('#modBars .modbar').forEach(b => b.onclick = () => { selectModule(b.dataset.jump); document.getElementById('library').scrollIntoView({ behavior: 'smooth' }); });
+}
+
+function renderModGrid() {
+  $('#modGrid').innerHTML = DATA.modules.map(m => {
+    const names = DATA.effects.filter(e => e.module === m.id).slice(0, 5).map(e => e.name);
+    return `<button class="mod-card" data-jump="${m.id}" style="--c:${m.color}">
+      <span class="mc-bar"></span>
+      <div class="mc-top"><h3>${esc(m.name)}</h3><span class="mc-count">${m.count}</span></div>
+      <p class="mc-sub">${esc(m.sub)}</p>
+      <div class="mc-list">${names.map(n => `<span>${esc(n)}</span>`).join('')}<span>…</span></div>
+      <svg class="mc-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>`;
+  }).join('');
+  $$('#modGrid .mod-card').forEach(b => b.onclick = () => { selectModule(b.dataset.jump); document.getElementById('library').scrollIntoView({ behavior: 'smooth' }); });
+}
+
+/* ---------- 功能卡 ---------- */
+const ICON = {
+  exp: '<path d="M3 17l5-6 4 3 4-7 5 4"/><path d="M3 21h18"/>',
+  tap: '<circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/>',
+  loop: '<path d="M4 9h12l-2.5-2.5M20 15H8l2.5 2.5"/><path d="M4 9a4 4 0 004 4h8a4 4 0 004-4"/>',
+  tuner: '<path d="M12 3v10"/><circle cx="12" cy="16" r="5"/><path d="M9.5 16h5"/>',
+  drum: '<ellipse cx="12" cy="8" rx="8" ry="3.4"/><path d="M4 8v8c0 1.9 3.6 3.4 8 3.4s8-1.5 8-3.4V8"/><path d="M9 11v7M15 11v7"/>',
+  trail: '<path d="M3 12h6l2-6 3 12 2-6h5"/>',
+  cab: '<rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/>',
+  usb: '<rect x="6" y="3" width="12" height="8" rx="1.5"/><path d="M12 11v6"/><path d="M8 17h8v4H8z"/>',
+  chain: '<circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="17" r="2.5"/><path d="M8.5 7h5a3.5 3.5 0 010 7h-3a3 3 0 000 6h4"/>'
+};
+const FEATURES = [
+  { ic: 'exp', t: '双踏板：内置 EXP + 外接 EXP2', d: '内置踏板可直接选音量、哇音联动开关或任意单个参数；外接 EXP2 需用 6.35 立体声线，并先做一次校准。最狠的是 <code>MERGE</code>：抬起踏板一套参数、踩到底另一套参数——一段清音到一段失真，一个踏板完成。' },
+  { ic: 'tap', t: 'CTRL/TAP 踩钉：一组模块的总开关', d: '可以把 DS、DELAY、MOD 任意几个模块绑到同一个踩钉上，一键全开或全关；也能切成 TAP，给延迟打点（记得先开 DELAY 的 <code>SUB-D</code> 选分拍），鼓机开启时它自动转为控制 SPEED。长按 1 秒在两种模式间切换。' },
+  { ic: 'loop', t: '52 秒 LOOPER，可放在链首或链尾', d: '同时踩 ▲ + CTRL/TAP 进入。REC / PLAY / DUB / STOP / CLEAR 全在一个踩钉上，▼ 是反向播放、▲ 是半速。SYSTEM 里可选 <code>PRE</code>（录干声，回放时随效果变化）或 <code>POST</code>（录处理后的声音）。' },
+  { ic: 'tuner', t: '校音表，430–450Hz 可调', d: '同时踩 ▼ + ▲ 进入，1/4 音分精度显示，可设 MUTE 静音调弦。基准频率从 430Hz 到 450Hz（V2.0 起），跟管乐或老录音合奏时用得上。' },
+  { ic: 'drum', t: '40 组鼓机 + 10 组节拍器', d: '按 RHYTHM 键开启，可选节奏型、BPM 与音量；CTRL/TAP 的外圈会变成蓝色，可用踩钉打点设速。排练没鼓手时，比手机 App 靠谱得多。' },
+  { ic: 'trail', t: 'TRAIL 尾音保持', d: 'V2.0 加入。开启后，用 CTRL 关掉 DELAY/REVERB 时尾音自然衰减而不是被切断；两个预置之间如果用的是同一种延迟/混响类型，切换时也能续上尾巴。' },
+  { ic: 'cab', t: 'CAB SIM THRU：左右声道分别开关箱模', d: '一个设置对左右输出、USB、耳机全部生效。典型用法：左声道进吉他音箱 RETURN（关箱模），右声道进调音台（开箱模），一块板同时喂两套系统。' },
+  { ic: 'usb', t: 'USB 声卡与 MOOER STUDIO', d: 'USB-B 直接当声卡录音，左右输出可分别选 DRY / EFFECT，方便后期 Re-amp。MOOER STUDIO 负责预设备份、导入 AMP 模型和第三方 IR（WAV / 44.1kHz / 24bit / 512 点）。' },
+  { ic: 'chain', t: 'CHAIN 任意排序 + 两种换音色逻辑', d: '九个模块可拖动换序，执行 SAVE 后写进预置；FS MODE 有 MODE 1（直接踩踩钉换音色）和 MODE 2（先选编号、再用 CTRL/TAP 确认），后者适合演出时避免踩错。' }
+];
+function renderFeat() {
+  $('#featGrid').innerHTML = FEATURES.map(f => `
+    <div class="feat-card">
+      <div class="fc-ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICON[f.ic]}</svg></div>
+      <h3>${f.t}</h3><p>${f.d}</p>
+    </div>`).join('');
+}
+
+/* ---------- 配方 ---------- */
+const RECIPES = [
+  {
+    t: '全频直出的清音底子', tag: '流行 · 驻唱 · 教堂', note: '走声卡或调音台时，PRES 别推太高，否则耳机会刺。合唱放 MOD 里、混响收在 25% 以内，清音才「宽」而不「糊」。',
+    steps: [
+      { m: 'AMP', n: '65 US TW', p: 'G30 B52 M45 T60 P55 MST82' },
+      { m: 'CAB', n: 'US TWN 212', p: 'DISTANCE 40' },
+      { m: 'FX', n: 'BLUE COMP', p: 'SUS 30 · LEVEL 55' },
+      { m: 'MOD', n: 'ANA-CHORUS', p: 'RATE 28 · DEPTH 40 · MIX 30' },
+      { m: 'RV', n: 'SPRING', p: 'DECAY 35 · MIX 22' }
+    ]
+  },
+  {
+    t: '推子进 JCM800', tag: '硬摇滚 · 经典金属', note: '808 的 DRIVE 只开一点点，作用是收紧低频、把中频顶出来，真正的主力增益在 J800 上。这是最经典的「推子 + 箱头」结构。',
+    steps: [
+      { m: 'DS', n: '808', p: 'DRIVE 30 · TONE 55 · LEVEL 60' },
+      { m: 'AMP', n: 'J800', p: 'G62 B55 M60 T55 P45 MST75' },
+      { m: 'CAB', n: '1960 412', p: 'DISTANCE 30' },
+      { m: 'NS', n: 'NOISE KILLER', p: 'THRESH 35' },
+      { m: 'DLY', n: 'DIGITAL', p: 'TIME 380ms · FB 25 · MIX 18' }
+    ]
+  },
+  {
+    t: '现代高增益的「紧」与「干」', tag: '金属核 · Djent · 降弦', note: '每个模块同时只能用一种类型，所以这里只留一个降噪：把 NS 模块用 CHAIN 拖到 DS 之前，改用 INTEL REDUCER 掐掉琴本身与线材的噪声；放在 DS 之后则用 NOISE GATE 收尾。TIGHT 旋钮就是低频紧度的命门，降弦时先调它。',
+    steps: [
+      { m: 'DS', n: 'TIGHT DS', p: 'GAIN 40 · TIGHT 62 · LEVEL 55' },
+      { m: 'AMP', n: 'HUGEN DS', p: 'G68 B58 M42 T62 P55 MST70' },
+      { m: 'CAB', n: 'REC 412', p: 'DISTANCE 25' },
+      { m: 'NS', n: 'NOISE GATE', p: 'THRESH 45 · DECAY 20' },
+      { m: 'DLY', n: 'PINGPONG', p: 'TIME 320ms · FB 22 · MIX 14' }
+    ]
+  },
+  {
+    t: '氛围与后摇的空气感', tag: '后摇 · 氛围 · 影视配乐', note: 'TAPE 的抖动是氛围感的来源，别把 FB 开太大；CAVE 的尾巴长，MIX 反而要小。用 EXP 控制 RV 的 MIX，一段安静到爆炸全靠脚。',
+    steps: [
+      { m: 'MOD', n: 'TRI-CHORUS', p: 'RATE 18 · DEPTH 45 · MIX 35' },
+      { m: 'DLY', n: 'TAPE', p: 'TIME 420ms · FB 45 · MIX 32' },
+      { m: 'RV', n: 'CAVE', p: 'DECAY 75 · MIX 38' },
+      { m: 'EXP', n: 'RV · MIX', p: 'MIX 0 → 60' }
+    ]
+  },
+  {
+    t: 'Funk 哇音与清音节奏', tag: 'Funk · 流行摇滚', note: '哇音放手边、压缩在前端，是 Funk 的标准姿势。六种哇音都占着 FX/COMP 这一个格子，所以压缩和哇音不能同时开——把哇音设成踏板控制，需要压缩时切到 BLUE COMP。把 EXP 的 FUNCTION 设成 FX/COMP-*POSITION*，踩下踏板时哇音自动开启。',
+    steps: [
+      { m: 'FX', n: 'CRY WAH', p: 'EXP 联动开关' },
+      { m: 'AMP', n: '65 US DX', p: 'G45 B50 M55 T62 P50 MST78' },
+      { m: 'CAB', n: 'US DLX 112', p: 'DISTANCE 35' },
+      { m: 'MOD', n: 'TREMOLO', p: 'RATE 55 · DEPTH 35' },
+      { m: 'RV', n: 'SPRING', p: 'DECAY 30 · MIX 18' }
+    ]
+  },
+  {
+    t: '指弹与木吉他的「电转木」', tag: '指弹 · 弹唱 · 录音', note: '三个 ACOUSTIC 前级差异在于低频厚度与高频亮度：1 最均衡、2 更暖、3 更亮。别叠混响弹簧，用 PLATE 更干净。',
+    steps: [
+      { m: 'AMP', n: 'ACOUSTIC 2', p: 'G40 B50 M48 T55 P45 MST85' },
+      { m: 'CAB', n: 'ACOUSTIC 112', p: 'DISTANCE 45' },
+      { m: 'EQ', n: 'CUSTOM EQ', p: 'LOW -2 · MID +1 · HIGH +2' },
+      { m: 'FX', n: 'YELLOW COMP', p: 'SUS 25 · LEVEL 60' },
+      { m: 'RV', n: 'PLATE', p: 'DECAY 28 · MIX 18' }
+    ]
+  }
+];
+function renderRecipes() {
+  $('#recipeGrid').innerHTML = RECIPES.map((r, i) => `
+    <article class="recipe reveal">
+      <div class="r-top"><h3>${esc(r.t)}</h3><span class="r-idx">R${String(i + 1).padStart(2, '0')}</span></div>
+      <p class="r-for">${esc(r.tag)}</p>
+      <ol>${r.steps.map(s => `<li><span class="rm">${esc((MODMAP[s.m] || {}).name || s.m)}</span><span class="rn">${esc(s.n)}</span><span class="rp">${esc(s.p)}</span></li>`).join('')}</ol>
+      <p class="r-note">${esc(r.note)}</p>
+    </article>`).join('');
+}
+
+/* ---------- 效果库 ---------- */
+let curMod = 'ALL';
+let curQ = '';
+let view = DATA.effects.slice();
+
+const MODGUIDE = {
+  ALL: { k: '怎么读', b: '使用说明', d: '按模块排列，共 <em>152</em> 条。每张卡片给出原型设备与一句话性格；点开是完整档案——声音特点、适合谁、在 GE200 上怎么调，以及可以看的测评视频。搜索框支持中文、英文与品牌名（试试 <em>Mesa</em>、<em>fuzz</em>、<em>移调</em>）。' },
+  FX: { k: '最前端', b: '哇音与压缩', d: '放在信号链最前面。<em>六种哇音分两类</em>：CRY WAH / 535 WAH 需要踏板，TALK / AUTO / TOUCH 靠你的手和音量自动触发。压缩只有 YELLOW COMP 与 BLUE COMP 两块，作用是让后面所有增益级吃得稳——尤其是推子进箱头的时候。' },
+  DS: { k: '20 块单块', b: '过载与失真', d: '分工其实很清楚：<em>推子</em>（808、PURE BOOST、FLEX BOOST、BeeBee PRE）、<em>轻中增益</em>（DDRIVE、JIMMY OD、FULL DRV、GOLD CLON）、<em>失真</em>（BLACKRAT、MTL ZONE、OBSESSIVE、SHRED、RIET、TIGHT DS、FULL DS、MTL MASTER）、<em>法兹</em>（GREY FAZE、MUFFY）。先想清楚你要的是「推箱头」还是「自己就是失真源」，再挑块。' },
+  AMP: { k: '55 个前级', b: '箱头模拟', d: '按品牌分家族：Fender 6 个、Marshall 3 个、Mesa 6 个、Engl 6 个、Orange 3 个、Soldano 2 个、Dr.Z 2 个，另有 Jet City、Roland、Vox、Hiwatt、Peavey、Tone King、Two Rock、EVH、Blackstar、Diezel、Koch 与 3 个原声模拟。像 <em>MARKV CL / MARKV DS</em> 这种成对出现的，是同一台箱子的不同通道，不是两台箱子。' },
+  CAB: { k: '26 个 IR', b: '箱体与喇叭', d: '箱体决定最后 30% 的音色，换 CAB 往往比换 AMP 更容易听出差别。<em>V30 中频顶、G12T-75 低频松、Alnico Blue 甜、Jensen 清亮</em>——每张卡片都写了喇叭型号与开口/密闭结构。箱体很少被单独做测评，公开检索里几乎没有可用直链，建议按「箱体对比 / cab shootout」搜（卡片里的搜索按钮已带上型号）。记住 CAB 只吃 IR，想改「离箱远近」用 DISTANCE。' },
+  NS: { k: '位置决定效果', b: '降噪', d: '三个门的位置不一样：<em>INTEL REDUCER 放失真前</em>掐掉琴本身与线材的噪声，<em>NOISE KILLER / NOISE GATE 放失真后</em>收掉增益级放大的底噪。开太狠会吃掉音头，重失真下宁可少开一点、把 DECAY 调短。' },
+  EQ: { k: '四把手术刀', b: '均衡', d: '<em>G / HM</em> 是 5 段图示（±12dB），<em>G-6</em> 是 6 段，<em>CUSTOM EQ</em> 是 3 段可调频点的参数均衡。修共振、切掉箱体轰鸣、给独奏抬 2kHz，用它比拧 AMP 的旋钮精准得多。' },
+  MOD: { k: '20 种调制', b: '调制与移调', d: '按「要不要跟拍」分两类：PHASER / FLANGER / CHORUS / TREMOLO 看 RATE 与 DEPTH，PITCH / DETUNE / RING MOD 看音程与混合比。<em>移调类放 AMP 之前</em>更干净，合唱/镶边放失真之后更明显。MONO PITCH 是 V2.0 新增，单弦移调比 POLY PITCH 更稳。' },
+  DLY: { k: '9 种延时', b: '延时', d: '差别在「重复怎么衰减」：<em>DIGITAL</em> 一清二楚、<em>ANALOG</em> 越重复越暗、<em>TAPE</em> 带抖动、<em>DYNAMIC</em> 只在你停手时出现。<em>PINGPONG 需要立体声输出</em>（左右都插）才成立，单声道下会退化成普通延时。' },
+  RV: { k: '7 种空间', b: '混响', d: '差别是空间尺寸与频响：<em>ROOM</em> 贴身、<em>PLATE</em> 明亮、<em>SPRING</em> 复古、<em>CAVE</em> 最脏最有形。别把 DECAY 与 MIX 同时推高，riff 会糊；需要尾音不断时记得开 SYSTEM 里的 TRAIL。' }
+};
+function renderGuide() {
+  const g = MODGUIDE[curMod] || MODGUIDE.ALL;
+  const m = curMod === 'ALL' ? { name: '全部 152' } : MODMAP[curMod];
+  const n = DATA.effects.filter(e => curMod === 'ALL' || e.module === curMod).length;
+  $('#modGuide').innerHTML = `<div class="mg-k">${esc(g.k)}<b>${esc(m.name)} · ${n}</b></div><p>${g.d}</p>`;
+}
+
+function renderTabs() {
+  const all = DATA.modules.reduce((a, m) => a + m.count, 0);
+  const tabs = [{ id: 'ALL', name: '全部', count: all, color: '#ff7a1a' }].concat(DATA.modules.map(m => ({ id: m.id, name: m.name, count: m.count, color: m.color })));
+  $('#tabs').innerHTML = tabs.map(t => `
+    <button class="tab ${t.id === curMod ? 'on' : ''}" data-mod="${t.id}" style="--c:${t.color}">
+      <span class="t-dot"></span>${esc(t.name)}<span class="t-n">${t.count}</span>
+    </button>`).join('');
+  $$('#tabs .tab').forEach(b => b.onclick = () => selectModule(b.dataset.mod));
+}
+
+function selectModule(id) {
+  curMod = id;
+  $$('#tabs .tab').forEach(b => b.classList.toggle('on', b.dataset.mod === id));
+  renderGuide();
+  renderGrid();
+}
+
+function hl(text, q) {
+  const s = esc(text);
+  if (!q) return s;
+  try {
+    return s.replace(new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'), '<mark>$1</mark>');
+  } catch (e) { return s; }
+}
+
+function renderGrid() {
+  const q = curQ.trim().toLowerCase();
+  view = DATA.effects.filter(e => {
+    if (curMod !== 'ALL' && e.module !== curMod) return false;
+    if (!q) return true;
+    const hay = [e.name, e.origin, e.tagline, e.zh, e.character, e.bestFor, e.module].join(' ').toLowerCase();
+    return hay.includes(q);
+  });
+  const mod = MODMAP;
+  $('#grid').innerHTML = view.map(e => {
+    const m = mod[e.module];
+    const nv = (e.videos || []).length;
+    return `<button class="fx-card" data-i="${e._i}" style="--c:${m.color}">
+      <div class="f-top"><span class="f-idx">${String(e.idx).padStart(2, '0')} / ${m.name}</span><span class="f-mod">${m.name}</span></div>
+      <h3>${hl(e.name, q)}</h3>
+      <p class="f-tag">${hl(e.tagline || e.zh, q)}</p>
+      <p class="f-src"><b>原型</b>　${hl(e.origin || '—', q)}</p>
+      ${nv ? `<span class="f-vid"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>${nv} VIDEO</span>` : ''}
+    </button>`;
+  }).join('');
+  $('#stat').innerHTML = `<b>${view.length}</b> / 152 EFFECTS · <b>${TOTAL_VID}</b> 视频`;
+  $('#empty').hidden = view.length > 0;
+  $$('#grid .fx-card').forEach(c => c.onclick = () => openModal(+c.dataset.i));
+}
+
+/* ---------- 模态 ---------- */
+let lastFocus = null;
+function moduleOf(e) { return MODMAP[e.module]; }
+function vidsOf(e) {
+  const q = queries(e);
+  const out = (e.videos || []).map(v => ({ ...v, kind: /bilibili|b23\.tv/.test(v.url) ? 'bili' : 'yt' }));
+  return out;
+}
+function openModal(i, push = true) {
+  const e = DATA.effects[i];
+  if (!e) return;
+  lastFocus = document.activeElement;
+  const m = moduleOf(e), total = DATA.effects.filter(x => x.module === e.module).length;
+  const vs = vidsOf(e), qs = queries(e);
+  $('#modalCard').style.setProperty('--c', m.color);
+  $('#modalCard').innerHTML = `
+    <div class="m-head">
+      <button class="m-close" data-close aria-label="关闭"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="m-crumb"><span class="c">${esc(m.name)}</span><span>${String(e.idx).padStart(2, '0')} / ${String(total).padStart(2, '0')}</span><span>${esc(m.sub)}</span></div>
+      <h2 class="m-title" id="mTitle">${esc(e.name)}</h2>
+      <p class="m-tag">${esc(e.tagline || '')}</p>
+    </div>
+    <div class="m-body">
+      <blockquote class="m-quote"><span class="ql">官方说明</span><p>${esc(e.zh)}</p></blockquote>
+      <div class="m-block"><h4>原型 / 档案</h4><p><strong style="color:#fff">${esc(e.origin || '—')}</strong>${e.character ? '<br>' + esc(e.character) : ''}</p></div>
+      <div class="m-two">
+        <div class="m-block"><h4>适合谁</h4><p>${esc(e.bestFor || '—')}</p></div>
+        <div class="m-block"><h4>GE200 上怎么调</h4><p>${esc(e.tips || '—')}</p></div>
+      </div>
+      ${(e.knobs || []).length ? `<div class="m-block"><h4>原型主要旋钮</h4><div class="m-knobs">${e.knobs.map(k => `<span>${esc(k)}</span>`).join('')}</div><p style="font-size:12px;color:var(--dim-2);margin:9px 0 0">原型单块的面板旋钮，GE200 上对应的参数名可能不同（AMP 为 GAIN/BASS/MID/TREBLE/PRES/MST，CAB 为 DISTANCE）。</p></div>` : ''}
+      <div class="m-block">
+        <h4>测评与试听</h4>
+        ${vs.length ? `<div class="m-vids">${vs.map(v => `<a class="vid" href="${esc(v.url)}" target="_blank" rel="noopener">
+            <span class="vi ${v.kind}">${v.kind === 'bili' ? 'BILI' : 'YT'}</span>
+            <span class="vt">${esc(v.title)}</span><span class="vs">${v.dur ? esc(v.dur) + ' ↗' : 'OPEN ↗'}</span></a>`).join('')}</div>`
+      : `<p style="color:var(--dim-2);font-size:13.5px;margin-bottom:10px">这条效果暂时没有找到可确认的单一视频，用下面的搜索直达最快：</p>`}
+        <div class="m-searches" style="margin-top:10px">
+          <a href="${esc(biliSearch(qs.bili[0]))}" target="_blank" rel="noopener">B站搜「${esc(qs.bili[0])}」↗</a>
+          <a href="${esc(ytSearch(qs.yt[0]))}" target="_blank" rel="noopener">YouTube 搜「${esc(qs.yt[0])}」↗</a>
+          <a href="${esc(biliSearch(e.name + ' MOOER GE200'))}" target="_blank" rel="noopener">GE200 · ${esc(e.name)} ↗</a>
+        </div>
+        <p style="font-size:11.5px;color:var(--dim-2);margin:12px 0 0;line-height:1.7">视频来自公开检索，标题沿用平台原标题；B 站链接已通过官方接口核对，YouTube 链接以原视频页为准。</p>
+      </div>
+    </div>
+    <div class="m-foot">
+      <span class="m-hint">← → 切换 · ESC 关闭</span>
+      <div class="m-nav">
+        <button data-prev ${i <= 0 ? 'disabled' : ''}>← 上一个</button>
+        <button data-next ${i >= DATA.effects.length - 1 ? 'disabled' : ''}>下一个 →</button>
+      </div>
+    </div>`;
+  $('#modal').classList.add('open');
+  document.body.classList.add('lock');
+  $('#modalCard').scrollTop = 0;
+  $$('[data-close]', $('#modal')).forEach(b => b.onclick = closeModal);
+  $$('[data-prev]', $('#modal')).forEach(b => b.onclick = () => openModal(i - 1));
+  $$('[data-next]', $('#modal')).forEach(b => b.onclick = () => openModal(i + 1));
+  $('.m-close').focus({ preventScroll: true });
+  if (push) history.replaceState(null, '', '#' + encodeURIComponent(e.module + ':' + e.name));
+}
+function closeModal() {
+  $('#modal').classList.remove('open');
+  document.body.classList.remove('lock');
+  history.replaceState(null, '', location.pathname + location.search);
+  if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+}
+
+/* ---------- 附录 ---------- */
+function renderAppendix() {
+  $('#appBody').innerHTML = DATA.effects.map(e => {
+    const m = MODMAP[e.module];
+    return `<tr data-i="${e._i}"><td class="c">${String(e.idx).padStart(2, '0')}</td><td class="c" style="color:${m.color}">${esc(m.name)}</td><td class="n">${esc(e.name)}</td><td class="o">${esc(e.origin || e.zh)}</td></tr>`;
+  }).join('');
+  $$('#appBody tr').forEach(tr => tr.onclick = () => openModal(+tr.dataset.i));
+}
+
+/* ---------- 通用交互 ---------- */
+function initReveal() {
+  if (!('IntersectionObserver' in window)) { $$('.reveal').forEach(e => e.classList.add('in')); return; }
+  const io = new IntersectionObserver((es) => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: .06 });
+  $$('.reveal').forEach(e => io.observe(e));
+}
+function initCounters() {
+  const els = $$('[data-count]');
+  if (!('IntersectionObserver' in window)) { els.forEach(e => e.textContent = e.dataset.count); return; }
+  const run = el => {
+    const to = +el.dataset.count, t0 = performance.now(), dur = 1100;
+    const step = t => {
+      const p = Math.min(1, (t - t0) / dur), k = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(to * k);
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { run(x.target); io.unobserve(x.target); } }), { threshold: .4 });
+  els.forEach(e => io.observe(e));
+}
+function initNav() {
+  const nav = $('#nav'), pr = $('#progress'), top = $('#toTop'), burger = $('#burger');
+  const onScroll = () => {
+    const y = scrollY;
+    nav.classList.toggle('solid', y > 40);
+    const h = document.documentElement.scrollHeight - innerHeight;
+    pr.style.width = Math.min(100, (y / Math.max(1, h)) * 100) + '%';
+    if (top) top.classList.toggle('show', y > 900);
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  if (top) top.onclick = () => scrollTo({ top: 0, behavior: 'smooth' });
+  if (burger) burger.onclick = () => {
+    const open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  };
+  $$('.nav-links a').forEach(a => a.onclick = () => {
+    nav.classList.remove('open');
+    if (burger) burger.setAttribute('aria-expanded', 'false');
+  });
+  if (top) top.onclick = () => { nav.classList.remove('open'); scrollTo({ top: 0, behavior: 'smooth' }); };
+}
+function initFocusTrap() {
+  addEventListener('keydown', ev => {
+    if (ev.key !== 'Tab' || !$('#modal').classList.contains('open')) return;
+    const f = $$('#modalCard a[href], #modalCard button:not([disabled])').filter(el => el.offsetParent !== null);
+    if (!f.length) return;
+    const first = f[0], last = f[f.length - 1];
+    if (ev.shiftKey && document.activeElement === first) { ev.preventDefault(); last.focus(); }
+    else if (!ev.shiftKey && document.activeElement === last) { ev.preventDefault(); first.focus(); }
+  });
+}
+function initSearch() {
+  const inp = $('#q');
+  let t;
+  inp.addEventListener('input', () => {
+    clearTimeout(t);
+    t = setTimeout(() => { curQ = inp.value; renderGrid(); }, 90);
+  });
+  addEventListener('keydown', ev => {
+    const tag = (document.activeElement || {}).tagName;
+    if (ev.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA') { ev.preventDefault(); document.getElementById('library').scrollIntoView({ behavior: 'smooth' }); setTimeout(() => inp.focus(), 340); }
+    if ((ev.metaKey || ev.ctrlKey) && ev.key.toLowerCase() === 'k') { ev.preventDefault(); document.getElementById('library').scrollIntoView({ behavior: 'smooth' }); setTimeout(() => inp.focus(), 340); }
+    if (ev.key === 'Escape' && $('#modal').classList.contains('open')) closeModal();
+    if ($('#modal').classList.contains('open') && ev.key === 'ArrowLeft') { const b = $('[data-prev]'); if (b && !b.disabled) b.click(); }
+    if ($('#modal').classList.contains('open') && ev.key === 'ArrowRight') { const b = $('[data-next]'); if (b && !b.disabled) b.click(); }
+  });
+}
+function initHash() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h && INDEX[h] != null) setTimeout(() => openModal(INDEX[h], false), 420);
+}
+
+/* ---------- 启动 ---------- */
+renderModBars(); renderModGrid(); renderFeat(); renderTabs(); renderGuide(); renderRecipes();
+renderGrid(); renderAppendix();
+initReveal(); initCounters(); initNav(); initSearch(); initFocusTrap(); initHash();
+</script>
+</body>
+</html>

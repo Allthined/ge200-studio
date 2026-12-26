@@ -1,0 +1,219 @@
+{
+  "module": "DS/OD 1-10",
+  "items": [
+    {
+      "name": "TUBE DR",
+      "origin": "B.K. Butler Tube Driver",
+      "tagline": "星压电子管，醇厚歌唱",
+      "character": "真管设计：12AX7 以低屏压星压方式工作在 9V 供电下，前级由运放推动，后接无源高/低音网络，属软削波而非硬切。增益跨度不大，从中频厚实的轻推到长音绵密的过载。低频偏松不紧，中频饱满温暖，高频顺滑不刺；压缩感明显，拨弦力道被吸住，适合拉长音。",
+      "bestFor": "布鲁斯与经典摇滚主音；Eric Johnson、Gilmour 式长音与推子用法",
+      "tips": "放在 AMP 模块之前当推子，DRIVE 拧到 9 至 11 点，靠 VOLUME 抬电平；别堆高增益，否则低频发闷。",
+      "knobs": [
+        "DRIVE",
+        "HI",
+        "LO",
+        "VOLUME"
+      ],
+      "videos": []
+    },
+    {
+      "name": "808",
+      "origin": "Ibanez TS808 Tube Screamer",
+      "tagline": "中频凸起的绿色过载",
+      "character": "经典运放过载：JRC4558 双运放做增益级，二极管在反馈回路里对称软削波，削波前先砍掉低频，故低频紧而不糊。TONE 只衰减高频，整体呈 700Hz 附近的中频凸起，增益上限不高，最大也只是密实的节奏失真。动态跟随手感好，是推子而非失真源。",
+      "bestFor": "布鲁斯、流行摇滚、Neo-soul；推电子管箱或当轻过载",
+      "tips": "DRIVE 常驻 0 至 3 当推子，LEVEL 抬 3 至 6dB 顶 AMP 前级；别用高增益档，会丢低频变薄。",
+      "knobs": [
+        "DRIVE",
+        "TONE",
+        "LEVEL"
+      ],
+      "videos": [
+        {
+          "title": "给我弹爽了！为什么它是地球上最经典的过载之一？闲聊TS808",
+          "url": "https://www.bilibili.com/video/BV1gfsZ6LEUg/"
+        },
+        {
+          "title": "Ibanez Tube Screamer Overdrive Pro TS808 - How it REALLY Sounds",
+          "url": "https://www.youtube.com/watch?v=1PW3Ts3r_Rs"
+        }
+      ]
+    },
+    {
+      "name": "PURE BOOST",
+      "origin": "MOOER Pure Boost",
+      "tagline": "干净透明的 20dB 推子",
+      "character": "线性放大，没有削波级：低噪声运放做 20dB 以内的纯净增益，再串高/低两段搁架式均衡，各正负 15dB。它不改变波形，只把信号顶得更狠，音色性格取决于后级，推电子管前级会变厚变压缩。低频干净不浑，高频透明，触感与力度完全保留。",
+      "bestFor": "给已失真音色加厚度与延音；独奏提音量、清音加空气感",
+      "tips": "放链首或 AMP 前，VOLUME 只抬 3 至 6dB 最自然；推高增益音色先把 BASS 收 1 至 2 格防糊。",
+      "knobs": [
+        "VOLUME",
+        "BASS",
+        "TREBLE"
+      ],
+      "videos": [
+        {
+          "title": "Mooer Pure Boost Micro Pedal (Official)",
+          "url": "https://www.youtube.com/watch?v=Em7qZIBU7pQ"
+        },
+        {
+          "title": "MOOER Pure Boost Pedal Demo",
+          "url": "https://www.youtube.com/watch?v=wCtDGhN_CRI"
+        }
+      ]
+    },
+    {
+      "name": "FLEX BOOST",
+      "origin": "MOOER Flex Boost",
+      "tagline": "从推子到中增益过载",
+      "character": "仿 Xotic AC Booster 结构：运放增益级串联软削波，四钮含独立高低音，增益范围比 Pure Boost 宽得多，可当清推也可当独立过载。声音温暖圆润，中频略前但不夸张，高频带丝滑压缩，低频比 TS 类饱满。手感偏放大器式，回拨琴上音量能自然变干净。",
+      "bestFor": "摇滚与 fusion 的万能过载；单块板只带一块失真时",
+      "tips": "GAIN 10 点内当推子、2 点后当主失真；配英式中频 AMP 时 TREBLE 收到 11 点以下。",
+      "knobs": [
+        "VOLUME",
+        "GAIN",
+        "TREBLE",
+        "BASS"
+      ],
+      "videos": [
+        {
+          "title": "Mooer Flex Boost pedal review",
+          "url": "https://www.youtube.com/watch?v=U-TBnQZAupM"
+        },
+        {
+          "title": "MOOER Flex Boost (clone Xotic AC Booster)",
+          "url": "https://www.youtube.com/watch?v=EX4maD09zXU"
+        }
+      ]
+    },
+    {
+      "name": "DDRIVE",
+      "origin": "Barber Electronics Direct Drive",
+      "tagline": "放大器手感的透明过载",
+      "character": "Barber 招牌电路：运放多级增益串联二极管软削波，靠局部反馈与滤波把削波修得圆滑，听感不像二极管味。增益从轻微开毛到中高失真，低频结实收紧，中频平顺不尖叫，高频柔和不扎耳。触感极灵敏，拨弦力度与音量钮都能真实反映，属第二通道型过载。",
+      "bestFor": "布鲁斯、乡村、经典摇滚；要像音箱的过载而不是音墙",
+      "tips": "放链中段、AMP 之前，GAIN 11 点至 1 点最像音箱；用 VOLUME 配平音量，别用 GAIN 补响度。",
+      "knobs": [
+        "VOLUME",
+        "TONE",
+        "GAIN"
+      ],
+      "videos": []
+    },
+    {
+      "name": "BLACKRAT",
+      "origin": "ProCo RAT 2",
+      "tagline": "一颗老鼠，从过载到法兹",
+      "character": "LM308 运放配硅二极管对地硬削波，输出端再串可变低通 FILTER。硬削波带来方波般粗粝泛音，增益极大，从轻过载一路到近乎法兹的糊状饱和；低频被耦合电容收掉一部分，中频突出带鼻音。FILTER 顺时针是关高频，高增益时靠它压刺耳。动态偏硬，需靠琴上音量钮变干净。",
+      "bestFor": "垃圾摇滚、独立、后朋与 80 年代硬摇滚；Nirvana 式失真",
+      "tips": "DISTORTION 过 3 点会糊，建议 10 至 2 点；FILTER 至少 11 点，接 AMP 清音通道最像原机。",
+      "knobs": [
+        "DISTORTION",
+        "FILTER",
+        "VOLUME"
+      ],
+      "videos": [
+        {
+          "title": "ProCo Rat 2 Distortion Pedal",
+          "url": "https://www.youtube.com/watch?v=_wt5L82jrnI"
+        },
+        {
+          "title": "美产90年代Proco Rat2 失真单块效果器",
+          "url": "https://www.bilibili.com/video/BV1jx4y1k72s/"
+        }
+      ]
+    },
+    {
+      "name": "GREY FAZE",
+      "origin": "Dunlop Fuzz Face",
+      "tagline": "锗管法兹，回拨即清音",
+      "character": "两颗锗晶体管两级直接耦合，无运放无二极管：靠管子自身饱和与偏置漂移产生削波，输入阻抗很低，会与吉他拾音器互动。FUZZ 越大越毛糙、低频越肥厚，音符之间会打嗝；高频带颗粒但不刺。最迷人处是回拨吉他音量钮即变清音，触感随温度变化。",
+      "bestFor": "60 年代迷幻、Jimi Hendrix、复古布鲁斯摇滚",
+      "tips": "必须放链首紧接吉他，前面别加缓冲；FUZZ 拧满、用琴上音量控动态，配清音 AMP 最正。",
+      "knobs": [
+        "FUZZ",
+        "VOLUME"
+      ],
+      "videos": [
+        {
+          "title": "FNC Fuzz Face Silicon BC108 硅管法兹测试",
+          "url": "https://www.bilibili.com/video/BV1dgYte1ENy/"
+        }
+      ]
+    },
+    {
+      "name": "MUFFY",
+      "origin": "Electro-Harmonix Big Muff Pi",
+      "tagline": "绵密长音的法兹音墙",
+      "character": "四只晶体管级联放大，中间两级各有一对二极管在反馈回路削波，形成极长延音；末级是无源音调网络，在低通与高通之间做挖中频的混合，故中频凹陷、两头翘。增益巨大，失真细密如绒，音符互相黏连，压缩感极强，颗粒整齐而不脏。",
+      "bestFor": "Shoegaze、Stoner 与 90 年代另类摇滚的音墙",
+      "tips": "放链首或失真后皆可，TONE 放 12 点最平衡；配清音 AMP，别叠加其它失真防糊成一团。",
+      "knobs": [
+        "VOLUME",
+        "TONE",
+        "SUSTAIN"
+      ],
+      "videos": [
+        {
+          "title": "重兽测评-EHX Ram's Head Big Muff Pi 法兹效果器",
+          "url": "https://www.bilibili.com/video/BV1S7411K7bK/"
+        },
+        {
+          "title": "介绍这块元年大马夫Big Muff fuzz",
+          "url": "https://www.bilibili.com/video/BV1AfLEzSEzH/"
+        }
+      ]
+    },
+    {
+      "name": "MTL ZONE",
+      "origin": "BOSS MT-2 Metal Zone",
+      "tagline": "带参量中频的金属失真",
+      "character": "两级增益加二极管削波，增益量极大；最特别的是三段均衡里 MIDDLE 为半参量，MID FREQ 可在 200Hz 至 5kHz 扫频，能把中频挖坑或顶出来。声音紧、颗粒硬，低频收得干净，靠中频扫频做出挖心或鼻音两种极端。高频偏刺，动态被强压缩，属音墙型失真。",
+      "bestFor": "90 年代死亡金属、金属核节奏；需要中频雕刻的现代金属",
+      "tips": "MID FREQ 扫到 500Hz 附近挖坑最金属；进 AMP 的 FX Return 或清音通道，DIST 别超 2 点。",
+      "knobs": [
+        "LEVEL",
+        "DIST",
+        "LOW",
+        "MID",
+        "MID FREQ",
+        "HIGH"
+      ],
+      "videos": [
+        {
+          "title": "BOSS MT-2 Metal Zone Distortion | Reverb Demo Video",
+          "url": "https://www.youtube.com/watch?v=ihMARdquhqc"
+        },
+        {
+          "title": "BOSS METALZONE - WORST DISTORTION PEDAL EVER?",
+          "url": "https://www.youtube.com/watch?v=nxRe99Tjlwg"
+        }
+      ]
+    },
+    {
+      "name": "MTL MASTER",
+      "origin": "DigiTech Metal Master",
+      "tagline": "十种数字金属音色一旋钮",
+      "character": "纯数字建模失真（DigiTech Audio DNA），不是模拟电路：MORPH 旋钮在十种预设失真之间连续切换，从紧缩的现代金属到松散的复古高增益都有，后接 LOW/HIGH 两段搁架均衡。声音干净、噪声低、延音均匀，但触感比模拟块更平，缺少管子被推开的呼吸感。",
+      "bestFor": "居家录音与金属节奏；要多种高增益音色又不想带多块",
+      "tips": "在 GE200 里当成品失真用，MORPH 停在 3 至 5 档最实用；后接降噪，HIGH 别过 1 点防刺。",
+      "knobs": [
+        "LEVEL",
+        "LOW",
+        "HIGH",
+        "GAIN",
+        "MORPH"
+      ],
+      "videos": [
+        {
+          "title": "Digitech Metal Master - Demo (No Talking)",
+          "url": "https://www.youtube.com/watch?v=W4WiEN3FhdE"
+        },
+        {
+          "title": "Digitech X-Series Metal Master guitar distortion effects pedal demo",
+          "url": "https://www.youtube.com/watch?v=iRgCXFSd7MQ"
+        }
+      ]
+    }
+  ]
+}

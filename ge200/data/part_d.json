@@ -1,0 +1,413 @@
+{
+  "module": "AMP 1-22",
+  "items": [
+    {
+      "name": "65 US DX",
+      "origin": "Fender '65 Deluxe Reverb（Blackface，单通道）",
+      "tagline": "22瓦黑脸甜清音",
+      "character": "黑脸 Deluxe Reverb：22W，两只 6V6 配 GZ34 胆整流，单通道两级 12AX7，只有音量与高低音。胆整流带来压缩感，头顶空间大却不死板，低频松而不肥，中频略靠后，高频丝绒般亮。音量过四开始自然破音，颗粒粗朴带回弹，手感偏软。",
+      "bestFor": "布鲁斯、乡村、复古摇滚；Bon Jovi、John Mayer 式甜失真",
+      "tips": "GAIN 3-4 清音、5-6 微破；BASS 收防轰，TREBLE 4-5，PRES 不过 5。配 1x12 黑脸 CAB。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": [
+        {
+          "title": "Fender '68 Custom Deluxe Reverb vs '65 Deluxe Reverb reissue",
+          "url": "https://www.bilibili.com/video/BV1Js411F7PD/"
+        }
+      ]
+    },
+    {
+      "name": "65 US TW",
+      "origin": "Fender '65 Twin Reverb（Blackface，单通道）",
+      "tagline": "85瓦的清音地板",
+      "character": "黑脸 Twin Reverb：85W，四只 6L6GC 推 2×12，晶体管整流，故低频极紧、瞬态快、几乎不压缩。单通道仅两级 12AX7，靠 Bright 开关调明暗。清音头顶空间巨大，中频平直略薄，高频通透如玻璃；要它破音得把音量拧满，实为著名干净平台，手感硬朗。",
+      "bestFor": "乡村、爵士、放克与需要巨大清音平台的场合",
+      "tips": "GAIN 2-3 当地基，BASS 3、MID 5、TREBLE 5-6，PRES 到 6。CAB 选 2x12，不必加推子。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": [
+        {
+          "title": "【手机直录】听听 Fender 65 Twin Reverb 的清音",
+          "url": "https://www.bilibili.com/video/BV1gZ4y1A7K1/"
+        }
+      ]
+    },
+    {
+      "name": "59 US BASS",
+      "origin": "Fender '59 Bassman（5F6-A，Normal/Bright 双通道）",
+      "tagline": "四只十寸的鼻祖",
+      "character": "59 年 5F6-A Bassman：45W，两只 5881 配 GZ34 胆整流，推 4×10 开背箱，Normal 与 Bright 两通道共四级 12AX7，无主音量。低频弹、下潜不深却有弹簧感，中频厚实带鼻音，高频顺滑。音量过五就自然过载，颗粒粗、咬字清楚，是 Marshall 的原型。",
+      "bestFor": "布鲁斯、摇滚根源、六十年代英伦入侵；Buddy Guy 音色",
+      "tips": "GAIN 4-6 走布鲁斯破音，BASS 4、MID 6 补厚，TREBLE 4，PRES 3-4。CAB 配 4x10 风格。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    },
+    {
+      "name": "US SONIC",
+      "origin": "Fender Super-Sonic 60（Vintage/Burn 双通道）",
+      "tagline": "Fender 也会咬人",
+      "character": "Super-Sonic 60：60W，两只 6L6GC 推 1×12，晶体管整流，双通道。Vintage 走黑脸清音，甜美开阔；Burn 再叠两级增益带独立 EQ，中频前推、低频收紧，饱和后仍留弦轮廓。清音软、失真紧，是套着 Fender 外壳的现代箱。",
+      "bestFor": "流行摇滚、现代布鲁斯、单机走清音到失真",
+      "tips": "Vintage GAIN 3-4 当清音，Burn GAIN 6 起。BASS 4-5、MID 5、TREBLE 5。CAB 用 1x12。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    },
+    {
+      "name": "US BLUES CL",
+      "origin": "Fender Blues Deluxe（Clean 清音通道）",
+      "tagline": "40瓦的美式甜清音",
+      "character": "Blues Deluxe：40W，两只 6L6 推 1×12 开背箱，晶体管整流，Clean 与 Drive 共用高低音。Clean 为两级 12AX7，清音比黑脸更厚暖：低频有肉、中频饱满靠前、高频收一点，属圆润美式。余量大，音量到五才轻微破，适合当平台。",
+      "bestFor": "布鲁斯、灵魂乐、流行摇滚的清音底座；SRV 式平台",
+      "tips": "GAIN 2-4 保清音，BASS 4、MID 5 补暖，TREBLE 4-5，PRES 4。配 1x12 开背 CAB 加 OD。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    },
+    {
+      "name": "US BLUES OD",
+      "origin": "Fender Blues Deluxe（Drive 过载通道）",
+      "tagline": "一脚踩进布鲁斯过载",
+      "character": "Blues Deluxe 的 Drive 通道：Clean 前级后再串一级 12AX7，共用 EQ 与主音量。过载偏膏状，中低频厚、颗粒圆滑不刺，高频柔化、低频略松。增益从轻度过载到中高失真，再上去会糊、压缩大，属老派布鲁斯过载；手感宽容。",
+      "bestFor": "布鲁斯过载、复古摇滚节奏、七十年代硬摇滚",
+      "tips": "GAIN 4-6 最像原箱，过 7 会糊；BASS 3-4，MID 6 提咬字，TREBLE 4。配 1x12 CAB。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    },
+    {
+      "name": "J800",
+      "origin": "Marshall JCM800 2203（单通道，带主音量）",
+      "tagline": "80年代摇滚标准答案",
+      "character": "JCM800 2203：100W，四只 EL34 推 4×12，晶体管整流，单通道带主音量，前级三级 12AX7 直接削波，靠 GAIN 与 MASTER 配比。低频紧实有弹性，中频略凹而咬字锋利，高频带砂纸颗粒。增益从 AC/DC 式 crunch 到八十年代重金属，手感直接。",
+      "bestFor": "硬摇滚与八十年代重金属；Slash、Zakk Wylde 式 riff",
+      "tips": "GAIN 5-7 走 crunch，8 以上配 OD 做金属；BASS 4、MID 6、TREBLE 5-6，PRES 5。配 4x12。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": [
+        {
+          "title": "【天线吉他实验室】我的必备箱头 JCM800 2203 使用经验分享",
+          "url": "https://www.bilibili.com/video/BV1zZ4y157cH/"
+        },
+        {
+          "title": "4 台 Marshall 电子管箱头盲听大比拼（JMP1959/JCM800/JCM2000/JVM410）",
+          "url": "https://www.bilibili.com/video/BV1vw411c72N/"
+        }
+      ]
+    },
+    {
+      "name": "J900",
+      "origin": "Marshall JCM900 4100 Dual Reverb（双通道）",
+      "tagline": "更凶更干的900",
+      "character": "JCM900 4100 Dual Reverb：100W，四只 EL34，晶体管整流，Clean 与 Overdrive 双通道加弹簧混响，前级靠二极管削波辅助增益。比 800 更现代：低频紧硬、中频平、高频亮利，增益更大更均匀。手感偏硬、压缩强，细腻度不如纯管削波。",
+      "bestFor": "九十年代硬摇滚、流行金属、朋克；需稳定高增益现场",
+      "tips": "GAIN 6-7 就足，别硬推；BASS 4、MID 5、TREBLE 5，PRES 4-5 压高频。配 4x12 V30。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    },
+    {
+      "name": "PLX 100",
+      "origin": "Marshall 1959 Super Lead 100（Plexi，无主音量）",
+      "tagline": "没有主音量的野兽",
+      "character": "1959 Super Lead Plexi：100W，四只 EL34，早期 GZ34 胆整流，Bright 与 Normal 两通道共四级 12AX7，无主音量，只能拧大音量破音。清音中频饱满带木头味、低频宽松；过六进入经典 plexi 过载，颗粒大、高频带金属光泽，手感极有弹性。",
+      "bestFor": "六十至七十年代硬摇滚；Hendrix、Page、早期 AC/DC",
+      "tips": "GAIN 6-8 才出味，BASS 3-4 防糊、MID 7、TREBLE 5，PRES 5-6。CAB 选 4x12 绿背。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": [
+        {
+          "title": "4 台 Marshall 电子管箱头盲听大比拼（JMP1959/JCM800/JCM2000/JVM410）",
+          "url": "https://www.bilibili.com/video/BV1vw411c72N/"
+        }
+      ]
+    },
+    {
+      "name": "E650 CL",
+      "origin": "ENGL E650 Ritchie Blackmore Signature 100（Clean 通道）",
+      "tagline": "德式干净，冷而宽",
+      "character": "ENGL E650：100W，四只 6L6GC 配四只 ECC83，源自 Savage 架构，分 Clean/Crunch/Soft Lead/Heavy Lead，带 Bright 与 Contour。6L6 让清音更宽：低频紧深、中频平冷、高频透亮无 Fender 的甜。",
+      "bestFor": "硬摇滚与金属清音段落、极干净的分解和弦",
+      "tips": "GAIN 2-3 保干净，BASS 5、MID 5、TREBLE 5-6，PRES 5。配 2x12 或 4x12 现代 CAB，别配绿背。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    },
+    {
+      "name": "E650 DS",
+      "origin": "ENGL E650 Ritchie Blackmore Signature 100（Lead 通道）",
+      "tagline": "德式高增益的锋利",
+      "character": "E650 的 Lead 侧：四只 ECC83 叠出多级增益，配 Lo/Hi Gain、Contour 塑形与 Lead Presence。6L6 让低频紧实、下潜快，中频被 Contour 推到咬人位置，高频锐利带金属砂。增益从经典摇滚覆盖到现代金属，音符分离度高，手感偏硬精准。",
+      "bestFor": "新古典金属、硬摇滚 solo；Blackmore 式快速乐句",
+      "tips": "GAIN 5-7，Contour 别全推；BASS 4、MID 6、TREBLE 5，PRES 4-5。配 V30 4x12 加 TS。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    },
+    {
+      "name": "POWERBELL CL",
+      "origin": "ENGL Powerball E645（Clean 通道）",
+      "tagline": "为金属准备的干净底",
+      "character": "ENGL Powerball E645：100W，四只 6L6GC 加四只 ECC83，四段（Clean/Crunch/Lead1/Lead2），带 Bright、Bottom 与 Depth Punch。Clean 异常干净有弹性，低频深而不松、中频略凹、高频清楚。",
+      "bestFor": "现代金属清音、氛围分解和弦、djent 与 progressive",
+      "tips": "GAIN 2-3，BASS 5-6 加深度、MID 4-5、TREBLE 5，PRES 5。配 4x12 V30，低频别推太满。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    },
+    {
+      "name": "POWERBELL DS",
+      "origin": "ENGL Powerball E645（Lead 1 / Lead 2 通道）",
+      "tagline": "低频怪兽，金属标配",
+      "character": "Powerball 的 Lead 1/2：增益级数更多更密，配 Middle Voiced 与 Depth Punch 塑形。低频极大且结实、下潜极深，中频刻意留凹槽让降弦 riff 有空隙，高频锐、attack 极快。覆盖现代硬摇滚到极端金属，饱和极高仍保分离；手感硬。",
+      "bestFor": "现代金属、金属核、djent、降弦 riff 与极端金属",
+      "tips": "GAIN 6-7 已饱和，MID 4 留凹槽、BASS 5、TREBLE 5-6，PRES 4。配 V30 4x12，加 TS808 收紧。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    },
+    {
+      "name": "BLACKNIGHT CL",
+      "origin": "ENGL Blackmore（E650 平台，Blacknight 清音通道）",
+      "tagline": "黑马签名款的亮清音",
+      "character": "Blacknight 取样自 ENGL Blackmore 签名款，即 E650 平台：6L6 声底配四只 ECC83，取 Clean 侧并带 Bright。与 E650 CL 同源，但取样更靠前级轻推：清音更亮、拨片攻击更强，低频略收、中频更靠前。头顶空间大、压缩少，适合当干净画布。",
+      "bestFor": "硬摇滚清音、八十年代金属分解、需明亮 attack 的 funk",
+      "tips": "GAIN 3 起，TREBLE 5-6 提 attack，BASS 4、MID 5，PRES 5。配 4x12 或 2x12，前面加压缩。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    },
+    {
+      "name": "BLACKNIGHT DS",
+      "origin": "ENGL Blackmore（E650 平台，Blacknight 失真通道）",
+      "tagline": "紫金时期的锋利",
+      "character": "Blacknight 失真侧：在 Blackmore 平台 Lead 结构上再推增益，取样偏向 Heavy Lead 加 Bright 开启。低频紧、中频带明显鼻腔推挤、高频锐利有金属光泽，音符头特别清楚。增益比 E650 DS 更凶，饱和后仍留弦轮廓；手感紧而略欠圆润。",
+      "bestFor": "八十年代重金属与新古典速弹；Rainbow、Deep Purple",
+      "tips": "GAIN 5-7，MID 6 推鼻腔感，TREBLE 5、BASS 4，PRES 4。配 V30 4x12，加 delay 做 solo。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    },
+    {
+      "name": "MARKIII CL",
+      "origin": "Mesa Boogie Mark III（R1 清音通道，Simul-Class）",
+      "tagline": "加州清音，肥而圆",
+      "character": "Mesa Boogie Mark III：Simul-Class 输出（常见 2×6L6 加 2×EL34，约 75-85W），R1/R2/R3 三通道，可选五段图示 EQ。R1 清音以肥圆温暖著称：低频厚而不散、中频饱满、高频顺滑略暗，头顶空间不如 Fender 大但更有肉，手感柔和。",
+      "bestFor": "融合爵士、布鲁斯、八十年代流行金属清音；Santana",
+      "tips": "GAIN 3-4，BASS 3-4 防糊、MID 5-6、TREBLE 5，PRES 5。配 1x12 开背 CAB，EQ 拉低 80Hz。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    },
+    {
+      "name": "MARKIII DS",
+      "origin": "Mesa Boogie Mark III（R3 Lead 通道）",
+      "tagline": "Santana 的歌唱失真",
+      "character": "Mark III 的 R3 Lead：前级多级增益叠加，可配五段图示 EQ 塑形。失真以歌唱性闻名：中频厚且突出、低频紧、高频圆润不刺，延音长、颗粒连成片，solo 时像内置压缩一样顺滑。增益从中增益布鲁斯覆盖到高增益金属，手感偏软，很吃揉弦。",
+      "bestFor": "融合爵士摇滚 solo、拉丁摇滚；Santana 与 Petrucci",
+      "tips": "GAIN 6-7 最像原机，MID 7 推歌唱感，BASS 4、TREBLE 5，PRES 5。配 EVM 风格 1x12，加压缩。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    },
+    {
+      "name": "MARKV CL",
+      "origin": "Mesa Boogie Mark V（Ch1：Clean / Fat / Tweed）",
+      "tagline": "九种模式的全能清音",
+      "character": "Mark V：90W，四只 6L6 走 Simul-Class（可换 EL34），三通道九模式，Ch1 分 Clean、Fat、Tweed。清音比 Mark III 更通透：低频干净、中频平直、高频更开，解析力提升。Fat 加厚低频与增益，Tweed 模拟老 Fender 的松软压缩。",
+      "bestFor": "全能清音平台、融合与流行、需极高解析的分解和弦",
+      "tips": "Clean 模式 GAIN 3，Fat 模式 GAIN 4；BASS 4、MID 5、TREBLE 5，PRES 5。配 2x12。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": [
+        {
+          "title": "「美式夹心！」铁人测评 Mesa Boogie Mark V 25 / LoneStar",
+          "url": "https://www.bilibili.com/video/BV1t4411p7VB/"
+        }
+      ]
+    },
+    {
+      "name": "MARKV DS",
+      "origin": "Mesa Boogie Mark V（Ch3：IIC+ / Mark IV / Extreme）",
+      "tagline": "IIC+ 到 Extreme",
+      "character": "Mark V 的 Ch3 含 IIC+、Mark IV、Extreme 三模式，四只 6L6 输出。IIC+ 是八十年代金属圣杯：中频紧实带哇感、低频极紧、高频锐利有颗粒；Mark IV 更厚更饱和，Extreme 把低频与增益推满。attack 极快，配五段 EQ 可做勺形。",
+      "bestFor": "前卫金属、现代金属节奏与 solo；Dream Theater 音色",
+      "tips": "GAIN 6-7，MID 5-6 保咬字、BASS 3-4 防浑，TREBLE 5-6，PRES 4。配 V30 4x12，加 TS 收紧。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    },
+    {
+      "name": "TRI REC CL",
+      "origin": "Mesa Boogie Triple Rectifier（Ch1 Clean / Pushed）",
+      "tagline": "150瓦的美式大干净",
+      "character": "Triple Rectifier：150W，六只 6L6，硅二极管整流而非胆整流，三通道，Ch1 为 Clean 与 Pushed。清音极宽大、头顶空间惊人：低频深而干净、中频平、高频明亮通透，几乎不压缩。Pushed 加一点前级增益做毛边，功率巨大让它始终从容。",
+      "bestFor": "另类摇滚、后摇、需巨大清音墙的现场；氛围音色",
+      "tips": "GAIN 2-3，BASS 4-5 别贪、MID 5、TREBLE 5，PRES 5。配 4x12 V30，音量开大有惊喜。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    },
+    {
+      "name": "TRI REC DS",
+      "origin": "Mesa Boogie Triple Rectifier（Ch3：Raw / Vintage / Modern）",
+      "tagline": "现代金属的一堵墙",
+      "character": "Triple Rectifier 的 Ch3 含 Raw、Vintage、Modern，六只 6L6 提供 150W 余量，硅整流让低频硬且快。Modern 是招牌：低频厚如墙、中频深深凹陷、高频带砂砾，增益极高且饱和，刷弦有推土机感。手感硬、压缩大，多轨叠加极占空间。",
+      "bestFor": "金属核、后硬核、现代金属节奏；Korn、Lamb of God",
+      "tips": "GAIN 6-7 足够，BASS 3 减浑、MID 3-4 留凹槽、TREBLE 5，PRES 4。配 V30 4x12，加 TS 收紧。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": [
+        {
+          "title": "80s 流行金属上古神器（ADA MP1 / Mesa 双整流 / Peavey 6505 / JCM2000）",
+          "url": "https://www.bilibili.com/video/BV1jw411e7y7/"
+        }
+      ]
+    },
+    {
+      "name": "ROCK VRB CL",
+      "origin": "Orange Rockerverb 100（Clean 清音通道）",
+      "tagline": "橘子味的厚清音",
+      "character": "Orange Rockerverb 100：100W，四只 EL34 推 4×12，晶体管整流，Clean 与 Dirty 双通道加弹簧混响，前级四只 ECC83。清音是英式厚而暗：低频丰满带木头味、中频浓稠靠前、高频收得早且圆润。头顶空间中等，音量推大会提前破音，手感黏。",
+      "bestFor": "复古摇滚、stoner、doom、英伦摇滚；QOTSA 式音色",
+      "tips": "GAIN 4-5 得微破清音，BASS 5、MID 6、TREBLE 4，PRES 3-4。配 4x12 V30 或绿背，前面加 fuzz。",
+      "knobs": [
+        "GAIN",
+        "BASS",
+        "MID",
+        "TREBLE",
+        "PRES",
+        "MST"
+      ],
+      "videos": []
+    }
+  ]
+}

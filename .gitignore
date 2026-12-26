@@ -1,0 +1,26 @@
+# Local research, firmware, captures, preset backups, and packaging output
+/work/
+/analysis/
+/ge200/manual.txt
+/tools/*
+!/tools/ge200_proto.py
+/ge200_bridge_log.txt
+*.mo
+*.mr
+*.bin
+*.exe
+*.dll
+*.lnk
+*.log
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+
+# Python and working directories
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/

@@ -1,0 +1,533 @@
+{
+ "module": "AMP 46-55 + CAB",
+ "items": [
+  {
+   "name": "HT CLUB CL",
+   "origin": "Blackstar HT Stage 100（HT Venue 系列 100W 箱头，清音通道）",
+   "tagline": "英式清音的通透底子",
+   "character": "Blackstar HT Stage 100 的清音通道：100W、4 支 EL34 后级，前级带 ISF 旋钮，可在英式厚实与美式通透之间无级过渡。清音本身干净利落，中频饱满不刺，高频有玻璃感但收得住，动态余量大。它是综合效果器里难得的干净平台，推吃力时也只是轻微压缩，不会突然变硬。",
+   "bestFor": "干净平台、清音扫弦、过载与延时前的底音",
+   "tips": "GAIN 保持 9–11 点，用 MST 提音量；CAB 选 US TWN 212 或 1960 412；想更亮把 PRES 推到 1 点。",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1HB4y1F76V/"
+   ]
+  },
+  {
+   "name": "HT CLUB DS",
+   "origin": "Blackstar HT Stage 100（HT Venue 系列 100W 箱头，OD1/OD2 失真通道）",
+   "tagline": "厚壁高增益的英式失真",
+   "character": "HT Stage 100 的失真通道由两级增益叠加，比清音通道厚一档：中低频密实，颗粒偏现代英式，音符之间有黏性，适合长音与和弦重击。ISF 往美式拧会收紧低频、突出 2–4kHz 的切割感；往英式拧则更肥更暖。整体压缩适中，不像美式高增益那样糊，收吉他音量能明显减失真。",
+   "bestFor": "硬摇滚节奏、主音 solo、需要颗粒感的英式高增益",
+   "tips": "GE200 里 GAIN 别顶满，11–1 点已足够；CAB 用 1960 412 或 HT 412；MID 拉半格防糊。",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1u4411c7zk/"
+   ]
+  },
+  {
+   "name": "HUGEN CL",
+   "origin": "Diezel Hagen 清音通道（Ch1 Clean，100W / 6×12AX7 四通道箱头）",
+   "tagline": "德系旗舰的聚焦清音",
+   "character": "Diezel Hagen 是 100W、6 支 12AX7 前级的四通道德系旗舰，清音通道以「紧、聚焦」著称：低频收得干净不拖尾，中频有木质厚度，高频延伸顺滑不刺。它不是 Fender 那种松软水波清音，而是能在高音量下保持形状的固态清音，分解和弦时每个音的轮廓都清楚。Deep 旋钮加强低频耦合。",
+   "bestFor": "大音量清音、分解和弦、现代金属的干净前奏",
+   "tips": "GAIN 压低换最大 headroom；配 GAS STATION 412（G12K-100）最像原厂；PRES 略降更耐听。",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1npJRzREJm/"
+   ]
+  },
+  {
+   "name": "HUGEN OD",
+   "origin": "Diezel Hagen Crunch 通道（Ch2 Crunch）",
+   "tagline": "crunch 与现代失真之间",
+   "character": "Hagen 的 Crunch 通道覆盖经典摇滚到现代摇滚：GAIN 在低位是硬边 crunch，往上一格就变成厚墙节奏。与清音通道相比，它把中频往前推、低频收紧，音符起音有「咬」的质感，松弦时仍保留空气感。它的过载不是削波堆出来的糊，而是分层叠加，吉他音量旋钮在这一档特别有效。",
+   "bestFor": "经典摇滚节奏、蓝调摇滚、轻度过载的主音",
+   "tips": "GAIN 10–12 点当 crunch，再串 DS 模块推；CAB 选 1960 412，DISTANCE 稍大更开。",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "videos": [
+    "https://boogieforum.com/threads/diezel-hagen-studio-clip-and-video.53909/",
+    "https://www.bilibili.com/video/BV1vd4y1H7ds/"
+   ]
+  },
+  {
+   "name": "HUGEN DS",
+   "origin": "Diezel Hagen Mega / Lead 通道（Ch3–Ch4，100W 高增益）",
+   "tagline": "现代高增益的德式重锤",
+   "character": "Hagen 的 Mega 与 Lead 通道是这台机器的招牌：极高增益下依然保持音符分离度，低把位重和弦不糊成一团，低频紧实、中频有拳感、高频带一点干燥的砂纸质感。压缩自然，长音不啸叫，五度和弦的拍频清楚。它比 Herbert 更生猛开放，手感稍松，适合降弦与 progressive 金属。",
+   "bestFor": "现代金属节奏、降弦 riff、需要清晰度的高增益 solo",
+   "tips": "GAIN 12–2 点就够凶；MID 别低于 11 点；CAB 配 REC 412 或 GAS STATION 412。",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "videos": [
+    "https://www.rig-talk.com/forum/threads/tony-mckenzie-diezel-hagen-review-video.152524/",
+    "https://www.bilibili.com/video/BV1vd4y1H7ds/"
+   ]
+  },
+  {
+   "name": "KOCHE OD",
+   "origin": "Koch Powertone（荷兰手工 EL34 箱头，过载通道）",
+   "tagline": "荷兰手工的弹性过载",
+   "character": "Koch Powertone 是荷兰小厂手工头，EL34 后级、50/100W 可切，声音带着欧陆改良 Marshall 的味道：过载通道颗粒偏圆，中频厚而不顶，低频有弹性，推弦时能听出管子被压住的呼吸感。增益范围比外观看起来大，从轻度过载到硬摇滚都能覆盖，但对手上拾音器很敏感，单线圈会更清透。",
+   "bestFor": "蓝调、经典摇滚、需要手感反馈的中增益",
+   "tips": "GAIN 从 10 点慢慢加；CAB 试 DR.ZEE 212 换掉英式味；PRES 略降更暖。",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "videos": []
+  },
+  {
+   "name": "KOCHE DS",
+   "origin": "Koch Powertone（荷兰手工 EL34 箱头，失真 / Lead 通道）",
+   "tagline": "厚而不糊的欧陆失真",
+   "character": "Powertone 的失真档把过载通道的中频再往前推一步：增益更高、压缩更紧，却保留了 EL34 带毛边的谐波，不是美式高增益那种塑料光滑。低频比英式箱头更收，适合快速连击与泛音；高频偏亮，TREBLE 过 1 点容易刺，MID 稍微拉起来反而更顺。整体听感介于 80 年代硬摇滚与现代摇滚之间。",
+   "bestFor": "80 年代硬摇滚、主音、需要咬字感的失真节奏",
+   "tips": "TREBLE 收到 11 点、MID 1 点最平衡；CAB 搭 EAGLE P412 补低频。",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "videos": []
+  },
+  {
+   "name": "ACOUSTIC 1",
+   "origin": "GE200 内置原声吉他前级模拟 1（压电拾音器取向，非真实音箱复刻）",
+   "tagline": "压电脆亮的木吉他底音",
+   "character": "这不是真实音箱的复刻，而是 GE200 自带的木吉他前级模拟：模拟压电拾音器直接进台的信号链，把 Piezo 那种过于清楚的高频与硬边修圆，同时补上木箱共鸣的低中频，削掉电吉他式的 2–3kHz 尖刺。三档中这一档最中性，保留指弹的指甲细节与弦噪，听起来像隔了一点距离的琴身，而不是贴脸的拾音器。",
+   "bestFor": "指弹、分解和弦、把电箱琴直接送进 PA",
+   "tips": "接木吉他时 CAB 选 ACOUSTIC 112 或关掉；GAIN 别超 10 点，避免压电信号过载。",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/av35468241/"
+   ]
+  },
+  {
+   "name": "ACOUSTIC 2",
+   "origin": "GE200 内置原声吉他前级模拟 2（暖厚取向，非真实音箱复刻）",
+   "tagline": "更暖更厚的木箱共鸣",
+   "character": "第二档在原声模拟上加了明显的低频与低中频：声音变暖变厚，琴身箱音更多，高频的金属感被柔化。适合薄声的旅行琴、小箱体或压电输出偏亮的琴——它把 100–300Hz 补起来，让扫弦不再像纸片，同时保留足够弦细节，不至于变成闷住的木桶声，更像在安静房间里弹一把开声多年的全单。",
+   "bestFor": "扫弦伴奏、薄声木吉他、录音时少加 EQ",
+   "tips": "GAIN 10 点、BASS 12 点起；与 ACOUSTIC 1 来回切，选更贴琴身的那档。",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "videos": []
+  },
+  {
+   "name": "ACOUSTIC 3",
+   "origin": "GE200 内置原声吉他前级模拟 3（明亮现代取向，非真实音箱复刻）",
+   "tagline": "明亮现代的木吉他取向",
+   "character": "第三档把重心移到高频与临场感：弦的金属光泽、泛音与指甲触弦的嗒声都被强调，低频相对收紧，整体更亮更现代。它接近尼龙弦或现代指弹录音里那种贴脸的清晰度，也适合需要穿透混音的木吉他节奏。缺点是容易放大压电的 quack 味，配薄琴时要把 TREBLE 收一点，或用 MID 做补偿。",
+   "bestFor": "现代指弹、需要穿透混音的木吉他节奏",
+   "tips": "TREBLE 收 1 点、MID 加半格压 quack；CAB 用 ACOUSTIC 112 或直接关 CAB。",
+   "knobs": [
+    "GAIN",
+    "BASS",
+    "MID",
+    "TREBLE",
+    "PRES",
+    "MST"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/av35039855/"
+   ]
+  },
+  {
+   "name": "US DLX 112",
+   "origin": "Fender Deluxe Reverb 1x12 箱体（'65 Reissue，Jensen C12K 单元）",
+   "tagline": "美式小箱的松软清音",
+   "character": "Deluxe Reverb 的 1x12 开放背板箱体，原厂 Jensen C12K 陶瓷单元：低频松而不紧，中频略后退，高频明亮带圆润。开放背板让声音散得开，指向性不尖，近场收音有箱体空气感，适合清音与轻过载。",
+   "bestFor": "清音、轻过载、复古美式摇滚与蓝调",
+   "tips": "搭 HT CLUB CL 或 KOCHE OD；DISTANCE 拉到 40% 模拟近场；开 CAB SIM THRU 可接真箱。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": []
+  },
+  {
+   "name": "US TWN 212",
+   "origin": "Fender Twin Reverb 2x12 箱体（Jensen C12K ×2，开放背板）",
+   "tagline": "巨型清音的钢感",
+   "character": "Twin Reverb 的 2x12 开放背板箱体，两只 Jensen C12K 并联：headroom 极大，低频紧实，中频干净，高频通透带钢感。双喇叭耦合让声音更宽更有墙感，同时保留开放背板扩散，失真下略硬。",
+   "bestFor": "大动态清音、踏板平台、乡村与爵士",
+   "tips": "推失真类 AMP 时 BASS 减一点防浑；DISTANCE 30–50% 最自然；与 US DLX 对比选宽度。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV195bu6REZQ/"
+   ]
+  },
+  {
+   "name": "US BASS 410",
+   "origin": "Fender Bassman 4x10 箱体（Jensen P10R 铝镍钴单元）",
+   "tagline": "四只十寸的鼻音冲击",
+   "character": "Bassman 的 4x10 开放背板箱体，四只 Jensen P10R 铝镍钴单元：中频突出、低频紧、高频亮而薄，冲击感强，压缩来得早。十寸单元让起音更快、指向性比 12 寸集中，扫弦带鼻音味。天生适合布鲁斯与摇滚节奏，过大增益会显刺。",
+   "bestFor": "布鲁斯、摇滚节奏、需要中频穿透的分解",
+   "tips": "配 KOCHE OD 或 HT CLUB DS；MID 略降防鼻音；DISTANCE 拉近些更贴脸。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": []
+  },
+  {
+   "name": "SONIC 112",
+   "origin": "Fender Super-Sonic 1x12 箱体（12 寸陶瓷单元，开放背板）",
+   "tagline": "现代美式的高增益清音",
+   "character": "Super-Sonic 的 1x12 开放背板箱体，12 寸陶瓷单元：比 Deluxe 更现代，低频更紧，中高频更前，失真下不容易发散。它把美式清音的亮度与现代高增益的收紧结合，适合清音与失真快速切换。",
+   "bestFor": "流行摇滚、现代清音、单块效果器平台",
+   "tips": "搭 HUGEN OD 做厚节奏；DISTANCE 40% 起步；想更亮可换 US TWN 212 对比。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": []
+  },
+  {
+   "name": "BLUES 112",
+   "origin": "Fender Blues Deluxe 1x12 箱体（Fender Special Design by Eminence 单元）",
+   "tagline": "热蓝调的厚中频",
+   "character": "Blues Deluxe 的 1x12 开放背板箱体，Fender Special Design（Eminence 代工）陶瓷单元：中频厚、低频偏多，高频比 Deluxe 暗一档，过载时特别肥。清音略浑但耐听，失真下颗粒圆肩。",
+   "bestFor": "布鲁斯、南方摇滚、温暖的过载节奏",
+   "tips": "配 KOCHE OD 最贴；BASS 减一点防糊；DISTANCE 30% 保留箱体厚度。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": []
+  },
+  {
+   "name": "1960 412",
+   "origin": "Marshall 1960A 4x12 箱体（Celestion G12T-75 ×4，斜角密闭）",
+   "tagline": "英式大箱的招牌墙",
+   "character": "Marshall 1960A 是斜角 4x12 密闭箱体，四只 Celestion G12T-75：低频量大、中频凹陷、高频有颗粒，形成经典挖中频的英式墙声。密闭结构让低频紧实有推力，斜角上排让指向性略向上。",
+   "bestFor": "硬摇滚、金属节奏、需要低频推力的高增益",
+   "tips": "配 HUGEN DS 或 HT CLUB DS；MID 加半格补凹陷；DISTANCE 20–40% 保留冲击。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": [
+    "https://bbs.guitarschina.com/forum.php?mod=viewthread&tid=1351951"
+   ]
+  },
+  {
+   "name": "EAGLE P412",
+   "origin": "Engl Pro XXL 4x12 箱体（E412XXL，Celestion Vintage 30 ×4）",
+   "tagline": "超大容积的现代金属箱",
+   "character": "Engl Pro XXL（E412XXL）是超大容积密闭 4x12，四只英产 Celestion Vintage 30，240W：低频比标准 412 更肥、下潜更深，中频紧、高频顺。它把 V30 的颗粒放大成现代金属的标准音色。",
+   "bestFor": "现代金属、降弦节奏、需要低频体量的高增益",
+   "tips": "配 HUGEN DS 最对味；BASS 别推太多防轰鸣；DISTANCE 25% 保紧实。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": []
+  },
+  {
+   "name": "EAGLE S412",
+   "origin": "Engl Vintage XXL 4x12 箱体（Celestion Vintage 30 ×4，密闭）",
+   "tagline": "复古取向的 V30 大箱",
+   "character": "Engl Vintage XXL 412 装四只 Celestion Vintage 30，调校偏复古：低频比 Pro XXL 收一点，中频更靠前，高频略柔，像 70–80 年代摇滚录音里的 412。密闭厚箱板给出紧实冲击，失真下中频不糊。",
+   "bestFor": "经典摇滚、老派金属、需要中频穿透的失真",
+   "tips": "配 KOCHE DS 或 HUGEN OD；TREBLE 收半格；与 EAGLE P412 对比选紧或肥。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": []
+  },
+  {
+   "name": "MARK 112",
+   "origin": "Mesa Boogie Mark 1x12 箱体（Closed Back，Celestion C90）",
+   "tagline": "密闭小箱的紧凑中频",
+   "character": "Mesa Mark 系列的 1x12 密闭箱体，Celestion C90（Black Shadow）：低频紧、量不大但下潜够，中频密实，高频比 V30 平顺。密闭结构让 1x12 也有拳感，指向性强，近场收音聚焦，空间感略小。",
+   "bestFor": "Mark 系失真、紧凑节奏、小音量录音",
+   "tips": "配 HUGEN DS 偏干，加一点 RV；DISTANCE 30%；接真箱时注意阻抗。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": []
+  },
+  {
+   "name": "REC 412",
+   "origin": "Mesa Boogie Rectifier 4x12 箱体（Standard/Traditional，Vintage 30 ×4，240W）",
+   "tagline": "低频轰击的美式大箱",
+   "character": "Mesa Rectifier 412 是超大容积密闭箱，四只 Celestion Vintage 30，240W：低频厚重、下潜深，中频颗粒粗，高频偏暗但有力。它是 90 年代后美式高增益的标杆，低频容易盖住贝斯。",
+   "bestFor": "现代美式高增益、重节奏、drop 调弦",
+   "tips": "配 HUGEN DS；BASS 减 1–2 格防浑；DISTANCE 20% 保留低频冲击。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": [
+    "https://bbs.guitarschina.com/forum.php?mod=viewthread&tid=1351951"
+   ]
+  },
+  {
+   "name": "CITRUS 412",
+   "origin": "Orange PPC412 4x12 箱体（Celestion Vintage 30 ×4，18 层桦木密闭）",
+   "tagline": "厚板密闭的橙味中频",
+   "character": "Orange PPC412 用 18 层桦木厚板与密闭结构，四只 Celestion Vintage 30：中频极厚，低频紧而有体积，高频比 Marshall 暗，毛边多。厚板让箱体几乎不共振，是 stoner 与厚重复古摇滚的经典选择。",
+   "bestFor": "stoner、厚重复古摇滚、sludge 与 doom",
+   "tips": "配 HT CLUB DS 或 KOCHE DS；TREBLE 可加半格；DISTANCE 30% 保留厚度。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": [
+    "https://www.ultimate-guitar.com/reviews/guitar_amplifiers/orange/ppc412/42599/"
+   ]
+  },
+  {
+   "name": "CITRUS 212",
+   "origin": "Orange PPC212 2x12 箱体（Celestion Vintage 30 ×2，密闭）",
+   "tagline": "小一号的橙味厚声",
+   "character": "PPC212 是 PPC412 的 2x12 密闭版本，两只 Celestion Vintage 30、120W：保留厚中频与紧低频，但体积小、低频少一档，声音更聚焦、更易在混音里摆位。指向性比 412 集中，适合中小型演出。",
+   "bestFor": "中小型演出、厚声中频、录音摆位灵活",
+   "tips": "配 KOCHE OD；BASS 可略加补体积；与 CITRUS 412 对比选轻便或体量。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": []
+  },
+  {
+   "name": "SLOW 412",
+   "origin": "Soldano 4x12 箱体（Classic Straight/Slant，波罗的海桦木密闭）",
+   "tagline": "高增益的桦木直给",
+   "character": "Soldano 的 4x12 密闭箱体，波罗的海桦木、前障板厚实：低频紧、起音快，中频直给不甜，高频带干爽颗粒。它不像 Marshall 挖中频，也不像 Mesa 肥，配合 SLO 类失真能得到著名的液态主音。",
+   "bestFor": "高增益主音、清晰的重节奏、80 年代 shred",
+   "tips": "配 HUGEN DS 或 HT CLUB DS；MID 保持 12 点；DISTANCE 25% 保清晰。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": [
+    "https://www.rig-talk.com/forum/threads/soldano-412-with-slo.64762/"
+   ]
+  },
+  {
+   "name": "DR.ZEE 112",
+   "origin": "Dr. Z 1x12 箱体（Maz 系列配套，桦木开放背板）",
+   "tagline": "手工小箱的木质呼吸",
+   "character": "Dr. Z 的 1x12 开放背板箱体，桦木结构、单元选配偏英式：低频松而不散，中频有木质暖意，高频圆润不刺。开放背板让声音在房间里散开，近场收音能收到背板反射的空气感，适合低增益清音与轻过载。",
+   "bestFor": "低增益清音、轻过载、室内录音与练习",
+   "tips": "配 HT CLUB CL 或 KOCHE OD；DISTANCE 拉到 20% 更贴；增益大时换 MARK 112。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1hV4y127JQ/"
+   ]
+  },
+  {
+   "name": "DR.ZEE 212",
+   "origin": "Dr. Z Z-Wreck 2x12 箱体（12 寸英式陶瓷单元 ×2，开放背板）",
+   "tagline": "双喇叭的空气感",
+   "character": "Z-Wreck 配套的 2x12 开放背板箱体：两只 12 寸英式陶瓷单元，低频比 1x12 更松更宽，中频带木质暖调，高频顺滑。开放背板加双喇叭让声音有明显呼吸与房间感，适合 clean 到 crunch 的复古音色。",
+   "bestFor": "复古 clean、crunch、需要空间感的录音",
+   "tips": "配 KOCHE OD 最像原厂搭配；BASS 减一点防散；DISTANCE 40% 取空气感。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": []
+  },
+  {
+   "name": "JAZZ 212",
+   "origin": "Roland JC-120 Jazz Chorus 2x12 箱体（Roland 原厂单元 ×2）",
+   "tagline": "晶体管的玻璃清音",
+   "character": "JC-120 的 2x12 箱体配 Roland 原厂单元：几乎没有压缩与染色，低频干净、中频平直、高频通透偏亮，是玻璃感清音的代表。它不会随音量 breakup，指向性宽，立体声合唱时声场极大。",
+   "bestFor": "清音、chorus 音色、80 年代流行与 fusion",
+   "tips": "配 ACOUSTIC 或清音 AMP；GAIN 压低；与 MOD 里的 CHORUS 一起用最经典。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1hV4y127JQ/"
+   ]
+  },
+  {
+   "name": "UK 212",
+   "origin": "Vox AC30 2x12 箱体（Celestion Alnico Blue ×2，开放背板）",
+   "tagline": "蓝喇叭的钟声",
+   "character": "AC30 的 2x12 开放背板箱体，两只 Celestion Alnico Blue 铝镍钴单元：中高频有独特钟声与咬感，低频不多但弹性好，压缩自然，推大音量时甜美地压缩。瞬态极快，是英式 chime 的源头。",
+   "bestFor": "英式 chime、beat 摇滚、清音到 crunch",
+   "tips": "配 HT CLUB CL 或 KOCHE OD；TREBLE 别过 1 点；DISTANCE 40% 取开放感。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV14v4y1K7tw/",
+    "https://www.production-expert.com/video-reviews/2016/9/23/review-vox-ac30-hw2x"
+   ]
+  },
+  {
+   "name": "HWT 412",
+   "origin": "Hiwatt AP412 4x12 箱体（Fane Purpleback ×4，密闭）",
+   "tagline": "巨大清音的石墙",
+   "character": "Hiwatt 的 4x12 密闭箱体，四只 Fane Purpleback：headroom 巨大、低频紧实有力、中频平直不甜、高频干净利落。它几乎没有自己的味道，是放大器的诚实镜子，经典摇滚的现场墙声就来自这里。",
+   "bestFor": "大音量清音、复古摇滚节奏、pedal platform",
+   "tips": "配 HT CLUB CL；GAIN 低、MST 高；DISTANCE 25% 保紧实。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1bc411m7fe/"
+   ]
+  },
+  {
+   "name": "PV 5050 412",
+   "origin": "Peavey 5150 4x12 箱体（Peavey Sheffield 1200 ×4，密闭）",
+   "tagline": "九十年代的重型直拳",
+   "character": "Peavey 5150 的 4x12 密闭箱体，四只 Peavey Sheffield 1200：低频量大、中频有硬边、高频偏亮，颗粒粗而直接，是 90 年代 nu-metal 的标准声音。密闭结构给出紧实推背感，高频略刺、低频容易浑。",
+   "bestFor": "90 年代重型、drop 调弦、粗颗粒节奏",
+   "tips": "配 HUGEN DS 或 HT CLUB DS；BASS 减一格、TREBLE 收半格；DISTANCE 20%。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": [
+    "https://www.guitariste.com/forums/amplification,5150-6505-evh-5150iii-club-sample-et-video-page1,232682,3420.html"
+   ]
+  },
+  {
+   "name": "REGAL TONE 110",
+   "origin": "Tone King Falcon 1x10 箱体（10 寸单元，开放背板）",
+   "tagline": "十寸小箱的复古咬字",
+   "character": "Tone King Falcon 的 1x10 开放背板箱体：小口径单元让中频突出、起音快，低频量少但紧，高频带复古纸盆质感。它适合低功率下的清音与轻过载，breakup 来得早，做高增益会显箱体太小。",
+   "bestFor": "复古清音、轻过载、卧室与小场地录音",
+   "tips": "配 HT CLUB CL、GAIN 压低；BASS 减一点防薄；与 DR.ZEE 112 对比选咬字或厚度。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": []
+  },
+  {
+   "name": "TWO STONES 212",
+   "origin": "Two-Rock 2x12 箱体（厚板桦木密闭，12 寸陶瓷单元 ×2）",
+   "tagline": "boutique 的丝绸失真",
+   "character": "Two-Rock 的 2x12 密闭箱体，厚板桦木、单元调校偏平滑：低频紧实、中频圆润、高频柔顺不刺，声音有明显丝绸质感。失真下依然保持音符分离与尾音衰减自然，是 boutique clean 的经典搭配。",
+   "bestFor": "boutique clean、Dumble 风格过载、fusion",
+   "tips": "配 HT CLUB CL 或 KOCHE OD；TREBLE 保持 12 点；DISTANCE 30% 取平滑。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1hV4y127JQ/"
+   ]
+  },
+  {
+   "name": "CARDEFF 112",
+   "origin": "Two-Rock 1x12 箱体（密闭，12 寸陶瓷单元）",
+   "tagline": "小体积的平滑中频",
+   "character": "Two-Rock 的 1x12 密闭箱体：低频比 2x12 少一档但更聚焦，中频圆润、高频柔顺，声音干净不张扬。它特别适合小音量下的 boutique clean 与轻过载，近场收音能得到紧凑、易混音的音色。",
+   "bestFor": "小音量 clean、录音、室内练习",
+   "tips": "配 HT CLUB CL；BASS 可略加补体量；与 TWO STONES 212 对比选聚焦或宽度。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": []
+  },
+  {
+   "name": "EV 5050 412",
+   "origin": "EVH 5150III 4x12 箱体（Celestion G12EVH ×4，密闭）",
+   "tagline": "现代高增益的清晰推背",
+   "character": "EVH 5150III 的 4x12 密闭箱体，四只 Celestion G12EVH：低频紧而有推力，中频颗粒清晰，高频比 Sheffield 版本顺、少刺，整体更现代。它保留 5150 式攻击性，但把粗糙边缘磨平。",
+   "bestFor": "现代金属、硬摇滚、需要清晰度的高增益",
+   "tips": "配 HUGEN DS 最搭；BASS 不用大减；DISTANCE 25% 保攻击性。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1vd4y1H7ds/"
+   ]
+  },
+  {
+   "name": "HT 412",
+   "origin": "Blackstar HTV 412 4x12 箱体（12 寸陶瓷单元 ×4，密闭）",
+   "tagline": "英式大箱的均衡版",
+   "character": "Blackstar HTV 412 是密闭 4x12，四只 12 寸陶瓷单元：调校比 1960 更均衡，中频没那么凹，低频紧实、高频顺滑，属于什么都能干的现代英式大箱，清音到高增益通吃。",
+   "bestFor": "全能英式音色、摇滚与金属通用、现场",
+   "tips": "与 HT CLUB CL/DS 同厂最协调；MID 保持 12 点；DISTANCE 30%。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1HB4y1F76V/"
+   ]
+  },
+  {
+   "name": "GAS STATION 412",
+   "origin": "Diezel 412FK 4x12 箱体（前装密闭，Celestion G12K-100 ×4）",
+   "tagline": "前装大箱的现代低频",
+   "character": "Diezel 412FK 是前装式密闭 4x12，四只 Celestion G12K-100、多层桦木：低频极其厚实、下潜深，中频硬朗，高频收敛不刺。前装结构让声音更直接、更有冲击，是 Diezel 高增益的官方答案。",
+   "bestFor": "Diezel 高增益、现代金属、需要巨大低频",
+   "tips": "与 HUGEN DS 是原厂组合；BASS 减一格防盖贝斯；DISTANCE 20% 保冲击。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": [
+    "https://www.bilibili.com/video/BV1npJRzREJm/",
+    "https://www.rig-talk.com/forum/threads/tony-mckenzie-diezel-hagen-review-video.152524/"
+   ]
+  },
+  {
+   "name": "ACOUSTIC 112",
+   "origin": "原声吉他音箱 1x12 箱体（全频单元，开放背板）",
+   "tagline": "木吉他的全频箱体",
+   "character": "原声吉他音箱的 1x12 开放背板箱体，单元偏全频、少染色：低频不夸张、中频自然、高频延伸到 10kHz 以上，能还原弦的泛音与琴身共鸣。它不削中频也不做低频隆起，声音更平，适合把木吉他送进 PA。",
+   "bestFor": "木吉他、压电拾音器、直接进 PA 或录音",
+   "tips": "配 ACOUSTIC 1–3；DISTANCE 50% 取自然；电吉他失真别用这个 CAB。",
+   "knobs": [
+    "DISTANCE"
+   ],
+   "videos": []
+  }
+ ]
+}
